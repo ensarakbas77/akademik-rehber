@@ -1,7 +1,7 @@
 export const metadata = {
   title: "AI ile tez ve makale yazmak",
   description:
-    "Üretken yapay zekâyı tez ve makale sürecinde etik kullanmak: YÖK etik rehberi, beyan, trafik ışığı modeli, aşamalara göre kullanım ve iyi ve kötü istem örnekleri.",
+    "Üretken yapay zekâyı tez ve makale sürecinde etik kullanmak: YÖK etik rehberi, beyan, trafik ışığı modeli, aşamalara göre kullanım ve literatürden son kontrole istem örnekleri.",
 };
 
 # AI ile tez ve makale yazmak
@@ -73,7 +73,7 @@ Aşağıdaki tablo resmî bir kural değil; YÖK rehberine ve dergi politikalar�
     "Bu bölümü yaz" yerine kendi taslağını yaz ve yapay zekâdan mantık boşluklarını, belirsiz ifadeleri ve eksikleri göstermesini iste.
   </Step>
   <Step title="Her kaynağı ve her bilgiyi doğrula">
-    Kaynakçaya giren her kaynak Zotero'da gerçek bir kayıt olmalı. Yapay zekânın verdiği bir bilgiyi kaynağın aslında kontrol etmeden kullanma.
+    Kaynakçaya giren her kaynak Zotero'da gerçek bir kayıt olmalı. Yapay zekânın verdiği bir bilgiyi kaynağın aslında kontrol etmeden kullanma. Yalnızca yapay zekâ özetini okuduğun bir makaleye, okumuş gibi atıf yapma.
   </Step>
   <Step title="Anlamadığın hiçbir şeyi koyma">
     Savunmada o cümleyi, o kodu, o şekli sen açıklayacaksın. Anlamadığın bir şeyi teze ya da makaleye koyma.
@@ -101,6 +101,69 @@ Ne yaptım:      Önerileri tek tek inceledim, 3 düzeltmeyi kabul ettim
 | "Bu konuda 20 kaynak ver." | Kaynakları Elicit ya da ResearchRabbit ile bul, sonra: "Bu makalenin yöntem bölümünde anlamadığım şu kavramı açıkla: …" |
 | "Şu paragrafı daha akademik yap." (başkasının metni) | "Kendi yazdığım bu paragraftaki dil bilgisi hatalarını göster ve her birinin neden hata olduğunu açıkla." |
 | "Sonuç bölümünü yaz." | "Sonuçlarım şunlar: … Sonuç bölümünde hangi soruları cevaplamam gerekir? Bir hakem hangi zayıflığa takılır?" |
+
+## Aşamalara göre istem örnekleri
+
+Aşağıdaki istemlerin hepsi aynı ilkeye dayanır: yapay zekâdan işi yapmasını değil, senin işini **sınamasını ve geri bildirim vermesini** iste. Köşeli parantezleri kendi konunla doldur. Genel amaçlı sohbet asistanlarında ya da yalnızca yüklediğin kaynaklarla çalışan [Gemini Notebook](/yapay-zeka/notebooklm/)'ta kullanabilirsin.
+
+### Literatür taraması: kaynak değil, kavram haritası iste
+
+Yapay zekâdan doğrudan makale listesi istersen var olmayan kaynaklar uydurabilir. Bunun yerine arama yapacağın kavramları çıkarmasını iste, makaleleri kendin [Google Scholar](/kaynak-bulma/google-scholar/) ve veri tabanlarında bul.
+
+```text
+[Konun] üzerine çalışıyorum. Bu konuda arama yaparken kullanabileceğim
+İngilizce anahtar kelimeleri, eş anlamlı terimleri ve birbiriyle ilişkili
+kavram gruplarını listele. Makale önerme.
+```
+
+### Okuma: anla, eleştir, konumlandır
+
+Makaleyi önce kendin oku ([Makale nasıl okunur?](/yapilmasi-gerekenler/makale-nasil-okunur/)), sonra şu üç istemi sırayla kullanarak üzerinde daha derin düşün:
+
+```text
+1. Bu makalenin ana iddiasını, kullandığı temel kavramları ve
+   dayandığı varsayımları ayrı ayrı açıkla. Metinde olmayan bilgi ekleme.
+
+2. Yazarın ana iddiasına yöneltilebilecek en güçlü eleştiri ne olurdu?
+
+3. Bu çalışmanın yaklaşımını [başka bir çalışma ya da yöntem] ile
+   karşılaştır: benzer ve ayrıldıkları noktalar neler?
+```
+
+Yapay zekânın cevabını makalenin yerine koyma; kendi notunu yine kendi cümlelerinle yaz.
+
+### Fikir geliştirme: onay değil, itiraz iste
+
+```text
+Araştırma sorum şu: [soru]. Bu soruyu bir tez jürisi üyesi gibi
+değerlendir. Güçlü ve zayıf yanlarını, fazla geniş kalan kısımlarını
+ve cevaplanabilir olması için nasıl daraltılabileceğini söyle.
+```
+
+```text
+Aşağıdaki argümana karşı üç güçlü itiraz yaz. İtirazları mümkün olduğunca
+argümanın kendi varsayımlarından yola çıkarak kur: [argüman]
+```
+
+### Yazım ve son kontrol: yeniden yazdırma, geri bildirim al
+
+```text
+Aşağıdaki notlarımı temalara, kavramlara ve kaynaklara göre grupla.
+Yorum ekleme, yalnızca sınıflandır: [notlar]
+```
+
+```text
+Aşağıdaki metnin argüman akışını incele. Mantık boşluklarını, tekrar
+eden noktaları ve gerekçesi eksik iddiaları madde madde göster.
+Metni benim yerime yeniden yazma: [metin]
+```
+
+```text
+Bu metni titiz bir jüri üyesi gibi oku. Tutarsızlık, eksik gerekçe ya da
+kaynakla desteklenmemiş iddia varsa madde madde belirt: [metin]
+```
+
+Metin ya da not yapıştırmadan önce içinde kişisel veri, yayımlanmamış sonuç ya da başkasına ait bir taslak olmadığından emin ol.
 
 <Callout type="tip" title="Kendi sesini koru">
 Baştan sona yapay zekâyla düzeltilmiş bir metin herkesinkine benzeyen bir dile dönüşür. Danışmanın ve hakemler bunu fark eder. Önerileri olduğu gibi almak yerine cümleyi kendin yeniden kur.
