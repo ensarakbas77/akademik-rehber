@@ -18,7 +18,7 @@ const bolumAciklamalari: Record<string, string> = {
   "Not alma ve takip": "Notion ve Obsidian ile literatür takip sistemi kurmak.",
   Yazım: "Word ve Zotero, Overleaf ve LaTeX, Grammarly ve QuillBot.",
   "Yapay zekâ araçları":
-    "Elicit, Consensus, Gemini Notebook ve yapay zekâyı etik kurallara uygun kullanmak.",
+    "Elicit, Consensus, Perplexity, Gemini Notebook ve yapay zekâyı etik kurallara uygun kullanmak.",
   "Akademik yazım":
     "Literatür taraması adım adım, makalenin yapısı, dergi seçimi ve hakem süreci.",
   "Kocaeli Üniversitesi FBE":

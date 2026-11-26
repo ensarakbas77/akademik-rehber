@@ -99,7 +99,11 @@ export const navigation: NavGroup[] = [
         true,
       ),
       p("DergiPark", "/akademik-kimlik/dergipark/", true),
-      p("Semantic Scholar", "/akademik-kimlik/semantic-scholar/", true),
+      p(
+        "Semantic Scholar yazar sayfası",
+        "/akademik-kimlik/semantic-scholar/",
+        true,
+      ),
       p("IEEE hesabı", "/akademik-kimlik/ieee/", true),
       p("ResearchGate", "/akademik-kimlik/researchgate/", true),
       p("TÜBİTAK ARBİS", "/akademik-kimlik/tubitak-arbis/", true),
@@ -165,6 +169,7 @@ export const navigation: NavGroup[] = [
     pages: [
       p("Elicit", "/yapay-zeka/elicit/", true),
       p("Consensus", "/yapay-zeka/consensus/", true),
+      p("Perplexity", "/yapay-zeka/perplexity/", true),
       p("Gemini Notebook (NotebookLM)", "/yapay-zeka/notebooklm/", true),
       p("AI ile tez ve makale yazmak", "/yapay-zeka/ai-ile-yazim/", true),
     ],

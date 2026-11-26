@@ -301,6 +301,23 @@ export const tools: Tool[] = [
     },
   },
   {
+    slug: "perplexity",
+    name: "Perplexity",
+    category: "Yapay zekâ araçları",
+    short:
+      "Soruyu web'de arar, bulduğu kaynakları göstererek tek bir cevapta birleştirir.",
+    url: "https://www.perplexity.ai",
+    href: "/yapay-zeka/perplexity/",
+    info: {
+      pricing:
+        "Ücretsiz plan var (temel arama, günde 3 Pro Search, ayda 1 Deep Research). Pro aylık 20 $; öğrencilere SheerID doğrulamasıyla Education Pro aylık 10 $.",
+      platform: "Web (tarayıcı).",
+      account: "Temel arama için şart değil; ücretli planlar için gerekir.",
+      turkish: "Resmî sayfalarda belirtilmiyor",
+      lastChecked: "2026-11",
+    },
+  },
+  {
     slug: "notebooklm",
     name: "Gemini Notebook (NotebookLM)",
     category: "Yapay zekâ araçları",
