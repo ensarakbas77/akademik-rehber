@@ -1,10 +1,10 @@
 export const metadata = {
-  title: "Konu seçimi",
+  title: "Konu seçimi ve araştırma planı",
   description:
-    "Tez konusunu araştırmadan seçme: önce oku, literatürdeki boşlukları not et, erişebileceğin veriyi ve danışmanının alanını hesaba kat.",
+    "Tez konusunu okuyarak seçmek ve araştırmayı planlamak: konuyu daraltmak, problem ve araştırma sorusu, yöntem, veri planı ve etik izinler.",
 };
 
-# Konu seçimi
+# Konu seçimi ve araştırma planı
 
 **Önce oku, sonra seç. Ulaşılabilir bir konu, parlak ama yapılamayan bir konudan iyidir.**
 
@@ -44,6 +44,52 @@ Yüksek lisans tezinde "atomu parçalaman" beklenmez. Hiçbir fikir tamamen yeni
 Bir konu fikrinin reddedilmesi ya da aynı fikri birkaç kez baştan kurman sürecin parçası. Bir hocanın beğenmediği fikri başka bir hoca beğenebilir. Kendi fikrini sen de sürekli eleştir; eksik yerleri başkasından önce sen yakala.
 </Callout>
 
+## Konudan araştırma planına
+
+Konuya karar vermek yalnızca ilk adım. Yazmaya ya da veri toplamaya başlamadan önce ne aradığını ve nasıl arayacağını bir sayfaya sığacak şekilde yaz ve danışmanınla konuş.
+
+<Steps>
+  <Step title="Konuyu doğru genişliğe getir">
+    Çok geniş konu bitmez, çok dar konuda da kaynak ve veri bulunmaz. Konuyu yöntem, veri, alan ya da problem ekleyerek daralt:
+
+    | Genişlik | Örnek |
+    | --- | --- |
+    | Çok geniş | Tıpta yapay zekâ |
+    | Uygun | Az etiketli veriyle akciğer röntgeni sınıflandırmada transfer öğrenme |
+    | Çok dar | Tek bir hastanenin 40 röntgeninde tek bir modelin sonucu |
+  </Step>
+  <Step title="Problemi birkaç cümleyle yaz">
+    Şu anda ne eksik ya da yetersiz, bu kimin için neden önemli, literatür bu konuda nereye kadar gelmiş? Bunu iki üç cümleyle anlatamıyorsan konu henüz netleşmemiştir.
+  </Step>
+  <Step title="Araştırma sorusunu kur">
+    Problemi, çalışmanın sonunda cevaplayabileceğin bir soruya çevir. İyi bir soru açık, odaklı ve tartışmaya açıktır; tek bir "evet" ya da "hayır" ile kapanmaz, hızlı bir internet aramasıyla da cevaplanmaz.
+
+    - **Zayıf:** "Transfer öğrenme işe yarar mı?"
+    - **Daha iyi:** "Etiketli veri azaldıkça, önceden eğitilmiş modellerin sıfırdan eğitilenlere göre başarısı nasıl değişir?"
+
+    Sınanabilir bir beklentin varsa onu **hipotez** olarak yaz. Her tezde hipotez gerekmez: açık uçlu bir soruyu araştıran çalışmalar yalnızca araştırma sorusuyla ilerler.
+  </Step>
+  <Step title="Yöntemi soruya göre seç">
+    Önce soru, sonra yöntem gelir. Alanındaki benzer çalışmaların hangi yöntemi neden kullandığına bak.
+
+    | Yaklaşım | Ne zaman uygun? |
+    | --- | --- |
+    | Nicel | Sayısal veriyle ilişki ya da fark arıyorsan, bir hipotezi sınıyorsan |
+    | Nitel | Bir durumu ya da deneyimi derinlemesine anlamak istiyorsan (görüşme, gözlem, metin) |
+    | Karma | Soruyu cevaplamak için ikisine birden ihtiyacın varsa |
+
+    Mühendislik ve bilgisayar alanlarında yöntem çoğu zaman bir deney düzenidir: önerilen yaklaşım, karşılaştırılacak yöntemler, veri seti ve başarı ölçütü.
+  </Step>
+  <Step title="Veri planını çıkar">
+    Hangi veriyi, nereden, ne kadar ve hangi araçla toplayacaksın? Kimler ya da hangi örnekler çalışmaya girecek, hangileri girmeyecek? Hazır bir veri seti kullanacaksan lisansını ve sınırlarını kontrol et. Sonucu hangi ölçütle değerlendireceğini veriyi görmeden önce yaz.
+  </Step>
+  <Step title="İzinleri veri toplamadan önce al">
+    Anket, görüşme, gözlem ya da deneyle **katılımcılardan veri topluyorsan**, insan ya da hayvan üzerinde çalışıyorsan ya da kişisel veri kullanıyorsan etik kurul izni gerekebilir. Verinin ait olduğu kurumdan da izin istenebilir; başkasına ait bir ölçek ya da anket için sahibinden izin al. Onay araştırmadan önce alınır ve başvuru zaman ister. Gerekip gerekmediğini danışmanına ve üniversitenin etik kuruluna baştan sor.
+  </Step>
+</Steps>
+
+Araştırma sorunu yapay zekâya eleştirtmek için: [Fikir geliştirme istemleri](/yapay-zeka/ai-ile-yazim/#fikir-gelistirme-onay-degil-itiraz-iste).
+
 <Callout title="Kocaeli Üniversitesi FBE'deysen">
 Yüksek lisansta tez önerisi savunması yok; tez konusu bir formla enstitüye bildirilir ve bunun bir son tarihi var. Ayrıntı: [Tez konusu ve tez dönemi](/kou-fbe/tez-konusu/).
 </Callout>
@@ -51,5 +97,14 @@ Yüksek lisansta tez önerisi savunması yok; tez konusu bir formla enstitüye b
 ## Hangi araçlarla?
 
 <ToolLinks slugs={["notion", "researchrabbit", "connected-papers", "google-scholar"]} />
+
+## Kaynaklar
+
+- [George Mason University Writing Center: How to Write a Research Question](https://writingcenter.gmu.edu/writing-resources/research-based-writing/how-to-write-a-research-question) (iyi bir araştırma sorusunun özellikleri)
+- [University of Sheffield: How to identify your research methods](https://sheffield.ac.uk/study-skills/research/methods/identify) (nicel, nitel ve karma yöntem)
+- [TR Dizin: Kriterler](https://trdizin.gov.tr/kriterler.html) (etik kurul onayının araştırmadan önce alınması)
+- [MUJAD: Ethics Committee Permission](https://dergipark.org.tr/en/pub/mujad/page/18387) (etik kurul izni gerektiren çalışmalar; örnek dergi kuralı)
+
+<LastChecked date="2026-12" />
 
 <DerlemeNotu />

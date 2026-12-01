@@ -312,7 +312,8 @@ export const tools: Tool[] = [
       pricing:
         "Ücretsiz plan var (temel arama, günde 3 Pro Search, ayda 1 Deep Research). Pro aylık 20 $; öğrencilere SheerID doğrulamasıyla Education Pro aylık 10 $.",
       platform: "Web (tarayıcı).",
-      account: "Temel arama için şart değil; ücretli planlar için gerekir.",
+      account:
+        "Ücretli planlar için gerekir; temel arama için gerekip gerekmediği resmî yardım sayfalarında belirtilmiyor.",
       turkish: "Resmî sayfalarda belirtilmiyor",
       lastChecked: "2026-11",
     },

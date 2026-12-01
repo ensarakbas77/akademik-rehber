@@ -67,7 +67,11 @@ export const navigation: NavGroup[] = [
         "/yapilmasi-gerekenler/danismaninla-calismak/",
         true,
       ),
-      p("Konu seçimi", "/yapilmasi-gerekenler/konu-secimi/", true),
+      p(
+        "Konu seçimi ve araştırma planı",
+        "/yapilmasi-gerekenler/konu-secimi/",
+        true,
+      ),
       p(
         "Kaliteli kaynak ve eleştirel okuma",
         "/yapilmasi-gerekenler/elestirel-okuma/",
