@@ -1,0 +1,164 @@
+export const metadata = {
+  title: "Arama sorgusu yazmak: AND, OR ve tırnak",
+  description:
+    "Google Scholar, Scopus, Web of Science ve ScienceDirect'te AND, OR, NOT, tırnak, parantez ve * ile isabetli arama sorgusu kurmak; veri tabanları arasındaki yazım farkları.",
+};
+
+# Arama sorgusu yazmak: AND, OR ve tırnak
+
+**Veri tabanına cümle yazma. Konunu kavramlara ayır, her kavramın eş anlamlılarını OR ile, kavramları birbirine AND ile bağla.**
+
+## Neden önemli?
+
+Arama kutusuna "az veriyle akciğer röntgeni sınıflandırma" gibi bir cümle yazınca iki şeyden biri olur: ya binlerce alakasız sonuç gelir ya da aynı şeyi başka kelimelerle anlatan makaleler hiç gelmez. Bir yazar "chest X-ray" der, öteki "chest radiograph"; biri "transfer learning" der, öteki "fine-tuning".
+
+Arama operatörleri bu sorunu çözer. Birkaç işaretle neyin mutlaka geçeceğini, neyin yerine neyin geçebileceğini ve neyin hiç geçmeyeceğini söylersin. Mantık bütün veri tabanlarında aynı; yalnızca yazım ayrıntıları değişiyor.
+
+## Ortak mantık
+
+| İşaret | Anlamı | Örnek |
+| --- | --- | --- |
+| `AND` | İki terim de geçsin | `"transfer learning" AND "chest X-ray"` |
+| `OR` | Terimlerden en az biri geçsin (eş anlamlılar için) | `"chest X-ray" OR "chest radiograph"` |
+| `NOT` | Bu terim geçmesin | `NOT CT` |
+| `"..."` | Kelimeler yan yana, bu sırayla geçsin | `"transfer learning"` |
+| `( )` | Bunları birlikte değerlendir | `("transfer learning" OR "fine-tuning") AND "chest X-ray"` |
+| `*` | Kelimenin devamı ne olursa olsun | `pretrain*`: pretrained, pretraining |
+
+Tırnak kullanmazsan `transfer learning` araması, iki kelimenin makalenin herhangi bir yerinde ayrı ayrı geçtiği sonuçları da getirir. Kalıplaşmış terimleri her zaman tırnak içine al.
+
+## Sorguyu adım adım kur
+
+<Steps>
+  <Step title="Konunu kavramlara ayır">
+    Araştırma sorunun içindeki ana kavramları çıkar. Genellikle iki üç kavram yeter. "Az etiketli veriyle akciğer röntgeni sınıflandırmada transfer öğrenme" için kavramlar şunlar: **yöntem** (transfer öğrenme) ve **veri** (akciğer röntgeni).
+
+    "Az veri" gibi kavramları sorguya koymak yerine sonuçları okurken eleyebilirsin. Her kavram sorguyu daraltır; fazla kavram, işine yarayacak makaleleri de dışarıda bırakır.
+  </Step>
+  <Step title="Her kavram için eş anlamlıları topla">
+    Alanındaki yazarların aynı şey için kullandığı farklı terimleri bul. En iyi kaynak, okuduğun makalelerin başlıkları ve anahtar kelimeleri.
+
+    | Kavram | Terimler |
+    | --- | --- |
+    | Yöntem | `"transfer learning"`, `"fine-tuning"`, `pretrain*` |
+    | Veri | `"chest X-ray"`, `"chest radiograph"` |
+  </Step>
+  <Step title="Sorguyu birleştir">
+    Aynı kavramın terimlerini parantez içinde OR ile, kavramları AND ile bağla:
+
+    ```text
+    ("transfer learning" OR "fine-tuning" OR pretrain*)
+    AND ("chest X-ray" OR "chest radiograph")
+    ```
+
+    Bu sorgu, yöntem terimlerinden **en az birini** ve veri terimlerinden **en az birini** içeren makaleleri getirir.
+  </Step>
+  <Step title="Gerekirse dışla, ama dikkatli ol">
+    Sonuçlar istemediğin bir konuyla doluyorsa NOT ekle. NOT kaba bir araçtır: `NOT CT` yazarsan özetinde CT ile karşılaştırma yapan, işine yarayabilecek röntgen makalelerini de kaybedersin. Mümkünse dışlamayı yalnızca başlıkla sınırla (aşağıdaki Scopus ve Web of Science örneklerinde var).
+  </Step>
+  <Step title="Dene, kontrol et, düzelt">
+    Konunla ilgili bildiğin iki üç önemli makaleyi düşün. Sorgun bunları buluyor mu? Bulmuyorsa o makalelerin kullandığı terimleri sorguya ekle.
+
+    - **Sonuç çok fazlaysa:** Terimleri yalnızca başlık, özet ve anahtar kelimelerde ara; yıl ve belge türü filtresi uygula.
+    - **Sonuç çok azsa:** Eş anlamlı ekle, NOT'u kaldır, bir kavramı çıkar.
+  </Step>
+  <Step title="Sorguyu not et">
+    Son hâlini, hangi veri tabanında, hangi tarihte ve hangi filtrelerle çalıştırdığını ve kaç sonuç geldiğini not al. Aramayı birkaç ay sonra tekrarlamak ya da tezde literatür taramasını nasıl yaptığını anlatmak istediğinde bu bilgiye ihtiyacın olacak.
+  </Step>
+</Steps>
+
+<Callout type="warning" title="Parantezi hiçbir zaman atlama">
+Parantez kullanmazsan veri tabanı operatörleri kendi öncelik sırasıyla işler ve bu sıra her veri tabanında farklıdır. Web of Science'ta AND, OR'dan önce gelir; `"fine-tuning" OR pretrain* AND "chest X-ray"` sorgusu, röntgenle ilgisi olmayan bütün "fine-tuning" makalelerini de getirir. Scopus'ta ise OR önce gelir. Aynı sorgunun her yerde aynı sonucu vermesi için grupları her zaman parantezle belirt.
+</Callout>
+
+## Veri tabanlarına göre yazım
+
+Ortak mantık aynı, ama her veri tabanının birkaç kuralı var:
+
+| | Google Scholar | Scopus | Web of Science | ScienceDirect |
+| --- | --- | --- | --- | --- |
+| Dışlama | `-terim` | `AND NOT` | `NOT` | `NOT` ya da `-terim` |
+| Kök araması (`*`) | Yardım sayfasında yok | Var | Var | Yardım sayfasında yok |
+| Çoğul ve yazım farkları | Belirtilmiyor | Kendisi bulur | Kendisi bulur (tırnak dışında) | Kendisi bulur |
+| Başlık ve özette arama | Yalnızca başlıkla sınırlanabilir (Advanced search) | `TITLE-ABS-KEY()` | `TS=` | "Title, abstract, or author-specified keywords" alanı |
+
+### Google Scholar
+
+- Kelimeler arasına boşluk koymak AND demektir. OR'u büyük harfle yaz.
+- Bir terimi dışlamak için önüne boşluksuz eksi koy: `-CT`.
+- Yazara göre `author:` ile ararsın. Başlıkta ya da belirli bir dergide aramak ve tarih aralığı vermek için sol üstteki menüden **Advanced search**'ü aç.
+- Resmî yardım sayfası `*` ile kök aramasını anlatmıyor. Kelimenin farklı biçimlerini OR ile ayrı ayrı yaz.
+
+```text
+"transfer learning" ("chest X-ray" OR "chest radiograph") -CT
+```
+
+Google Scholar hakemli makalelerin yanında ön baskıları, tezleri ve kalitesi belirsiz yayınları da bulur. Her sonucun nerede yayımlandığına ayrıca bak. Ayrıntısı: [Google Scholar ile arama](/kaynak-bulma/google-scholar/).
+
+### Scopus
+
+Sorguyu **Advanced search** ekranına alan koduyla yazarsın:
+
+```text
+TITLE-ABS-KEY(("transfer learning" OR "fine-tuning" OR pretrain*)
+  AND ("chest X-ray" OR "chest radiograph"))
+AND PUBYEAR > 2021 AND DOCTYPE(ar)
+AND NOT TITLE(CT OR "computed tomography")
+```
+
+- `TITLE-ABS-KEY()` başlık, özet ve anahtar kelimelerde, `TITLE()` yalnızca başlıkta arar.
+- Dışlama `AND NOT` ile yapılır. Scopus bunu sorgunun sonuna koymanı öneriyor. Eksi işaretini kullanma.
+- Tırnak esnek arama yapar: çoğulları da bulur, tireyi yok sayar (`"chest X-ray"` ile `"chest X ray"` aynı sonucu verir). Birebir eşleşme için süslü parantez kullan: `{chest X-ray}`.
+- `*` birden çok, `?` tek bir karakterin yerine geçer.
+- `PUBYEAR > 2021` 2022 ve sonrasını, `DOCTYPE(ar)` yalnızca makaleleri getirir. Derlemeler için `re`, bildiriler için `cp` kullanılır.
+
+### Web of Science
+
+Advanced Search'te alan kodları `TS=` (konu: başlık, özet, yazar anahtar kelimeleri ve Keywords Plus) ve `TI=` (başlık) biçimindedir:
+
+```text
+TS=(("transfer learning" OR "fine-tuning" OR pretrain*)
+  AND ("chest X-ray" OR "chest radiograph"))
+NOT TI=(CT OR "computed tomography")
+```
+
+- Tırnaksız yazdığın kelimelerin çoğul ve İngiliz/Amerikan yazım biçimlerini kendisi bulur. **Tırnak bu özelliği kapatır:** `"chest radiograph"` "chest radiographs"ı bulmaz. Gerekirse iki biçimi OR ile yaz.
+- `*` sıfır ya da daha çok karakterin, `?` tek karakterin, `$` sıfır ya da bir karakterin yerine geçer (`colo$r`: color, colour). Başlık ve konu aramasında `*`'dan önce en az üç harf olmalı.
+- Operatörlerin büyük ya da küçük harfle yazılması fark etmez.
+- Yılı `PY=(2022-2026)` ile sorguya ekleyebilir ya da sonuç sayfasındaki filtrelerle yıl ve belge türünü daraltabilirsin.
+
+### ScienceDirect
+
+ScienceDirect yalnızca Elsevier'in yayımladığı dergi ve kitapları kapsar; aramayı diğer veri tabanlarının yerine değil, yanında kullan. **Advanced search**'te **Show more fields** ile açılan "Title, abstract, or author-specified keywords" alanına yaz:
+
+```text
+("transfer learning" OR "fine-tuning") AND ("chest X-ray" OR "chest radiograph") NOT CT
+```
+
+- AND, OR ve NOT **büyük harfle** yazılmalı. Eksi işareti de NOT anlamına gelir.
+- Çoğulları ve İngiliz/Amerikan yazım farklarını kendisi bulur. Tırnak içindeki noktalama yok sayılır.
+- Yardım sayfası `*` ile kök aramasını anlatmıyor; buna güvenme.
+- Yılları formdaki **Years** alanına yaz, makale türünü sonuç sayfasındaki filtrelerden seç.
+
+<Callout title="Bulduğun makalenin dergisini ayrıca kontrol et">
+Bir makalenin Scopus'ta ya da Google Scholar'da çıkması, dergisinin SCI-E'de olduğunu göstermez. Yayın şartı ya da kaynak kalitesi için dergiyi Master Journal List'te ve JCR'da kontrol et: [Dergi indeksi, etki faktörü ve Q değeri](/kaynak-bulma/q-degeri/).
+</Callout>
+
+## Hangi araçlarla?
+
+<ToolLinks slugs={["google-scholar", "scopus-wos", "zotero"]} />
+
+Sonraki adım: Bulduğun makaleleri bir düzene sok: [Literatür taraması adım adım](/akademik-yazim/literatur-taramasi/).
+
+## Kaynaklar
+
+- [Google Scholar: Search Help (resmî yardım)](https://scholar.google.com/intl/en/scholar/help.html) (`author:` ve gelişmiş arama)
+- [UC Merced Library: Searching Google Scholar](https://libguides.ucmerced.edu/google-scholar/search) (Google Scholar'da OR, eksi ve parantez)
+- [Elsevier: How can I best use the Advanced search? (Scopus)](https://www.elsevier.support/scopus/answer/how-can-i-best-use-the-advanced-search)
+- [Elsevier: Scopus Search Tips](https://dev.elsevier.com/sc_search_tips.html) (alan kodları, tırnak ve süslü parantez, `*` ve `?`)
+- [Web of Science: Search Operators](https://webofscience.zendesk.com/hc/en-us/articles/20016122409105-Search-Operators) (operatörlerin öncelik sırası)
+- [Web of Science: Search Rules](https://webofscience.zendesk.com/hc/en-us/articles/25350084904721-Search-Rules) (tırnak, çoğullar, `*`, `?`, `$`)
+- [Web of Science: Advanced Search Field Tags](https://webofscience.zendesk.com/hc/en-us/articles/26916347018257-Web-of-Science-Core-Collection-Advanced-Search-Field-Tags) (`TS=`, `TI=`, `PY=`)
+- [Elsevier: How do I use the advanced search? (ScienceDirect)](https://www.elsevier.support/sciencedirect/answer/how-do-i-use-the-advanced-search)
+
+<LastChecked date="2026-12" />

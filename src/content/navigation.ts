@@ -119,6 +119,11 @@ export const navigation: NavGroup[] = [
     key: "bulma",
     icon: Search,
     pages: [
+      p(
+        "Arama sorgusu yazmak: AND, OR ve tırnak",
+        "/kaynak-bulma/arama-sorgusu/",
+        true,
+      ),
       p("Google Scholar ile arama", "/kaynak-bulma/google-scholar/", true),
       p("Semantic Scholar", "/kaynak-bulma/semantic-scholar/", true),
       p("IEEE Xplore", "/kaynak-bulma/ieee-xplore/", true),
