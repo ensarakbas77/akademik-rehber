@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { Container } from "@/components/layout/container";
-import { HeroJourney } from "@/components/home/hero-journey";
+import { HeroIllustration } from "@/components/home/hero-illustration";
+import { LogoMark } from "@/components/icons/logo";
 import { navigation, readyPages, type NavGroup } from "@/content/navigation";
 import { site } from "@/content/site";
 import { tools } from "@/content/tools";
@@ -35,12 +36,13 @@ const sec = (g: NavGroup) =>
 export default function Home() {
   return (
     <Container>
-      <section className="grid grid-cols-1 items-center gap-12 py-16 sm:py-20 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)] lg:gap-16 xl:py-24">
+      <section className="grid grid-cols-1 items-center gap-8 pt-6 pb-12 sm:pt-8 sm:pb-14 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] lg:gap-12 lg:pt-6">
         <div>
           <p className="text-sm font-medium text-accent">
             Yüksek lisans ve doktora öğrencileri için
           </p>
-          <h1 className="mt-3 text-4xl font-semibold tracking-tight text-balance sm:text-6xl xl:text-7xl">
+          <h1 className="mt-4 flex items-center gap-4 text-4xl font-semibold tracking-tight sm:gap-5 sm:text-6xl xl:text-7xl">
+            <LogoMark className="size-12 shrink-0 sm:size-16 xl:size-20" />
             {site.name}
           </h1>
           <p className="mt-6 max-w-3xl text-lg leading-8 text-pretty text-muted sm:text-xl sm:leading-9">
@@ -79,7 +81,7 @@ export default function Home() {
             ))}
           </dl>
         </div>
-        <HeroJourney />
+        <HeroIllustration className="mx-auto w-full max-w-md lg:max-w-[34rem]" />
       </section>
 
       <section
@@ -92,37 +94,52 @@ export default function Home() {
         >
           Bölümler
         </h2>
-        <ul className="mt-8 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-          {bolumler.map((g) => {
+        <ol className="mt-8 border-t border-border">
+          {bolumler.map((g, i) => {
             const Icon = g.icon;
             const ilk = g.pages.find((p) => p.ready);
+            const sayfa = g.pages.filter((p) => p.ready).length;
             return (
-              <li key={g.title} style={sec(g)}>
+              <li
+                key={g.title}
+                style={sec(g)}
+                className="border-b border-border"
+              >
                 <Link
                   href={ilk?.href ?? "/"}
-                  className="group flex h-full flex-col rounded-xl border border-t-4 border-border border-t-accent bg-surface p-6 transition-colors hover:border-accent/50 hover:border-t-accent hover:bg-accent/5 motion-reduce:transition-none"
+                  className="group relative grid grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-x-4 py-5 pr-2 pl-4 transition-colors hover:bg-accent/5 motion-reduce:transition-none sm:gap-x-6 sm:py-6 sm:pl-6"
                 >
-                  <span className="flex items-center gap-3">
-                    <span className="flex size-10 shrink-0 items-center justify-center rounded-lg bg-accent/12 text-accent">
+                  <span
+                    aria-hidden
+                    className="absolute inset-y-3 left-0 w-1 rounded-full bg-accent opacity-0 transition-opacity group-hover:opacity-100 motion-reduce:transition-none"
+                  />
+                  <span className="flex items-center gap-4 sm:gap-6">
+                    <span className="hidden w-7 font-mono text-sm text-muted tabular-nums sm:block">
+                      {String(i + 1).padStart(2, "0")}
+                    </span>
+                    <span className="flex size-11 shrink-0 items-center justify-center rounded-full bg-accent/12 text-accent ring-1 ring-accent/25">
                       <Icon className="size-5" aria-hidden />
                     </span>
-                    <span className="text-lg font-semibold">{g.title}</span>
                   </span>
-                  <span className="mt-3 text-sm leading-6 text-pretty text-muted">
-                    {bolumAciklamalari[g.title]}
+                  <span className="grid gap-1 md:grid-cols-[minmax(0,17rem)_minmax(0,1fr)] md:items-center md:gap-8 xl:grid-cols-[minmax(0,20rem)_minmax(0,1fr)]">
+                    <span className="text-lg font-semibold text-balance">
+                      {g.title}
+                    </span>
+                    <span className="line-clamp-2 text-sm leading-6 text-pretty text-muted md:line-clamp-none">
+                      {bolumAciklamalari[g.title]}
+                    </span>
                   </span>
-                  <span className="mt-auto flex items-center gap-1.5 pt-4 text-sm font-medium text-accent">
-                    {g.pages.filter((p) => p.ready).length} sayfa
-                    <ArrowRight
-                      className="size-4 transition-transform group-hover:translate-x-0.5 motion-reduce:transition-none"
-                      aria-hidden
-                    />
+                  <span className="flex items-center gap-2 text-sm font-medium text-muted transition-colors group-hover:text-accent motion-reduce:transition-none">
+                    <span className="hidden sm:inline">{sayfa} sayfa</span>
+                    <span className="flex size-9 items-center justify-center rounded-full border border-border transition-colors group-hover:border-accent/50 group-hover:bg-accent group-hover:text-accent-fg motion-reduce:transition-none">
+                      <ArrowRight className="size-4" aria-hidden />
+                    </span>
                   </span>
                 </Link>
               </li>
             );
           })}
-        </ul>
+        </ol>
       </section>
     </Container>
   );

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { GithubIcon } from "@/components/icons/github";
+import { LogoMark } from "@/components/icons/logo";
 import { site } from "@/content/site";
 import { Container } from "./container";
 import { MobileNav } from "./mobile-nav";
@@ -12,8 +13,9 @@ export function Header() {
         <MobileNav />
         <Link
           href="/"
-          className="rounded-lg text-base font-semibold tracking-tight"
+          className="flex items-center gap-2.5 rounded-lg text-base font-semibold tracking-tight"
         >
+          <LogoMark className="size-7" />
           {site.name}
         </Link>
         <div className="ml-auto flex items-center gap-1">
@@ -22,7 +24,7 @@ export function Header() {
             className="inline-flex items-center gap-2 rounded-lg px-3 py-2 text-sm text-muted transition-colors hover:bg-surface hover:text-fg motion-reduce:transition-none"
           >
             <GithubIcon className="size-4" />
-            GitHub
+            <span className="sr-only sm:not-sr-only">GitHub</span>
           </a>
           <ThemeToggle />
         </div>
