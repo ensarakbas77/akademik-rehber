@@ -1,7 +1,7 @@
 export const metadata = {
   title: "Makale nasıl okunur?",
   description:
-    "Bir makaleyi baştan sona okumadan anlamak: üç geçiş yöntemi, hangi bölümde ne aranacağı, İngilizce cümleleri çözmek, kelime defteri ve okurken not almak.",
+    "Bir makaleyi baştan sona okumadan anlamak: üç geçiş yöntemi, hangi bölümde ne aranacağı, İngilizce cümleleri çözmek, kelime defteri, renk kodlu işaretleme ve okurken not almak.",
 };
 
 # Makale nasıl okunur?
@@ -168,15 +168,41 @@ Genel akademik kelimeler için hazır bir liste var: Averil Coxhead'in [Academic
 
 ## Okurken not al
 
-**Vurgularda sabit bir renk kodu kullan.** Zotero'nun PDF okuyucusunda farklı renklerle vurgulama yapabilirsin. Her makalede aynı renkleri kullanırsan, yazarken yalnızca bir renge bakarak tabloyu hızla doldurursun (ör. bütün kırmızılar "eksik / fırsat" sütununa gider). Örnek bir düzen:
+### Renklerle işaretle
 
-| Renk | Anlamı |
-| --- | --- |
-| Sarı | Problem ve motivasyon |
-| Yeşil | Yöntem |
-| Mavi | Sonuç ve bulgular |
-| Kırmızı | Sınırlılık, eksik, eleştiri |
-| Mor | Anlamadığın yer, bilinmeyen kavram |
+Okurken cümlelerin üzerini farklı renklerle boyamak araştırmacıların ve öğrencilerin sık kullandığı bir yöntem. Herkesin uyduğu standart bir renk kodu yok; önemli olan **kendi anahtarını kurup her makalede aynı renkleri kullanman**. Böylece birkaç hafta sonra bir makaleyi açtığında hangi cümlenin ne işe yaradığını rengine bakarak anlarsın.
+
+Bir uyarıyla: Öğrenme tekniklerini karşılaştıran geniş bir derleme, yalnızca vurgulamayı ya da altını çizmeyi **düşük yararlı** teknikler arasında sayıyor (Dunlosky ve ark., 2013). Rengin kendisi bir şey öğretmez. Vurgulama, işaretlediğin yeri sonra notuna ve takip tablona taşıdığında işe yarar. Renk kodu da tam bu taşımayı hızlandırır.
+
+**Örnek bir renk anahtarı:**
+
+| Renk | Ne zaman kullanılır? | Makalede sık görülen ipuçları | Nereye taşınır? |
+| --- | --- | --- | --- |
+| <mark style={{ background: "#fde047", color: "#18181b" }} className="rounded px-1.5 py-0.5 font-medium">Sarı</mark> | Problem ve motivasyon: neden bu çalışma yapılmış, mevcut yöntemlerde ne eksik | *However, existing methods…*, *remains a challenge* | Problem |
+| <mark style={{ background: "#86efac", color: "#18181b" }} className="rounded px-1.5 py-0.5 font-medium">Yeşil</mark> | Yöntem ve veri: önerilen yaklaşım, model, veri seti, deney düzeni | *We propose…*, *we use the … dataset* | Yöntem / model, Veri seti |
+| <mark style={{ background: "#93c5fd", color: "#18181b" }} className="rounded px-1.5 py-0.5 font-medium">Mavi</mark> | Sonuç ve bulgular: sayılar, karşılaştırmalar, ana iddia | *Results show…*, *outperforms…* | Metrik ve sonuç |
+| <mark style={{ background: "#fca5a5", color: "#18181b" }} className="rounded px-1.5 py-0.5 font-medium">Kırmızı</mark> | Sınırlılıklar, yazarın açık bıraktığı sorular ve senin eleştirin | *A limitation of…*, *future work* | Eksik / fırsat |
+| <mark style={{ background: "#d8b4fe", color: "#18181b" }} className="rounded px-1.5 py-0.5 font-medium">Mor</mark> | Anlamadığın yer, bilmediğin kavram ya da kelime | | Kelime ve terim defteri (aşağıda) |
+
+Bu anahtarı kendi alanına göre değiştirebilirsin. Örneğin atıf yapmak istediğin cümleler ya da sonra okuyacağın kaynaklar için ayrı bir renk ekleyebilirsin. Anahtar senin; önemli olan **tutarlılık**. Bir rengin anlamını makaleden makaleye değiştirirsen renkler sana bir şey söylemez.
+
+<Steps>
+  <Step title="Az ama doğru yeri işaretle">
+    Paragrafın tamamını boyama. Her paragrafta en fazla bir iki cümle, tercihen cümlenin bir parçası yeter. Sayfanın yarısı sarıysa hiçbir şey öne çıkmaz. İlk geçişte işaretleme yapma; ne önemli, ne değil, ikinci geçişte belli olur.
+  </Step>
+  <Step title="Rengi seçmeden önce cümlenin işini sor">
+    "Bu cümle problemi mi anlatıyor, yöntemi mi, sonucu mu, bir eksikliği mi?" Cevap veremiyorsan cümleyi henüz anlamamışsındır; mor ile işaretle ve sonra dön.
+  </Step>
+  <Step title="İşaretlediğini nota taşı">
+    Makaleyi bitirince renklere göre ilerle: sarılardan "Problem", yeşillerden "Yöntem", mavilerden "Sonuç", kırmızılardan "Eksik / fırsat" sütununu doldur. Hepsini **kendi cümlenle** yaz; vurguladığın cümleyi olduğu gibi kopyalama.
+  </Step>
+</Steps>
+
+<Callout type="tip" title="Zotero'da renkli vurgulama">
+Zotero'nun PDF okuyucusunda metni seçince bir renk seçeneği açılır; renge tıklayarak vurgularsın. Makaleyi bitirince kütüphanede makaleye sağ tıklayıp **Add Note from Annotations** ile bütün vurgularını tek bir notta toplayabilirsin. Notta renkleri görmek için not düzenleyicinin sağ üstündeki **…** menüsünden **Show Annotation Colors**'ı seç. Kâğıt üzerinde okuyorsan aynı renkleri fosforlu kalemle kullan ve anahtarı makalenin ilk sayfasına yaz.
+</Callout>
+
+### Kendi cümlelerinle yaz
 
 **Notlarını Türkçe ve kendi cümlelerinle yaz.** İngilizce bir cümleyi kendi Türkçe cümlenle anlatabiliyorsan onu gerçekten anlamışsındır. Anlatamıyorsan o kısmı mor ile işaretle ve sonra dön. Not şablonu ve takip tablosu için: [Notion](/not-alma/notion/) ya da [Obsidian](/not-alma/obsidian/).
 
@@ -196,6 +222,8 @@ Cevaplayamıyorsan ikinci geçişi tekrarla.
 
 - Keshav, S. (2007). How to read a paper. *ACM SIGCOMM Computer Communication Review, 37*(3), 83–84. [doi:10.1145/1273445.1273458](https://doi.org/10.1145/1273445.1273458)
 - Coxhead, A. (2000). A new academic word list. *TESOL Quarterly, 34*(2), 213–238. [doi:10.2307/3587951](https://doi.org/10.2307/3587951)
+- Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J., & Willingham, D. T. (2013). Improving students' learning with effective learning techniques. *Psychological Science in the Public Interest, 14*(1), 4–58. [doi:10.1177/1529100612453266](https://doi.org/10.1177/1529100612453266)
 - [Victoria University of Wellington: Academic Word List](https://www.wgtn.ac.nz/lals/resources/academicwordlist)
+- [Zotero: PDF reader and note editor](https://www.zotero.org/support/pdf_reader) (renkli vurgulama, Add Note from Annotations)
 
-<LastChecked date="2026-11" />
+<LastChecked date="2026-12" />

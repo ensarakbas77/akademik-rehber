@@ -438,6 +438,7 @@ akademik-rehber/
   - Giriş üst çubuğa yakın (`pt-6`). Sağda çizim: kitap yığını, kep, açık kitap, büyüteç, "AND", "Q1", "[1]" etiketleri (`src/components/home/hero-illustration.tsx`, süs amaçlı SVG, açık ve koyu temaya uyuyor). Metnin altında sayfa ve araç sayısı (`readyPages` ve `tools`'tan otomatik) ve "Ücretsiz, üyelik yok".
   - Bölümler kart ızgarası yerine satır listesi: numara, bölüm renginde yuvarlak ikon, başlık, açıklama (mobilde iki satır), sayfa sayısı ve ok. Üzerine gelince solda renkli çizgi.
   - Mobilde üst çubuktaki "GitHub" yazısı gizli (yalnız ikon), yoksa 320 px'te taşıyordu.
+- **Danışmana e-posta ve renkli işaretleme (5 Aralık 2026):** Instagram'daki "danışmana e-posta yazarken 7 hata" gönderisi (Ensar'ın çözümlediği metin) kendi cümlelerimizle ve olumlu tavsiye olarak "Danışmanınla çalışmak" sayfasına "Danışmanına e-posta yazarken" bölümü oldu: net tarih, özürsüz giriş, bakılacak yer, dosya adı, görünür düzeltmeler, konulu görüşme isteği, 7-10 gün sonra hatırlatma ve hepsini birleştiren örnek e-posta. "Makale nasıl okunur?"daki renk tablosu "Renklerle işaretle" alt bölümüne genişletildi: standart renk kodu olmadığı, yalnızca vurgulamanın düşük yararlı olduğu (Dunlosky ve ark. 2013, Crossref'te doğrulandı), renk anahtarı (ne zaman kullanılır, ipucu ifadeler, nereye taşınır), üç adım ve Zotero'da Add Note from Annotations ile Show Annotation Colors (Zotero belgelerinde doğrulandı). Okuma sırası (Abstract, Conclusion, Introduction...) sayfada zaten vardı.
 - **Bekleyen:** Yok.
 
 ## 9. Çalışma kuralları (Claude için)
