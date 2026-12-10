@@ -143,34 +143,6 @@ def matris(ws):
     ws.sheet_view.zoomScale = 90
 
 
-def tanimlar(wb):
-    ws = wb.create_sheet("Sütun tanımları")
-    basliklar = ["Sütun", "İngilizce karşılığı", "Grup", "Ne yazılır?"]
-    for c, b in enumerate(basliklar, start=1):
-        h = ws.cell(row=1, column=c, value=b)
-        h.font = Font(name=FONT, bold=True)
-        h.fill = PatternFill("solid", fgColor="E2E8F0")
-        h.border = KENAR
-    for r, (ad, en, aciklama, grup, _) in enumerate(SUTUNLAR, start=2):
-        for c, deger in enumerate([ad, en, GRUPLAR[grup][0] or "Not", aciklama], start=1):
-            h = ws.cell(row=r, column=c, value=deger)
-            h.font = Font(name=FONT, size=10)
-            h.alignment = SARILI
-            h.border = KENAR
-    for c, w in zip("ABCD", [24, 30, 16, 80]):
-        ws.column_dimensions[c].width = w
-    r = len(SUTUNLAR) + 3
-    notlar = [
-        "Problem: makalenin çözdüğü sorun.",
-        "Sınırlılıklar: yazarların kendi çalışmaları için kabul ettiği zayıflık.",
-        "Eksik / fırsat: makalenin çözmeden bıraktığı soru. Tez fikirleri çoğu zaman buradan çıkar.",
-    ]
-    ws.cell(row=r, column=1, value="Sık karıştırılan üç sütun").font = Font(name=FONT, bold=True)
-    for k, n in enumerate(notlar, start=1):
-        ws.cell(row=r + k, column=1, value=n).font = Font(name=FONT, size=10)
-    ws.freeze_panes = "A2"
-
-
 def listeler(wb):
     ws = wb.create_sheet("Listeler")
     for c, (baslik, degerler) in enumerate(
@@ -186,44 +158,72 @@ def listeler(wb):
 
 
 def nasil(wb):
-    ws = wb.create_sheet("Nasıl kullanılır", 0)
-    satirlar = [
-        ("Literatür matrisi şablonu", "baslik"),
-        ("Akademik Rehber: ensarakbas77.github.io/akademik-rehber", "alt"),
-        ("", None),
-        ("Her satır bir makale, her sütun aynı soru. Tablo dolunca bir sütuna göre süzüp makaleleri karşılaştırırsın.", None),
-        ("", None),
-        ("Nasıl kullanılır?", "ara"),
-        ("1. Matris sayfasındaki üç örnek satırı (Çalışma A, B, C) sil; bunlar yalnızca biçimi göstermek için kurgusal.", None),
-        ("2. 'Konuna özgü 1' ve 'Konuna özgü 2' başlıklarını kendi konunun karşılaştırma boyutlarıyla değiştir (ör. saldırı türü, örneklem, dil).", None),
-        ("3. Bu iki sütunun açılır liste seçeneklerini Listeler sayfasından değiştir.", None),
-        ("4. Her makaleyi okurken bir satır doldur. Hücrelere birkaç kelime ya da tek cümle yaz; makaleden cümle yapıştırma.", None),
-        ("5. Bir sütunun ne anlama geldiğinden emin değilsen Sütun tanımları sayfasına bak.", None),
-        ("6. Başlık satırındaki filtre oklarıyla süz, sırala; boş kalan hücrelere ve tekrar eden sınırlılıklara bak.", None),
-        ("", None),
-        ("Renkler", "ara"),
-        ("Gri: künye ve takip · Mavi: içerik · Yeşil: konuna özgü sütunlar", None),
-        ("", None),
-        ("Ayrıntılı anlatım: Kaynaklarını ve notlarını düzenli tut > Literatür matrisi", None),
-    ]
-    for r, (metin, tur) in enumerate(satirlar, start=1):
-        h = ws.cell(row=r, column=1, value=metin or None)
-        if tur == "baslik":
-            h.font = Font(name=FONT, bold=True, size=16)
-        elif tur == "alt":
-            h.font = Font(name=FONT, color="64748B", size=10)
-        elif tur == "ara":
-            h.font = Font(name=FONT, bold=True, size=12)
-        else:
-            h.font = Font(name=FONT, size=11)
+    """Yönerge ve sütun tanımları tek sayfada (Matris'ten sonra)."""
+    ws = wb.create_sheet("Nasıl kullanılır", 1)
+    for c, w in zip("ABCD", [24, 30, 16, 80]):
+        ws.column_dimensions[c].width = w
+
+    def metin(r, deger, font):
+        ws.merge_cells(start_row=r, start_column=1, end_row=r, end_column=4)
+        h = ws.cell(row=r, column=1, value=deger)
+        h.font = font
         h.alignment = Alignment(wrap_text=True, vertical="top")
-    ws.column_dimensions["A"].width = 110
+
+    satirlar = [
+        ("Literatür matrisi şablonu", Font(name=FONT, bold=True, size=16)),
+        ("Akademik Rehber: ensarakbas77.github.io/akademik-rehber", Font(name=FONT, color="64748B", size=10)),
+        (None, None),
+        ("Her satır bir makale, her sütun aynı soru. Tablo dolunca bir sütuna göre süzüp makaleleri karşılaştırırsın.", Font(name=FONT, size=11)),
+        (None, None),
+        ("Nasıl kullanılır?", Font(name=FONT, bold=True, size=12)),
+        ("1. Matris sayfasındaki üç örnek satırı (Çalışma A, B, C) sil; bunlar yalnızca biçimi göstermek için kurgusal.", Font(name=FONT, size=11)),
+        ("2. 'Konuna özgü 1' ve 'Konuna özgü 2' başlıklarını kendi konunun karşılaştırma boyutlarıyla değiştir (ör. saldırı türü, örneklem, dil).", Font(name=FONT, size=11)),
+        ("3. Bu iki sütunun açılır liste seçeneklerini Listeler sayfasından değiştir.", Font(name=FONT, size=11)),
+        ("4. Her makaleyi okurken bir satır doldur. Hücrelere birkaç kelime ya da tek cümle yaz; makaleden cümle yapıştırma.", Font(name=FONT, size=11)),
+        ("5. Bir sütunun ne anlama geldiğinden emin değilsen aşağıdaki tabloya bak.", Font(name=FONT, size=11)),
+        ("6. Başlık satırındaki filtre oklarıyla süz, sırala; boş kalan hücrelere ve tekrar eden sınırlılıklara bak.", Font(name=FONT, size=11)),
+        (None, None),
+        ("Renkler: gri künye ve takip · mavi içerik · yeşil konuna özgü sütunlar", Font(name=FONT, size=11)),
+        ("Ayrıntılı anlatım: Kaynaklarını ve notlarını düzenli tut > Literatür matrisi", Font(name=FONT, size=11)),
+        (None, None),
+        ("Sütun tanımları", Font(name=FONT, bold=True, size=12)),
+    ]
+    r = 1
+    for deger, font in satirlar:
+        if deger:
+            metin(r, deger, font)
+        r += 1
+
+    for c, b in enumerate(["Sütun", "İngilizce karşılığı", "Grup", "Ne yazılır?"], start=1):
+        h = ws.cell(row=r, column=c, value=b)
+        h.font = Font(name=FONT, bold=True)
+        h.fill = PatternFill("solid", fgColor="E2E8F0")
+        h.border = KENAR
+    for ad, en, aciklama, grup, _ in SUTUNLAR:
+        r += 1
+        _, dolgu, _ = GRUPLAR[grup]
+        for c, deger in enumerate([ad, en, GRUPLAR[grup][0] or "Not", aciklama], start=1):
+            h = ws.cell(row=r, column=c, value=deger)
+            h.font = Font(name=FONT, size=10, bold=(c == 1))
+            h.alignment = SARILI
+            h.border = KENAR
+            if c == 1:
+                h.fill = PatternFill("solid", fgColor=dolgu)
+
+    r += 2
+    metin(r, "Sık karıştırılan üç sütun", Font(name=FONT, bold=True, size=12))
+    for n in [
+        "Problem: makalenin çözdüğü sorun.",
+        "Sınırlılıklar: yazarların kendi çalışmaları için kabul ettiği zayıflık.",
+        "Eksik / fırsat: makalenin çözmeden bıraktığı soru. Tez fikirleri çoğu zaman buradan çıkar.",
+    ]:
+        r += 1
+        metin(r, n, Font(name=FONT, size=11))
 
 
 def main():
     wb = Workbook()
     matris(wb.active)
-    tanimlar(wb)
     listeler(wb)
     nasil(wb)
     wb.active = 0
