@@ -1,7 +1,7 @@
 export const metadata = {
   title: "Kaynaklarını ve notlarını düzenli tut",
   description:
-    "Okuduğun her makaleyi okuduğun gün kaydet: Zotero'da künye ve PDF, takip tablosunda özet, aynı şablonla makale notu.",
+    "Okuduğun her makaleyi okuduğun gün kaydet: Zotero'da künye ve PDF, literatür matrisinde özet, aynı şablonla makale notu. Literatür matrisi nedir, hangi sütunlarla kurulur, nasıl kullanılır?",
 };
 
 # Kaynaklarını ve notlarını düzenli tut
@@ -21,21 +21,9 @@ Düzenli bir sistemin ikinci faydası yazarken çıkar. Künyesi doğru kaydedil
     Her makaleyi bulduğun anda Zotero'ya kaydet. Her ödev, proje ya da tez bölümü için ayrı bir koleksiyon aç. Künyede en azından **yazar, yıl, başlık ve DOI** doğru olmalı. Nasıl yapılacağı [Zotero](/kaynak-yonetimi/zotero/) sayfasında.
   </Step>
   <Step title="Bir literatür takip tablosu kur">
-    Okuduğun makaleleri bir tabloda topla. Notion, Excel ya da başka bir araç olabilir; önemli olan sütunların aynı kalması. Başlangıç için şu sütunlar yeterli:
+    Okuduğun makaleleri bir tabloda topla: her satır bir makale, her sütun aynı soru (problem, yöntem, veri, sonuç, eksik...). Notion, Excel ya da Google E-Tablolar olabilir; önemli olan sütunların aynı kalması. Bu tabloya **literatür matrisi** denir. Hangi sütunlarla kurulacağı ve nasıl kullanılacağı aşağıda: [Literatür matrisi](#literatur-matrisi).
 
-    | Sütun | Ne yazılır |
-    | --- | --- |
-    | Yazar (yıl) | İlk yazar ve yıl |
-    | Başlık ve DOI | Makaleye geri dönebilmen için |
-    | Problem | Makale neyi çözüyor? Tek cümle |
-    | Yöntem / model | Nasıl çözmüşler? |
-    | Veri seti | Hangi veriyle? |
-    | Metrik ve sonuç | Ne bulmuşlar? Sayıyla |
-    | Eksik / fırsat | Makalenin yapmadığı, ileride yapılabilecek şey |
-    | Durum | Okunacak, okunuyor, okundu |
-    | Zotero'da mı? | Künye kaydedildi mi? |
-
-    "Eksik / fırsat" en önemli sütun. Tez konunu büyük olasılıkla burada bulacaksın.
+    En önemli sütun "Eksik / fırsat". Tez konunu büyük olasılıkla burada bulacaksın.
   </Step>
   <Step title="Her makale için aynı not şablonunu kullan">
     Tablo kısa bilgiyi tutar, ayrıntı için her makaleye bir not sayfası aç. Hepsinde aynı başlıklar olsun:
@@ -61,8 +49,118 @@ Düzenli bir sistemin ikinci faydası yazarken çıkar. Künyesi doğru kaydedil
 Makaleyi bul → Zotero'ya kaydet → tabloya "okunacak" diye ekle → okurken not şablonunu doldur → tablodaki özet sütunlarını doldur → "okundu" yap. Her makale bu yolu izlerse hiçbiri kaybolmaz.
 </Callout>
 
+## Literatür matrisi
+
+Literatür matrisi, okuduğun makaleleri aynı sorulara göre yan yana koyduğun bir tablodur. **Satırlar makaleler, sütunlar karşılaştırma boyutlarıdır.** İngilizce kaynaklarda *literature review matrix* ya da *synthesis matrix* diye geçer; üniversitelerin yazma merkezleri literatür taraması için sık sık önerir ve hazır şablonlar paylaşır.
+
+Matrisin işe yaradığı yer yazma aşamasıdır. Notların makale makale dururken literatür bölümünü de makale makale yazarsın: "A şunu yaptı, B bunu yaptı." Matris dolunca bir sütuna bakıp makaleleri o boyutta karşılaştırabilirsin: kim hangi yöntemi kullanmış, hangi veri seti hiç denenmemiş, sınırlılıklar nerede ortaklaşıyor? Literatür taramasından beklenen de bu karşılaştırmadır.
+
+### Hangi sütunlar olmalı?
+
+Sütunları üç grupta düşün. İlk iki grup her alanda aynıdır; üçüncüsü senin konuna göre değişir ve matrisi asıl değerli yapan odur.
+
+**1. Künye ve takip:** makaleyi bulup geri dönebilmen için.
+
+| Sütun | İngilizce karşılığı | Ne yazılır? |
+| --- | --- | --- |
+| Yazar (yıl) | Authors, Year | İlk yazar ve yıl: "Yılmaz vd. (2024)" |
+| Başlık | Article / Title | Makalenin başlığı |
+| Yayın yeri | Journal / Conference | Dergi ya da konferansın adı. Dergi kalitesine sonra bakmak için işine yarar |
+| DOI | DOI / Link | Makaleye tek tıkla dönebilmen için |
+| Durum | Status | Okunacak, okunuyor, okundu |
+
+**2. İçerik:** makaleyi okurken cevapladığın sorular.
+
+| Sütun | İngilizce karşılığı | Ne yazılır? |
+| --- | --- | --- |
+| Problem | Problem / Motivation | Makalenin çözmeye çalıştığı sorun ve neden önemli olduğu. Tek cümle |
+| Yöntem | Method / Approach | Sorunu nasıl ele almışlar? Deney, simülasyon, anket, yeni bir model... |
+| Model / algoritma | Model / Algorithm / Architecture | Kullanılan ya da önerilen model, algoritma, mimari |
+| Veri seti | Dataset | Hangi veriyle çalışmışlar? Adı ve büyüklüğü |
+| Değerlendirme ölçütleri | Evaluation Metrics | Başarıyı neyle ölçmüşler? (doğruluk, F1, hata oranı, süre...) |
+| Sonuç | Results | Ne bulmuşlar? Mümkünse sayıyla |
+| Katkı | Contribution | Yazarların "yeni" dediği şey. Genellikle girişin sonunda madde madde yazılır |
+| Sınırlılıklar | Limitations | Yazarların kendi kabul ettiği zayıflıklar |
+| Eksik / fırsat | Literature Gap / Future Work | Makalenin cevapsız bıraktığı soru; senin fark ettiğin ya da yazarların "ileride çalışılabilir" dediği şey |
+| Not | Notes | Aklına gelen fikir, başka bir makaleyle bağlantı, sayfa numarası |
+
+**3. Konuna özgü sütunlar:** makalelerin birbirinden ayrıldığı boyutlar. Bunlar alandan alana değişir. Birkaç örnek:
+
+| Alan | Konuna özgü sütun örnekleri |
+| --- | --- |
+| Tıbbi görüntü işleme | Görüntü türü (röntgen, BT, MR), hastalık, etiketli veri miktarı |
+| Siber güvenlik | Saldırı türü, savunma yaklaşımı, test ortamı (gerçek ağ, simülasyon) |
+| Doğal dil işleme | Dil, görev (sınıflandırma, özetleme, çeviri), model büyüklüğü |
+| Sosyal bilimler | Örneklem, ülke, araştırma deseni (nicel, nitel, karma), veri toplama aracı |
+
+Bu sütunları uydurma; konunun **derleme (survey, review) makalelerine** bak. Derlemeler çalışmaları zaten belli boyutlara göre sınıflandırır, o boyutlar senin sütunların olabilir.
+
+<Callout type="warning" title="Problem, sınırlılık ve eksik aynı şey değil">
+Bu üç sütun en sık karıştırılanlar:
+
+- **Problem:** Makalenin **çözdüğü** sorun. Yazarlar girişte "mevcut yöntemler şunu yapamıyor, biz bunu çözüyoruz" der.
+- **Sınırlılık:** Yazarların kendi çalışmaları için **kabul ettiği** zayıflık. Genellikle tartışma ya da sonuç bölümünde geçer.
+- **Eksik / fırsat:** Makalenin **çözmeden bıraktığı** soru. Bazen yazarlar "ileride çalışılabilir" diye yazar, bazen de matrisi doldururken sen fark edersin.
+
+"Araştırma boşluğu" ifadesini iki sütunda birden kullanırsan hangisine ne yazdığını karıştırırsın. Problem bir makalenin başladığı yerdir, eksik ise senin başlayabileceğin yer.
+</Callout>
+
+### Matrisi nasıl kurarsın?
+
+<Steps>
+  <Step title="Az sütunla başla">
+    Künye sütunları, içerik sütunlarından sana en gerekli olanlar ve iki üç konuna özgü sütunla başla. On makale okuduktan sonra hangi sütunun hep boş kaldığını, hangi bilginin eksik olduğunu görürsün; o zaman düzenle. Ama geç kalma: sütun ne kadar geç eklenirse eski makalelere dönüp doldurman o kadar uzun sürer.
+  </Step>
+  <Step title="Her sütunun ne anlama geldiğini yaz">
+    "Analiz" ya da "Kategori" gibi belirsiz sütun adları zamanla her satırda başka bir şey anlamaya başlar. Tablonun ikinci bir sayfasına her sütun için tek cümlelik bir tanım yaz. Danışmanınla ya da bir arkadaşınla paylaştığında da işe yarar.
+  </Step>
+  <Step title="Kategorik sütunlarda açılır liste kullan">
+    "Saldırı türü" ya da "Görüntü türü" gibi sütunlara serbest metin yazarsan bir satırda "MR", diğerinde "MRI", ötekinde "manyetik rezonans" olur ve süzme işe yaramaz. Seçenekleri baştan belirleyip açılır listeye çevir:
+
+    | Araç | Nasıl? |
+    | --- | --- |
+    | Excel | Hücreleri seç, **Data → Data Validation**, **Allow** kısmında **List** |
+    | Google E-Tablolar | Hücreleri seç, **Insert → Dropdown** |
+    | Notion | Sütun türünü **Select** ya da birden fazla seçim için **Multi-select** yap |
+  </Step>
+  <Step title="Hücreleri kısa ve kendi cümlenle doldur">
+    Matris bir özet tablosudur, makalenin kopyası değil. Her hücreye birkaç kelime ya da tek cümle yaz. Makaleden cümle yapıştırma: hem tablo okunmaz olur hem de yazarken bu cümleleri farkında olmadan metnine taşıyabilirsin. Ayrıntılı notlar için makale not şablonunu kullan.
+  </Step>
+  <Step title="Sırala, süz, say">
+    Matris on beş, yirmi makaleye ulaşınca asıl işe yaramaya başlar:
+
+    - Bir sütuna göre **süz**: yalnızca belirli bir yöntemi kullanan çalışmaları gör.
+    - **Say**: hangi veri seti kaç kez kullanılmış, hangi yöntem baskın? Excel ve Google E-Tablolar'da pivot tablo (PivotTable) bunu birkaç tıkla gösterir.
+    - **Boşluklara bak**: hiç denenmemiş bir yöntem ile veri birleşimi, kimsenin ölçmediği bir metrik ya da pek çok makalede tekrarlanan aynı sınırlılık. Tez fikirleri çoğu zaman buradan çıkar.
+  </Step>
+  <Step title="Matristen metne geç">
+    Literatür bölümünü matrisin **satırlarına göre değil sütunlarına göre** yaz. Her paragraf bir boyutu ele alsın: makaleleri o boyutta gruplara ayır, farklarını anlat, kendi değerlendirmeni ekle. Nasıl yapılacağı: [Özet ve karşılaştırmalı inceleme](/akademik-yazim/ozet-ve-inceleme/).
+  </Step>
+</Steps>
+
+### Örnek
+
+Akciğer röntgeni sınıflandırma üzerine üç kurgusal çalışma, matrisin birkaç sütunuyla:
+
+| Çalışma | Yöntem | Veri seti | Etiketli veri | Sonuç | Eksik / fırsat |
+| --- | --- | --- | --- | --- | --- |
+| Çalışma A (2022) | Sıfırdan eğitilen CNN | Herkese açık veri seti | Çok | Yüksek doğruluk | Az veriyle denenmemiş |
+| Çalışma B (2023) | Transfer öğrenme | Herkese açık veri seti | Az | A'ya yakın doğruluk | Tek hastane verisi yok |
+| Çalışma C (2024) | Transfer öğrenme ve veri artırma | Tek hastanenin verisi | Az | B'den biraz iyi | Farklı cihazlarla test edilmemiş |
+
+"Etiketli veri" sütununa bakınca az veriyle çalışan yöntemlerin son yıllarda öne çıktığını, "Eksik / fırsat" sütununa bakınca da farklı hastane ve cihazlarda denemenin açık kaldığını görürsün. Bu iki cümle, literatür bölümünde bir paragrafın ve belki de bir tez fikrinin başlangıcıdır.
+
 ## Hangi araçlarla?
 
 <ToolLinks slugs={["zotero", "notion", "obsidian"]} />
+
+## Kaynaklar
+
+- [San José State University Writing Center: Literature Review Matrix](https://www.sjsu.edu/writingcenter/docs/handouts/Literature%20Review%20Matrix.pdf) (literatür matrisi şablonu)
+- [Stanford Teaching Writing: Synthesis Matrix](https://teachingwriting.stanford.edu/synthesis-matrix) (özet yerine sentez, yöntem sütunu)
+- [Microsoft: Apply data validation to cells](https://support.microsoft.com/en-us/office/apply-data-validation-to-cells-29fecbcc-d1b9-42c1-9d76-eff3ce5f7249) (Excel'de açılır liste)
+- [Google: Create an in-cell dropdown list](https://support.google.com/docs/answer/186103) (Google E-Tablolar'da açılır liste)
+
+<LastChecked date="2026-12" />
 
 <DerlemeNotu />
