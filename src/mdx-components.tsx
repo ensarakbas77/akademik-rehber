@@ -8,6 +8,7 @@ import { ToolLinkCard, ToolLinks } from "@/components/tools/tool-link-card";
 import { ToolTable } from "@/components/tools/tool-table";
 import { Callout } from "@/components/ui/callout";
 import { Checklist } from "@/components/ui/checklist";
+import { DownloadCard } from "@/components/ui/download-card";
 import { Kaynak } from "@/components/ui/kaynak";
 import { LastChecked } from "@/components/ui/last-checked";
 import { Step, Steps } from "@/components/ui/steps";
@@ -126,6 +127,7 @@ const components: MDXComponents = {
   Callout,
   Checklist,
   DerlemeNotu,
+  DownloadCard,
   Kaynak,
   KouBelgeler,
   LastChecked,
