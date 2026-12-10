@@ -159,7 +159,7 @@ export const tools: Tool[] = [
       platform: "Web, Windows, macOS, iOS, Android.",
       account: "Gerekir (ücretsiz).",
       turkish: "Yok",
-      lastChecked: "2026-11",
+      lastChecked: "2026-12",
     },
   },
   {

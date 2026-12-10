@@ -1,12 +1,14 @@
 export const metadata = {
   title: "Notion'da literatür takip veritabanı",
   description:
-    "Notion'da okuduğun makaleleri takip eden bir veritabanı kurmak: sütunlar, makale notu şablonu, görünümler ve öğrencilere ücretsiz Plus planı.",
+    "Literatür matrisini Notion'da kurmak: matrisle aynı sütunlar ve Notion'daki türleri, makale notu şablonu, matris ve okuma listesi görünümleri, öğrencilere ücretsiz Plus planı.",
 };
 
 # Notion'da literatür takip veritabanı
 
 Notion; sayfaları, listeleri ve tabloları bir arada tutan bulut tabanlı bir not uygulaması. Bu sayfada Notion'u tek bir iş için kuruyoruz: okuduğun makaleleri, her birinden ne öğrendiğini ve literatürde gördüğün boşlukları takip eden bir **literatür veritabanı**.
+
+Bu veritabanı, [Literatür matrisi](/yapilmasi-gerekenler/duzenli-tut/#literatur-matrisi) bölümünde anlatılan tablonun Notion'daki karşılığı. Sütunlar matrisle aynı; Excel şablonundan Notion'a geçen biri aynı yapıyı bulur.
 
 <ToolInfoBox slug="notion" />
 
@@ -14,9 +16,11 @@ Notion; sayfaları, listeleri ve tabloları bir arada tutan bulut tabanlı bir n
 
 - **Okuduğun makaleleri tek tabloda görmek için:** Hangi makaleyi okudun, hangisi sırada, hangisi tezin için önemli.
 - **Makaleleri karşılaştırmak için:** Yöntem, veri seti ve sonuç sütunları yan yana durduğunda literatür taraması tablosu kendiliğinden oluşur.
-- **Konu ararken:** Her makale için doldurduğun "Eksik / Fırsat" sütunu, zamanla tez konusu adaylarının listesine dönüşür.
+- **Konu ararken:** Her makale için doldurduğun "Eksik / fırsat" sütunu, zamanla tez konusu adaylarının listesine dönüşür.
 
 Künyeler ve PDF'ler Zotero'da kalır; Notion okuma notlarının ve karşılaştırmanın yeridir.
+
+**Excel mi Notion mu?** İkisi de aynı matrisi tutar. Notion'da her satır aynı zamanda bir sayfadır: makalenin ayrıntılı notu tablodaki satırın içinde durur, okuma listesini panoda sürükleyerek yönetirsin. Excel ya da Google E-Tablolar ise pivot tabloyla saymak, dosyayı danışmanına göndermek ve internetsiz çalışmak için daha rahattır. Birini seç; ikisini birlikte tutarsan hangisinin güncel olduğunu karıştırırsın.
 
 ## Kurulum
 
@@ -50,26 +54,52 @@ Künyeler ve PDF'ler Zotero'da kalır; Notion okuma notlarının ve karşılaşt
 
 Notion'da sütunlara "property" denir. Bir sütun eklemek için **Add property**'ye tıkla, ad ver ve türünü seç. Var olan bir sütunun türünü değiştirmek için sütun adına tıkla, **Edit property → Change type** yolunu izle.
 
-| Sütun               | Tür          | Ne yazılır?                                                       |
-| ------------------- | ------------ | ----------------------------------------------------------------- |
-| Başlık              | Title        | Makalenin adı                                                     |
-| Yazarlar            | Text         | İlk yazar ve "et al." yeterli                                     |
-| Yıl                 | Number       |                                                                   |
-| Yayın yeri          | Text         | Dergi ya da konferans adı                                         |
-| Tür                 | Select       | Dergi, Konferans, Ön baskı, Tez, Kitap                            |
-| Q değeri            | Select       | Q1, Q2, Q3, Q4, Yok                                               |
-| DOI / Link          | URL          |                                                                   |
-| Konu                | Multi-select | Alanındaki alt konular                                            |
-| Problem             | Text         | Makale neyi çözüyor? Tek cümle                                    |
-| Yöntem / Model      | Text         |                                                                   |
-| Veri seti           | Text         |                                                                   |
-| Metrik ve sonuç     | Text         | Örneğin "F1 = 0,91"                                               |
-| Eksik / Fırsat      | Text         | Makalenin yapmadığı, senin yapabileceğin şey. **En önemli sütun** |
-| Durum               | Status       | Okunacak, Okunuyor, Okundu                                        |
-| Önem                | Select       | 1, 2, 3                                                           |
-| Nerede kullanacağım | Multi-select | Tez, ders projesi, ödev                                           |
-| Zotero'da           | Checkbox     | Künye Zotero'ya kaydedildi mi?                                    |
-| Eklenme             | Created time | Kendiliğinden dolar                                               |
+Sütunlar literatür matrisindeki üç grupla aynı. Her sütunun ne anlama geldiği matris bölümünde ayrıntılı anlatılıyor; burada Notion'da hangi türle kurulacağı var. Tür seçerken kural basit: serbest metin için **Text**, tek bir seçenek için **Select**, birden fazla seçenek için **Multi-select**. Select ve Multi-select sütunlarında herkes aynı kelimeyi seçtiği için süzme ve gruplama düzgün çalışır.
+
+**1. Künye ve takip**
+
+| Sütun | Tür | Ne yazılır? |
+| --- | --- | --- |
+| Başlık | Title | Makalenin başlığı. Her veritabanında hazır gelir |
+| Yazarlar | Text | İlk yazar ve "vd." yeterli |
+| Yıl | Number | |
+| Yayın yeri | Text | Dergi ya da konferans adı |
+| Tür | Select | Dergi, Konferans, Ön baskı, Tez, Kitap |
+| Q değeri | Select | Q1, Q2, Q3, Q4, Yok |
+| DOI / Link | URL | |
+| Durum | Status | Okunacak, Okunuyor, Okundu |
+| Zotero'da | Checkbox | Künye Zotero'ya kaydedildi mi? |
+
+**2. İçerik**
+
+| Sütun | Tür | Ne yazılır? |
+| --- | --- | --- |
+| Problem | Text | Makalenin çözmeye çalıştığı sorun. Tek cümle |
+| Yöntem | Text | Sorunu nasıl ele almışlar? |
+| Model / algoritma | Text | Kullanılan ya da önerilen model, algoritma, mimari |
+| Veri seti | Multi-select | Veri setinin adı. Aynı adla seçersen aynı veri setini kullanan makaleleri tek tıkla süzersin |
+| Değerlendirme ölçütleri | Multi-select | Doğruluk, F1, AUC, süre... |
+| Sonuç | Text | Mümkünse sayıyla: "F1 = 0,91" |
+| Katkı | Text | Yazarların yeni dediği şey |
+| Sınırlılıklar | Text | Yazarların kendi kabul ettiği zayıflıklar |
+| Eksik / fırsat | Text | Makalenin cevapsız bıraktığı soru. **En önemli sütun** |
+
+**3. Konuna özgü:** makalelerin birbirinden ayrıldığı iki üç boyut. Tek değer alıyorsa Select, birden fazla alabiliyorsa Multi-select yap. Örneğin akciğer röntgeni çalışmalarında "Görüntü türü" (Select: Röntgen, BT, MR) ve "Etiketli veri" (Select: Az, Orta, Çok). Başka alanlardan örnekler matris bölümünde: [Hangi sütunlar olmalı?](/yapilmasi-gerekenler/duzenli-tut/#hangi-sutunlar-olmali)
+
+**Notion'a özgü yardımcı sütunlar** (isteğe bağlı):
+
+| Sütun | Tür | Ne yazılır? |
+| --- | --- | --- |
+| Konu | Multi-select | Literatür bölümünde hangi alt başlıkta anlatacağın |
+| Önem | Select | 1, 2, 3 |
+| Nerede kullanacağım | Multi-select | Tez, makale, ders projesi |
+| Eklenme | Created time | Kendiliğinden dolar |
+
+Matristeki "Not" sütunu Notion'da gerekmez: ayrıntılı notu satırın sayfasına, aşağıdaki makale notu şablonuyla yazarsın.
+
+<Callout type="tip" title="Hepsini birden kurmak zorunda değilsin">
+Künye sütunları, Problem, Yöntem, Veri seti, Sonuç ve Eksik / fırsat ile başla; konuna özgü sütunları on makale kadar okuduktan sonra ekle. Sütun sayısı arttıkça tabloyu tek görünümde okumak zorlaşır; bunun çözümü aşağıdaki görünümler.
+</Callout>
 
 Q değerini nasıl bulacağın: [Dergi indeksi, etki faktörü ve Q değeri](/kaynak-bulma/q-degeri/).
 
@@ -104,10 +134,11 @@ Kullanabileceğim bulgular (sayfa numarasıyla)
 
 ## Görünümler
 
-Aynı veritabanını farklı biçimlerde görebilirsin. Veritabanının üstündeki görünüm sekmelerinin yanından yeni bir görünüm ekle:
+Aynı veritabanını farklı biçimlerde görebilirsin. Veritabanının üstündeki görünüm sekmelerinin yanından yeni bir görünüm ekle. Görünümün sağ üstündeki **•••** menüsündeki **View settings** kısmında hangi sütunların görüneceğini (**Property visibility**), filtreyi, sıralamayı ve gruplamayı (**Group**) her görünüm için ayrı ayarlarsın.
 
-- **Tablo:** Bütün makaleler. Varsayılan görünüm.
-- **Pano (Board):** Durum sütununa göre gruplanmış: Okunacak, Okunuyor, Okundu. Kartları sürükleyerek durumunu değiştirirsin.
+- **Tablo:** Bütün makaleler ve bütün sütunlar. Varsayılan görünüm.
+- **Okuma listesi:** Durum sütununa göre gruplanmış bir pano (Board): Okunacak, Okunuyor, Okundu. Kartları sürükleyerek durumunu değiştirirsin.
+- **Matris:** Karşılaştırma için bir tablo görünümü. Yalnızca Başlık, Yıl, içerik sütunları ve konuna özgü sütunlar görünsün; künye sütunlarını gizle. Bir konuna özgü sütuna göre grupla: makaleler o boyuttaki değerlerine göre ayrı başlıklar altında toplanır. Başlık sütununun adına tıklayıp **Freeze up to column** seçersen sağa kaydırırken başlıklar yerinde kalır; uzun metinli sütunlarda **Wrap text** ile hücre içeriği alt satıra geçer.
 - **Tez:** Bir tablo görünümü; filtre "Nerede kullanacağım = Tez", sıralama "Önem" azalan.
 
 ## Uygulamalı kullanım: bir makaleyi baştan sona işlemek
@@ -126,8 +157,9 @@ Aynı veritabanını farklı biçimlerde görebilirsin. Veritabanının üstünd
     cümlelerinle kısa bir özet yaz.
   </Step>
   <Step title="Tablo sütunlarını tamamla">
-    Okuma bitince Problem, Yöntem, Veri seti, Metrik ve sonuç, Eksik / Fırsat
-    sütunlarını doldur ve Durum'u "Okundu" yap.
+    Okuma bitince içerik sütunlarını (Problem, Yöntem, Veri seti, Sonuç,
+    Sınırlılıklar, Eksik / fırsat...) ve konuna özgü sütunları doldur, Durum'u
+    "Okundu" yap.
   </Step>
 </Steps>
 
@@ -141,12 +173,9 @@ Aynı veritabanını farklı biçimlerde görebilirsin. Veritabanının üstünd
 ## Sık yapılan hatalar
 
 <Callout type="warning" title="Bunlara dikkat">
-  - **Kaynakçayı Notion'dan yapmaya çalışmak:** Notion atıf ve kaynakça üretmez.
-  Künyelerin asıl yeri Zotero. - **Sütunları en baştan çok ayrıntılı kurmak:**
-  Tabloyu doldurmak okumaktan uzun sürmeye başlarsa sütunları azalt. "Problem",
-  "Yöntem" ve "Eksik / Fırsat" en azından dolu olsun. - **Büyük PDF'leri
-  Notion'a yüklemek:** Ücretsiz planda dosya başına sınır 5 MB. PDF'ler zaten
-  Zotero'da; Notion'a yalnız DOI ya da bağlantı koy.
+- **Kaynakçayı Notion'dan yapmaya çalışmak:** Notion atıf ve kaynakça üretmez. Künyelerin asıl yeri Zotero.
+- **Sütunları en baştan çok ayrıntılı kurmak:** Tabloyu doldurmak okumaktan uzun sürmeye başlarsa sütunları azalt. "Problem", "Yöntem" ve "Eksik / fırsat" en azından dolu olsun.
+- **Büyük PDF'leri Notion'a yüklemek:** Ücretsiz planda dosya başına sınır 5 MB. PDF'ler zaten Zotero'da; Notion'a yalnız DOI ya da bağlantı koy.
 </Callout>
 
 ## İlgili araçlar ve sonraki adım
@@ -160,6 +189,8 @@ Sonraki adım: Kavramlar arasında bağlantılı notlar tutmak istiyorsan [Obsid
 - [Notion: Fiyatlandırma](https://www.notion.com/pricing) (ücretsiz plan sınırları, öğrenci teklifi)
 - [Notion: Notion for education](https://www.notion.com/help/notion-for-education) (ücretsiz eğitim planı koşulları ve etkinleştirme)
 - [Notion: Veritabanı oluşturma](https://www.notion.com/help/create-a-database) (`/database`, property ekleme ve türünü değiştirme)
+- [Notion: Görünümler, filtreler ve sıralama](https://www.notion.com/help/views-filters-and-sorts) (Property visibility, Group, Freeze up to column)
+- [Notion: Tablo görünümü](https://www.notion.com/help/tables) (Wrap text)
 - [Notion: Veritabanı şablonları](https://www.notion.com/help/database-templates) (**+ New template**)
 - [Notion: 11 Ağustos 2022 sürüm notları](https://www.notion.com/releases/2022-08-11) (varsayılan şablon)
 - [Notion: Dil değiştirme](https://www.notion.com/help/change-your-language) (desteklenen arayüz dilleri)
