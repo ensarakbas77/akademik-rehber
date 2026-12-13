@@ -1,7 +1,7 @@
 export const metadata = {
   title: "Atıf ve akademik etik",
   description:
-    "İntihal, kendi metnini tekrar kullanma, yazarlık ve yapay zekâ beyanı: YÖK yönergesinin saydığı etik ihlaller ve uluslararası yazarlık ölçütleri.",
+    "İntihal, kendi metnini tekrar kullanma, yazarlık ve yapay zekâ beyanı; yeniden ifade, doğrudan alıntı ve aktaran atıf: bilgiyi asıl sahibine atfetmek.",
 };
 
 # Atıf ve akademik etik
@@ -62,6 +62,57 @@ Yönergenin 5. maddesine göre, başkasının üslubunu ve ifadesini aynen kulla
   </Step>
 </Steps>
 
+## Alıntı, yeniden ifade ve aktaran atıf
+
+Okuduğun bir makaledeki bilgiyi metnine üç yolla taşıyabilirsin. Hangisini seçersen seç, bilgi **asıl sahibine** atfedilmeli.
+
+| Yol | Ne zaman? | Nasıl yazılır? |
+| --- | --- | --- |
+| **Yeniden ifade** (paraphrase) | Çoğu zaman. APA, yayımlanmış yazarların kaynaklarını çoğunlukla bu yolla kullandığını ve öğrencilerin de böyle yapmasını önerir | Fikri kendi cümlelerinle yaz, yazar ve yılı ver: (Yılmaz vd., 2022). Sayfa numarası zorunlu değil |
+| **Doğrudan alıntı** | Bir tanımı aynen vermen ya da yazarın tam ifadesini tartışman gerektiğinde | Tırnak içinde, **sayfa numarasıyla**: (Yılmaz vd., 2022, s. 14). APA'da 40 kelime ve üstü alıntı ayrı paragraf (blok) olur |
+| **Aktaran atıf** (ikincil kaynak) | Asıl kaynağa ulaşamadığında ya da bilmediğin bir dilde olduğunda | Önce asıl kaynak, sonra okuduğun kaynak: (Kaya, 2015, aktaran Yılmaz vd., 2022). İngilizce metinde "as cited in". Kaynakçaya **yalnızca okuduğun kaynak** yazılır |
+
+Aktaran atıf bir kaçış yolu değil, son çaredir. APA ve TÜBİTAK'ın APA 7 kılavuzu, mümkünse asıl kaynağın bulunup okunmasını ve ona doğrudan atıf verilmesini ister. Sebebi basit: aktarılan bilgi bazen eksik, bağlamından kopuk ya da yanlış aktarılmıştır; asıl kaynağı okumadan bunu bilemezsin.
+
+### Bilgi kimin? Giriş ile bulguları ayır
+
+En sık yapılan hata, aktaran atıf yaptığını fark etmemek. Bir makalenin **Giriş** ve **İlgili çalışmalar** bölümleri o makalenin literatür taramasıdır: buradaki cümlelerin çoğu başka çalışmaları özetler ve sonunda başka bir atıf taşır. Böyle bir cümleyi okuduğun makaleye atıfla kendi metnine taşırsan, bilgiyi yanlış kişiye vermiş olursun.
+
+Makalenin **kendi** katkısı Yöntem, Bulgular ve Tartışma bölümlerindedir: yazarların yaptığı deney, elde ettiği sonuç ve sonuca getirdiği yorum. Bir makaleye atıf vereceğin cümleleri çoğu zaman bu bölümlerden alırsın. Ama Tartışma'da da yazarlar sonuçlarını başka çalışmalarla karşılaştırır; orada da cümlenin sonundaki atıfa bak.
+
+Kural tek soruya iner: **Kullanmak istediğin cümlenin sonunda başka bir atıf var mı?** Varsa bilgi o kaynağındır. Kurgusal bir örnek:
+
+```text
+Okuduğun makale: Demir ve Aydın (2024), Giriş bölümü
+  "...modellerin doğruluğu farklı hastanelerin verisinde düşüyor (Kaya, 2019)."
+
+Yanlış:          ...doğruluk farklı hastanelerde düşmektedir (Demir ve Aydın, 2024).
+Doğru:           Kaya'yı (2019) bul ve oku, sonra: ...düşmektedir (Kaya, 2019).
+Ulaşamıyorsan:   ...düşmektedir (Kaya, 2019, aktaran Demir ve Aydın, 2024).
+                 Kaynakçada yalnızca Demir ve Aydın (2024) yer alır.
+```
+
+### Alıntı yaparken adım adım
+
+<Steps>
+  <Step title="Cümlenin sahibini bul">
+    Not almadan önce cümlenin sonuna bak. Başka bir atıf varsa bilgi o kaynağın; okuduğun makale yalnızca onu aktarıyor.
+  </Step>
+  <Step title="Asıl kaynağa git">
+    Atıftaki kaynağı makalenin kaynakçasında bul, DOI'siyle aç ve Zotero'ya kaydet. Erişimin yoksa [Unpaywall](/kaynak-bulma/unpaywall/) ile açık erişim sürümünü ara. Asıl kaynakta bilginin gerçekten öyle yazdığını kontrol et, sonra ona atıf ver.
+  </Step>
+  <Step title="Ulaşamazsan aktaran atıf yap">
+    Asıl kaynağa hiçbir yolla ulaşamıyorsan aktaran atıf biçimini kullan ve kaynakçaya yalnızca okuduğun kaynağı yaz. Bunu metnin her yerinde değil, gerçekten zorunlu kaldığın birkaç yerde yap.
+  </Step>
+  <Step title="Notu üç parçayla al">
+    Bir bilgiyi not ederken şu üçünü birlikte kaydet: makaledeki **orijinal cümle** (tırnak içinde, sayfa numarasıyla), **kendi cümlenle** yazdığın hâli ve **künye ile DOI**. Aktaran atıf kullanacaksan notun başına "AKT." yaz. Kaynak sayısı arttığında hangi bilginin kimden geldiğini ancak böyle hatırlarsın. [Literatür matrisi](/yapilmasi-gerekenler/duzenli-tut/#literatur-matrisi) ya da Zotero notu bunun için yeterli.
+  </Step>
+</Steps>
+
+<Callout title="Kocaeli Üniversitesi FBE'de tez yazıyorsan">
+Tez yazım kılavuzunda metin içi atıf yazar soyadı ve yılla yapılıyor; ikiden fazla yazarda "ve diğ." kullanılıyor: [Tez yazım kuralları, Kaynak gösterme](/kou-fbe/tez-yazim-kurallari/#kaynak-gosterme). Kılavuzda aktaran atıf için ayrı bir örnek yok; nasıl yazılacağını danışmanına ya da enstitüye sor.
+</Callout>
+
 <Callout type="warning" title="Benzerlik oranı düşük diye metin özgün olmaz">
 Benzerlik tarama programları kelime eşleşmesini ölçer. Bir metni kelimeleri değiştirerek ya da bir araçla yeniden yazdırarak oranı düşürmek, fikri atıfsız kullanma sorununu çözmez; bu da intihaldir.
 </Callout>
@@ -80,6 +131,12 @@ Yayın şartında öğrenci ilk yazar, danışman yazarlar arasında olmalı: [Y
 - [ICMJE: Defining the Role of Authors and Contributors](https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html) (yazarlık ölçütleri, yapay zekâ)
 - [COPE: Authorship and AI tools](https://publicationethics.org/guidance/cope-position/authorship-and-ai-tools)
 - [COPE: Handling text recycling (also known as self-plagiarism)](https://publicationethics.org/guidance/cope-position/handling-text-recycling-also-known-self-plagiarism)
+- [APA Style: Paraphrases](https://apastyle.apa.org/style-grammar-guidelines/citations/paraphrasing)
+- [APA Style: Quotations](https://apastyle.apa.org/style-grammar-guidelines/citations/quotations) (sayfa numarası, 40 kelime sınırı)
+- [APA Style: Secondary sources](https://apastyle.apa.org/style-grammar-guidelines/citations/secondary-sources) (as cited in, kaynakçada yalnız ikincil kaynak)
+- [TÜBİTAK: APA 7 atıf kılavuzu](https://tubitak.gov.tr/sites/default/files/2024-10/ek2_2204_apa7_atif_kilavuzu_16.10.2024.pdf) (Türkçe metinde "aktaran", doğrudan alıntıda sayfa numarası)
 - [Elsevier: Clarification of our policy on prior publication](https://www.elsevier.com/connect/clarification-of-our-policy-on-prior-publication) (2016)
 
-<LastChecked date="2026-11" />
+<LastChecked date="2026-12" />
+
+<DerlemeNotu />
