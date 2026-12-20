@@ -1,7 +1,7 @@
 export const metadata = {
   title: "Konu seçimi ve araştırma planı",
   description:
-    "Tez konusunu okuyarak seçmek ve araştırmayı planlamak: konuyu daraltmak, problem ve araştırma sorusu, yöntem, veri planı ve etik izinler.",
+    "Tez konusunu okuyarak seçmek ve araştırmayı planlamak: bulduğun boşluğu sınamak, konuyu daraltmak, problem ve araştırma sorusu, yöntem, veri planı ve etik izinler.",
 };
 
 # Konu seçimi ve araştırma planı
@@ -43,6 +43,46 @@ Yüksek lisans tezinde "atomu parçalaman" beklenmez. Hiçbir fikir tamamen yeni
 <Callout type="tip" title="Ret ve tekrar normal">
 Bir konu fikrinin reddedilmesi ya da aynı fikri birkaç kez baştan kurman sürecin parçası. Bir hocanın beğenmediği fikri başka bir hoca beğenebilir. Kendi fikrini sen de sürekli eleştir; eksik yerleri başkasından önce sen yakala.
 </Callout>
+
+## Bulduğun şey gerçekten bir boşluk mu?
+
+Literatürde bir boşluk bulduğunu düşünmek heyecan verir, ama her eksik bir **araştırma boşluğu** (research gap) değildir. Fikrini danışmanına götürmeden önce şu beş soruyla sına.
+
+<Steps>
+  <Step title="Az çalışılmış mı, yoksa önemsiz mi?">
+    Bir konunun az çalışılmış olması tek başına gerekçe değildir. Belki kimse çalışmamıştır çünkü sonucu kimseyi ilgilendirmiyor, ya da soru yöntem açısından anlamlı değil. Kendine "cevabını bulsam ne değişir, bu sonucu kim kullanır?" diye sor. Bu soruya bir cevabın yoksa boşluk da yoktur.
+  </Step>
+  <Step title="Gerçekten hiç çalışılmamış mı?">
+    "Bu konuda hiç çalışma yok" demeden önce kapsamlı bir tarama yap. "Bulamadım" ile "yok" aynı şey değildir; çoğu zaman aynı fikir başka bir terimle yazılmıştır.
+
+    - Eş anlamlı terimleri OR ile ekle: [Arama sorgusu yazmak](/kaynak-bulma/arama-sorgusu/).
+    - Tek bir veri tabanında kalma: Google Scholar'ın yanında [Scopus ve Web of Science](/kaynak-bulma/scopus-ve-wos/), alanına göre [IEEE Xplore](/kaynak-bulma/ieee-xplore/).
+    - Türkçe çalışmalar için [DergiPark](/akademik-kimlik/dergipark/), tezler için [YÖK Ulusal Tez Merkezi](/akademik-kimlik/yok-tez-merkezi/).
+    - En yakın birkaç makaleden yola çıkıp [ResearchRabbit](/kaynak-bulma/researchrabbit/) ya da [Connected Papers](/kaynak-bulma/connected-papers/) ile çevresine bak.
+  </Step>
+  <Step title="Gerekçen güncel mi?">
+    Boşluğu yalnızca birkaç yıl önceki yayınlara dayandırırsan, aradaki çalışmalar onu çoktan kapatmış olabilir. Özellikle hızlı ilerleyen alanlarda son iki üç yılın yayınlarına bak. Google Scholar'da tarihi sınırla, gerekçeni dayandırdığın makalenin **Cited by** listesinden ona sonradan atıf yapan çalışmaları kontrol et ve konun için uyarı kur: [Google Scholar ile arama](/kaynak-bulma/google-scholar/).
+  </Step>
+  <Step title="Problemi boşlukla karıştırma">
+    Bu iki kavram en sık karıştırılanlardır:
+
+    | | Ne söyler? | Örnek |
+    | --- | --- | --- |
+    | **Araştırma problemi** | Alanda ya da uygulamada çözülmesi gereken sorun; konunun neden önemli olduğu | Etiketli röntgen verisi az olduğunda modellerin başarısı düşüyor. |
+    | **Araştırma boşluğu** | Literatürün bu problem hakkında henüz cevaplamadığı kısım; senin çalışmanın neden gerektiği | Transfer öğrenme yöntemleri az etiketli veriyle, farklı hastanelerin verisinde karşılaştırılmamış. |
+
+    Problem "bu konu neden önemli?" sorusunu, boşluk "bu çalışma neden gerekli?" sorusunu cevaplar. Tezinin girişinde ikisi ayrı ayrı yazılır: önce problem, sonra literatürün nereye kadar geldiği, en son boşluk.
+  </Step>
+  <Step title="Boşluğu literatüre dayandır">
+    Boşluk senin izlenimin değil, literatürden gösterilebilen bir şey olmalı. Hangi çalışmaların neyi yaptığını ve neyi yapmadığını kaynaklarıyla yaz. Şu üçü güçlü gerekçelerdir:
+
+    - Birden fazla makalede tekrar eden aynı **sınırlılık**
+    - Yazarların "ileride çalışılabilir" (future work) dediği bir soru
+    - Aynı soruya farklı sonuçlar bulan **çelişkili bulgular**
+
+    Örnek cümle: "A (2022) ve B (2023) yöntemi tek bir hastanenin verisinde denedi; farklı hastanelerin verisinde karşılaştıran bir çalışmaya rastlanmadı." Bu bilgileri okurken [literatür matrisinin](/yapilmasi-gerekenler/duzenli-tut/#literatur-matrisi) Sınırlılıklar ve Eksik / fırsat sütunlarına not edersen bu cümleyi kurmak kolaylaşır.
+  </Step>
+</Steps>
 
 ## Konudan araştırma planına
 
