@@ -208,6 +208,7 @@ export const navigation: NavGroup[] = [
       p("Dergi veya konferans seçimi", "/akademik-yazim/dergi-secimi/", true),
       p("Gönderim ve hakem süreci", "/akademik-yazim/hakem-sureci/", true),
       p("Hakem yorumlarına yanıt", "/akademik-yazim/hakeme-yanit/", true),
+      p("Tez savunmasına hazırlık", "/akademik-yazim/tez-savunmasi/", true),
       p("Atıf ve akademik etik", "/akademik-yazim/akademik-etik/", true),
     ],
   },

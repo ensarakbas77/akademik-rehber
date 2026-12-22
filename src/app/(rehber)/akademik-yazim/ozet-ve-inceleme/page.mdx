@@ -1,7 +1,7 @@
 export const metadata = {
   title: "Özet ve karşılaştırmalı inceleme",
   description:
-    "Özet makale makale ilerler, karşılaştırmalı inceleme boyut boyut. Karşılaştırma boyutlarını seç, tabloyu kur, eleştirel değerlendirmeyi yaz.",
+    "Özet makale makale ilerler, karşılaştırmalı inceleme boyut boyut. Karşılaştırma boyutlarını seç, tabloyu kur, çelişen bulguları incele, eleştirel değerlendirmeyi yaz.",
 };
 
 # Özet ve karşılaştırmalı inceleme
@@ -41,6 +41,18 @@ Literatür taramasında en sık yapılan hata, makaleleri sırayla özetleyip b�
 
     Tablo dolunca boş ya da hep aynı olan sütunlara bak: hep aynıysa o boyut ayırt edici değildir, çıkar; boş hücreler ise çoğu zaman makalelerin değinmediği bir konuyu gösterir.
   </Step>
+  <Step title="Destekleyen ve çelişen bulguları ayır">
+    Aynı soruyu soran çalışmaların sonuçlarını yan yana koy: hangileri birbirini **destekliyor**, hangileri **çelişiyor**? Çelişki gördüğünde birini doğru, diğerini yanlış saymadan önce nedenini ara. Çalışmalar çoğu zaman şu noktalardan birinde ayrılır:
+
+    - **Veri ya da örneklem:** büyüklüğü, kaynağı, kimleri ya da neyi kapsadığı
+    - **Yöntem:** kullanılan model, deney düzeni, ayarlar
+    - **Ölçüt:** başarının neyle ölçüldüğü
+    - **Koşullar:** çalışmanın yapıldığı yer, dönem ya da ortam
+
+    Kurgusal bir örnek: "A, transfer öğrenmenin başarıyı artırdığını, B ise belirgin bir fark olmadığını bildiriyor. A az sayıda etiketli görüntüyle, B ise büyük bir veri setiyle çalışmış; fark etiketli veri miktarından kaynaklanıyor olabilir." Nedeni makalelerden kesin olarak çıkaramıyorsan burada olduğu gibi "olabilir" diye yaz.
+
+    Son olarak kendi araştırmana bağla: çalışman hangi bulguyu sınıyor ya da hangi çelişkiyi açıklığa kavuşturuyor? Bunu bir cümleyle yazabiliyorsan [araştırma boşluğunu](/yapilmasi-gerekenler/konu-secimi/#buldugun-sey-gercekten-bir-bosluk-mu) da gerekçelendirmiş olursun.
+  </Step>
   <Step title="Tablodan metne geç">
     Metni tablonun satırlarına göre değil **sütunlarına göre** yaz. Her paragraf bir boyutu ele alsın: makaleleri o boyutta gruplara ayır, gruplar arasındaki farkı anlat, kendi değerlendirmeni ekle.
 
@@ -63,3 +75,4 @@ Karşılaştırma tablosundaki boşluklar, literatürün eksik bıraktığı yer
 
 <ToolLinks slugs={["notion", "zotero", "word-zotero"]} />
 
+<DerlemeNotu />
