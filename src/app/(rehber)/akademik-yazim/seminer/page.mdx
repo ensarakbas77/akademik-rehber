@@ -1,7 +1,7 @@
 export const metadata = {
   title: "Seminer dersi: hazırlık ve sunum",
   description:
-    "Lisansüstü seminer dersine adım adım hazırlık: konuyu sınırlandırmak, kaynak bulmak, seminer metnini yazmak, slaytları hazırlamak, prova yapmak ve soruları yanıtlamak.",
+    "Lisansüstü seminer dersine adım adım hazırlık: konuyu sınırlandırmak, kaynak bulmak, seminer metnini yazmak, slaytları hazırlamak, prova yapmak, sunumu anlatmak ve soruları yanıtlamak.",
 };
 
 # Seminer dersi: hazırlık ve sunum
@@ -23,10 +23,14 @@ Seminer **başarılı/başarısız** olarak değerlendirilir ve sunumlar herkese
 | Konu | Alanını belirle, biraz oku, konuyu daralt, danışmanınla netleştir | [Konu seçimi ve araştırma planı](/yapilmasi-gerekenler/konu-secimi/) |
 | Kaynaklar | Veri tabanlarında ara, kaynakları kaydet, karşılaştırarak oku | [Literatür taraması adım adım](/akademik-yazim/literatur-taramasi/) |
 | Metin | Giriş, literatür değerlendirmesi, sonuç ve kaynakça | Bu sayfa, [Özet ve karşılaştırmalı inceleme](/akademik-yazim/ozet-ve-inceleme/) |
-| Sunum | Slaytları hazırla, süreyi ayarla, prova yap | Bu sayfa |
+| Sunum | Ana mesajını belirle, slaytları hazırla, prova yap, anlat | Bu sayfa |
 | Sonrası | Soruları yanıtla, enstitünün istediği belgeleri teslim et | Enstitünün yönergesi |
 
 İlk seminerinde en sık yaşanan sorun konunun çok geniş seçilmesi ve her şeyin son haftaya kalması. Planlı ilerlersen seminer gözünde büyüttüğün kadar zor değil.
+
+<Callout type="tip" title="Önce birkaç seminer izle">
+Kendi seminerinden önce dinleyici olarak birkaç sunuma katıl. Konudan çok sunumun kendisine bak: Problem ilk dakikalarda anlaşıldı mı? Nerede koptun, neden? Süreye uyuldu mu? Hangi sorular soruldu? Beğendiğin ve beğenmediğin noktaları kendi sunumunu hazırlarken kullan.
+</Callout>
 
 ## 1. Konuyu seç ve sınırlandır
 
@@ -45,8 +49,11 @@ Seminer **başarılı/başarısız** olarak değerlendirilir ve sunumlar herkese
     | Derin öğrenme | Tıbbi görüntü bölütlemede (segmentasyon) U-Net tabanlı yöntemler: son beş yıldaki çalışmalar |
     | Nesnelerin interneti güvenliği | Akıllı ev cihazlarında kimlik doğrulama yöntemlerinin karşılaştırılması |
   </Step>
+  <Step title="Konuyu üç soruyla sına">
+    Konu hakkında yeterince güncel ve güvenilir kaynak var mı? Sana verilen sürede anlatılabilir mi? Seminerde cevaplayacağın soruyu tek cümleyle yazabiliyor musun? Birine "hayır" diyorsan konuyu daralt ya da değiştir.
+  </Step>
   <Step title="Danışmanınla netleştir">
-    Konu başlığını ve aklındaki kapsamı kısa bir notla danışmanına götür. Danışman, konunun bir seminer için fazla geniş ya da fazla dar olup olmadığını en iyi değerlendirecek kişi.
+    Konu başlığını ve aklındaki kapsamı kısa bir notla danışmanına götür. Danışman, konunun bir seminer için fazla geniş ya da fazla dar olup olmadığını en iyi değerlendirecek kişi. Beklentiyi de sor: Alanın genel durumunu mu anlatacaksın, belirli bir yöntemi mi inceleyeceksin, yoksa kendi çalışmanı mı sunacaksın? Sunum kaç dakika, soru süresi buna dahil mi?
   </Step>
 </Steps>
 
@@ -90,26 +97,62 @@ Uygulama Esasları seminer metninde şu başlıkların bulunmasını istiyor: **
 
 ## 4. Sunumu hazırla
 
+### Önce ana mesajını yaz
+
+Slayt programını açmadan önce iki soruyu bir kâğıda cevapla:
+
+1. **Kime anlatıyorum?** Dinleyicilerin çoğu senin konunu bilmez, bazıları başka bir alandan gelir. Hangi kavramları açıklaman gerektiğini buna göre belirle.
+2. **Bir hafta sonra ne hatırlasınlar?** En fazla üç nokta yaz. Bunlar sunumunun ana mesajı.
+
+Sonra her slayt için "bu, üç noktadan birine hizmet ediyor mu?" diye sor. Etmiyorsa çıkar. İlk sunumlarda en sık yapılan hata, bildiğini göstermek için her şeyi anlatmaya çalışmaktır; o zaman ana mesaj kaybolur ve sorulara vakit kalmaz.
+
 ### Yapı
 
-1. **Giriş:** Konuyu ve neden önemli olduğunu anlat, sunumun planını göster. Dinleyicinin konuyu bilmediğini varsay.
-2. **Ana bölüm:** Literatürü yaklaşım ya da tema gruplarıyla anlat. Her bölümün sonunda kısa bir ara özet yap ve bir sonraki bölüme geç.
-3. **Sonuç:** Ana noktaları özetle, açık kalan soruları göster. Sonuçta yeni bilgi verme.
-4. **Sorular:** Dinleyicilere teşekkür et ve soruları al.
+Aşağıdaki akış, literatüre dayalı **15 dakikalık** bir seminer için örnek bir taslak. Kural değil, başlangıç noktası; konuna ve danışmanının beklentisine göre değiştir.
+
+| Bölüm | Süre | Ne anlatılır? |
+| --- | --- | --- |
+| Açılış | 1 dk | Kendini ve konunu tanıt, sunumun planını bir cümleyle söyle |
+| Problem ve amaç | 2 dk | Sorun ne, neden önemli? Seminer hangi soruyu cevaplıyor, neyi dışarıda bırakıyor? |
+| Temel kavramlar | 2 dk | Gerisini anlamak için gereken iki üç kavram, basit bir örnekle |
+| Literatürdeki yaklaşımlar | 4 dk | Çalışmalar tek tek değil, yöntem ya da tema gruplarıyla |
+| Karşılaştırma ve açık sorular | 2 dk | Hangi yaklaşım hangi koşulda iyi, ne hâlâ çözülmedi? |
+| Sonuç | 1 dk | Üç ana noktan. Burada yeni bilgi verme |
+
+Toplam 12 dakika eder. Kalan 3 dakika paydır, çünkü sunum çoğu zaman provadakinden uzun sürer. Kaynakça slaytını sona koy, ama okuma.
+
+- **Süren daha uzunsa** girişi uzatma; fazla zamanı yaklaşımlara, karşılaştırmaya ve ayrıntılı bir örneğe ver.
+- **Kendi çalışmanı sunuyorsan** literatürü bir iki slayta indir, yerine yöntemini ve en önemli bulgularını koy.
+- **Bölümler arasında geçişi söyle.** "Yöntemleri gördük, şimdi bunları karşılaştıralım" gibi tek bir cümle, dikkati dağılan dinleyiciyi geri getirir.
 
 ### Slaytlar
 
-- **Az metin kullan.** Slayt konuşmanı desteklemeli, onun yerine geçmemeli. Uzun cümleler yerine kısa maddeler ve anahtar kelimeler yaz; açıklamayı sen yap.
-- **Her slaytta tek bir fikir olsun.** Slayt başlığını o fikri anlatan kısa bir cümle yap.
-- **Görselden yararlan.** Karşılaştırmayı tablo, eğilimi grafik, yöntemi şema ile göster. Başkasından aldığın şekil ve tabloların kaynağını slaytta yaz. Grafiklerin eksenlerini ve birimlerini etiketle.
-- **Okunabilirliği kontrol et.** Düz bir arka plan, yüksek kontrast ve projeksiyonda da okunacak büyüklükte yazı kullan. Hareketli geçişlerden ve süslerden kaçın.
+- **Her slaytta tek bir fikir olsun.** Karmaşık bir şemayı tek seferde gösterme, parça parça aç.
+- **Başlığa mesajı yaz.** "Sonuçlar" yerine "Az veride transfer öğrenme daha iyi sonuç veriyor" gibi. Yalnız başlıkları okuyan biri sunumun akışını anlayabilmeli.
+- **Az metin kullan.** Dinleyici aynı anda hem okuyup hem seni dinleyemez. Tam cümle yerine anahtar kelime yaz; açıklamayı sen yap.
+- **Görselden yararlan.** Karşılaştırmayı tablo, eğilimi grafik, yöntemi şema ile göster. Grafiklerin eksenlerini ve birimlerini etiketle. Yalnızca anlatacağın formülleri koy.
+- **Okunabilirliği kontrol et.** Düz bir arka plan, yüksek kontrast ve en az 24 punto yazı kullan. Bir bilgiyi yalnızca renkle ayırma. Hareketli geçişlerden ve süslerden kaçın.
 - **Slaytları numaralandır.** Soru sırasında "8. slayttaki tablo" diye geri dönmek kolaylaşır.
+- **Yapay zekâ ile hazırladığın slaytı olduğu gibi bırakma.** Bilgileri ve kaynakları kontrol et, kendi örneklerini koy. Kendi cümlelerinle açıklayamadığın bir şey slaytta durmasın.
+
+### Slaytta kaynak göster
+
+Slaytlar da akademik bir çalışmadır; başkasının bilgisi, şekli ya da tablosu burada da kaynak ister.
+
+- **Slaytın altına kısa atıf yaz:** (Yılmaz ve ark., 2024) gibi. Yazı okunacak kadar büyük olsun, ama içeriğin önüne geçmesin.
+- **Son slayta tam kaynakçayı koy.** Slaytlardaki kısa atıflarla kaynakça birbirini tutmalı.
+- **Şekil ve tablolarda kaynağı hemen altına yaz.** Üzerinde değişiklik yaptıysan "uyarlanmıştır" diye belirt.
+- **Önemli çalışmaları sesli de söyle.** "Yılmaz ve arkadaşlarının 2024 çalışması şunu gösteriyor" dediğinde hangi fikrin sana, hangisinin başkasına ait olduğu anlaşılır.
+- **Kaynağı slaytı yaparken ekle.** Sona bırakırsan nereden aldığını unutursun.
+
+APA stilinin sunumlar için ayrı bir kuralı yok; metindeki atıf düzenini slaytlara uyarla ve hepsinde aynı biçimi kullan.
 
 ### Süre
 
-- Sana ayrılan süreyi önceden öğren ve slayt sayısını ona göre ayarla. Bir fikir: konuşma hızına göre 5 dakikada yaklaşık 400 kelime anlatılabilir.
-- Süre yetmezse atlayacağın slaytları önceden belirle. Sunum sırasında aceleye gelmek yerine doğrudan sonuca geçebilirsin.
-- Provada sorulabileceğini düşündüğün ayrıntılar için sona **yedek slaytlar** ekle.
+- **Slayt sayısını süreye göre ayarla.** Slayt başına yaklaşık bir dakika iyi bir ölçü: 15 dakikalık sunum için en fazla 15 slayt. Bir slaytta bir dakikadan uzun kalıyorsan onu ikiye böl ya da sadeleştir.
+- **Sürenin tamamını doldurma.** 10 dakikan varsa 8 dakikalık içerik hazırla.
+- **Atlayacağın slaytları önceden belirle.** Süre yetmezse hızlanmak yerine onları geç ve sonucu mutlaka söyle.
+- **Yedek slayt hazırla.** Sorulabileceğini düşündüğün ayrıntıları sonuç slaytından sonraya koy.
 
 ## 5. Prova yap
 
@@ -118,7 +161,7 @@ Uygulama Esasları seminer metninde şu başlıkların bulunmasını istiyor: **
     İçinden okumak prova sayılmaz. Slaytlarla birlikte, ayakta ve sesli anlat; her provada süreyi ölç. Kendini telefonla kaydedip izlemek konuşma hızını ve tekrarlayan alışkanlıklarını görmenin kolay yolu.
   </Step>
   <Step title="Birinin önünde prova yap">
-    Bir arkadaşına ya da laboratuvar arkadaşlarına anlat. Danışmanın uygun görürse ona da bir prova sun. Provada gelen sorular, gerçek sunumda gelecek soruların iyi bir tahminidir.
+    Bir arkadaşına ya da laboratuvar arkadaşlarına anlat. "Nasıldı?" yerine belirli sorular sor: "Çok mu hızlı konuştum?", "Hangi slaytta koptun?", "Ana mesajım neydi?" Danışmanın uygun görürse ona da bir prova sun. Provada gelen sorular, gerçek sunumda gelecek soruların iyi bir tahminidir.
   </Step>
   <Step title="Ortamı ve ekipmanı dene">
     Mümkünse sunumu yapacağın salonda bilgisayarını projeksiyona bağlayıp dene. Uzaktan sunacaksan bağlantıyı, ekran paylaşımını ve mikrofonu önceden test et.
@@ -128,18 +171,48 @@ Uygulama Esasları seminer metninde şu başlıkların bulunmasını istiyor: **
   </Step>
 </Steps>
 
-## 6. Soruları yanıtla
+## 6. Sunumu anlat
+
+İyi hazırlanmış bir sunum, ekrandan okununca etkisini kaybeder. Anlatırken şunlara dikkat et:
+
+- **Güçlü başla.** İlk iki cümleni iyi çalış. Doğrudan problemle ya da kısa bir örnekle gir. "Çok heyecanlıyım" ya da "pek hazırlanamadım" diye özür dileyerek açma.
+- **Okuma, anlat.** Yanında tam metin değil, her bölüm için birkaç anahtar kelimelik not bulunsun.
+- **Yavaş konuş.** Heyecanlanınca insan farkında olmadan hızlanır. Önemli bir noktadan sonra ve bölüm geçişlerinde kısa bir an dur.
+- **Dinleyiciye bak.** Yüzünü ekrana değil salona dön ve bakışını salonda gezdir. Yüzlerde şaşkınlık görürsen yavaşla ve bir kez daha açıkla.
+- **Sesini arka sıraya duyur.** Dik dur, ellerini rahat bırak, ileri geri yürüme.
+- **Şekli açıklamadan yorumlama.** Önce ne gösterdiğini söyle ("yatay eksende veri miktarı, dikey eksende doğruluk var"), sonra neye bakılması gerektiğini, en son ne anlama geldiğini.
+- **Net bitir.** Üç ana noktanı söyle, teşekkür et ve sorulara geç.
+
+**Bir şey ters giderse:**
+
+| Durum | Ne yap? |
+| --- | --- |
+| Heyecandan sesin titriyor | Dur, derin bir nefes al, bir yudum su iç. Bu kısa ara sana uzun gelir, dinleyici çoğu zaman fark etmez. |
+| Ne diyeceğini unuttun | Slaytın başlığına bak; başlıkta mesaj yazıyorsa oradan devam edersin. |
+| Süre bitiyor | Kalan ayrıntıları atla, doğrudan sonuca geç. |
+| Slayt ya da bilgisayar açılmıyor | PDF yedeğini aç. O sırada problemi sözlü anlatmaya başla. |
+
+## 7. Soruları yanıtla
+
+Soru gelmesi iyi bir işarettir: dinleyici konuyla ilgilenmiştir. Hazırlanırken iki tür soruyu düşün:
+
+- **"Bunu bir daha anlatır mısın?"** Sunumun en zor yerini bul ve onu anlatmanın ikinci bir yolunu hazırla.
+- **"Bunu biraz açar mısın?"** Kısa geçtiğin ya da süre yetmediği için çıkardığın noktaların ayrıntısını bil.
+
+Soru gelince:
 
 - Soruyu dinle ve gerekiyorsa herkesin duyması için kısaca tekrarla. Bu sana düşünme zamanı da kazandırır.
 - Soruyu anlamadıysan açmasını iste.
-- Cevabı bilmiyorsan uydurma. "Bu konuya bakmadım, araştırıp dönebilirim" demek kabul edilebilir bir cevap.
+- Cevabı bilmiyorsan uydurma. "Bu konuya bakmadım, araştırıp dönebilirim" demek kabul edilebilir bir cevap. Ama temel kavramların ve slayta koyduğun her şeyin açıklamasını bilmen beklenir.
 - Eleştiriyi kişisel algılama; kısa ve sakin bir yanıt ver, uzun tartışmaları sunumdan sonraya bırak.
 
 <Callout type="warning" title="Sık yapılan hatalar">
 - Konuyu bir ders kitabı başlığı kadar geniş seçmek.
 - Makaleleri karşılaştırmadan tek tek özetlemek.
 - Kaynakçayı en sona bırakıp elle yazmak, atıfları eksik bırakmak.
+- Temel kavramları açıklamadan ayrıntıya girmek.
 - Slaytları paragraflarla doldurup ekrandan okumak.
+- Şekil ve tabloların kaynağını slaytta göstermemek.
 - Hiç prova yapmadan süreyi aşmak ya da sunumu yarıda kesmek.
 - Seminerden sonra istenen belgeleri (tutanak, metin) süresinde teslim etmemek.
 </Callout>
@@ -151,10 +224,16 @@ Uygulama Esasları seminer metninde şu başlıkların bulunmasını istiyor: **
 ## Kaynaklar
 
 - [KOÜ Lisansüstü Eğitim ve Öğretim Yönetmeliği](/kaynaklar/#kou-lisansustu-egitim-ve-ogretim-yonetmeligi) (md. 21/1) ve [KOÜ FBE Uygulama Esasları](/kaynaklar/#kou-fen-bilimleri-enstitusu-uygulama-esaslari) (md. 15)
-- [UNSW Sydney: Preparing and delivering a presentation](https://www.unsw.edu.au/student/managing-your-studies/academic-skills-support/toolkit/presenting) (yapı, süre, prova)
+- [UNSW Sydney: Preparing and delivering a presentation](https://www.unsw.edu.au/student/managing-your-studies/academic-skills-support/toolkit/presenting) (yapı, prova)
 - [University of Southampton Library: Presentations](https://library.soton.ac.uk/presentations) (slayt tasarımı, prova, sorular)
 - [UC San Diego, Steven Swanson: Preparing and Giving a Good Talk](https://cseweb.ucsd.edu/~swanson/GivingTalks.html) (yedek slaytlar, atlanacak bölümler)
+- Bourne, P. E. (2007). [Ten simple rules for making good oral presentations](https://doi.org/10.1371/journal.pcbi.0030077). *PLoS Computational Biology, 3*(4), e77. (dinleyiciyi tanımak, akılda kalacak üç nokta)
+- Naegle, K. M. (2021). [Ten simple rules for effective presentation slides](https://doi.org/10.1371/journal.pcbi.1009554). *PLoS Computational Biology, 17*(12), e1009554. (tek fikir, mesaj veren başlık, slayt başına bir dakika)
+- [University of Reading Library: Delivering your presentation](https://libguides.reading.ac.uk/presentations/delivering) (süre payı, heyecan, göz teması, sorular)
+- [Newcastle University: 10 Top Tips for Academic Presentations](https://www.ncl.ac.uk/mediav8/academic-skills-kit/file-downloads/10%20Top%20Tips%20for%20Academic%20Presentations.pdf) (konuşma hızı, yazı boyutu, soru türleri)
+- [Australian National University: Delivery](https://www.anu.edu.au/students/academic-skills/research-writing/presentations/delivery) (ses, beden dili, bilmediğin soru)
+- [Hong Kong Polytechnic University: Citing Sources in Academic Presentations](https://elc.polyu.edu.hk/RPg/sp_sources.htm) ve [Sheridan College: Citing Your Sources on Slides](https://sheridancollege.libguides.com/psb-presentation-skills-module/creating-your-presentation/citing-your-sources-on-slides) (slaytta ve sözlü kaynak gösterme)
 
-<LastChecked date="2026-11" />
+<LastChecked date="2026-12" />
 
 <DerlemeNotu />
