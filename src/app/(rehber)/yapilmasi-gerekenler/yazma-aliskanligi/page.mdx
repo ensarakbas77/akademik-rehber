@@ -1,7 +1,7 @@
 export const metadata = {
   title: "Yazma alışkanlığı",
   description:
-    "Her gün 20-30 dakika yaz; okuma notları da sayılır. Yapay zekâyı yazar olarak değil, eleştiren ve dilini kontrol eden bir asistan olarak kullan.",
+    "Her gün 20-30 dakika yaz; okuma notları da sayılır. Bir paragrafın ve bir argümanın nasıl kurulduğunu öğren. Yapay zekâyı yazar olarak değil, eleştiren ve dilini kontrol eden bir asistan olarak kullan.",
 };
 
 # Yazma alışkanlığı
@@ -33,6 +33,33 @@ Yazma alışkanlığını ne kadar erken edinirsen o kadar iyi. Her gün 20-30 d
   </Step>
 </Steps>
 
+## Bir paragraf nasıl kurulur?
+
+**Bir paragraf tek bir fikri anlatır.** Uzunluğu kaç cümle olduğuna göre değil, o fikrin yeterince açıklanıp açıklanmadığına göre belirlenir. Sırayla şu dört parçayı yaz:
+
+| Parça | Görevi | Örnek (kurgusal) |
+| --- | --- | --- |
+| Konu cümlesi | Paragrafın ana fikrini söyler | Etiketli veri azaldığında transfer öğrenme, modeli sıfırdan eğitmekten daha iyi sonuç verir. |
+| Kanıt | Fikri destekleyen bulgu, veri ya da kaynak | Yılmaz (2023), 500 akciğer röntgeniyle yaptığı deneyde önceden eğitilmiş modelin daha başarılı olduğunu bildiriyor. |
+| Açıklama | Kanıtın fikri neden desteklediğini anlatır | Önceden eğitilmiş model kenar ve doku gibi temel özellikleri zaten bildiği için daha az örnekle öğrenebilir. |
+| Bağlantı | Fikri tamamlar ya da sonraki paragrafa geçirir | Ancak bu üstünlüğün veri arttıkça sürüp sürmediği açık değil. |
+
+En sık atlanan parça **açıklama**dır. Kaynağı yazıp bırakırsan okur, onu neden okuduğunu kendisi tahmin etmek zorunda kalır. Birden fazla kanıtın varsa kanıt ve açıklama adımını tekrarla.
+
+### Argüman kurmak
+
+Argüman, kanıtla desteklenen bir iddiadır. "Transfer öğrenme önemli bir yöntemdir" tek başına argüman değildir: neye göre ve hangi koşulda önemli olduğunu söylemez. Kendi iddianı üç soruyla geliştir:
+
+1. **Ne iddia ediyorum?** Tek cümleyle ve koşuluyla yaz: "Etiketli veri az olduğunda..."
+2. **Neye dayanıyorum?** Kendi bulgun, bir çalışma ya da bir veri. Alanındaki makalelerin hangi tür kanıt kullandığına bak.
+3. **Biri buna nasıl itiraz eder?** En güçlü bir iki itirazı düşün ve metinde cevapla. İtiraz haklıysa iddianı daralt.
+
+<Callout type="tip" title="Taslağını hızlıca kontrol et">
+Bir bölümdeki paragrafların yalnızca **ilk cümlelerini** arka arkaya oku. Bölümün özeti gibi akıyorsa yapı sağlamdır. Akmıyorsa ya paragrafların sırası yanlıştır ya da bir paragrafta birden fazla fikir vardır; onu böl.
+</Callout>
+
+Kanıtı kaynağa nasıl bağlayacağın: [Atıf ve akademik etik](/akademik-yazim/akademik-etik/). Birden çok çalışmayı aynı paragrafta karşılaştırmak: [Özet ve karşılaştırmalı inceleme](/akademik-yazim/ozet-ve-inceleme/).
+
 <Callout type="warning" title="Yapay zekânın verdiği kaynağı doğrula">
 Sohbet botları gerçekte olmayan makale, yazar ve DOI uydurabilir. Kaynakçana giren her kaynak, Zotero'da gerçek bir kayıt olmalı ve en azından özetini kendin okumuş olmalısın.
 </Callout>
@@ -46,5 +73,10 @@ Tezin başında bir yapay zekâ kullanım beyanı zorunlu. Kullandıysan tarih, 
 <ToolLinks slugs={["word-zotero", "overleaf", "notion"]} />
 
 Yapay zekânın tezde ve makalede nerede kullanılıp nerede kullanılmayacağı [AI ile tez ve makale yazmak](/yapay-zeka/ai-ile-yazim/) sayfasında ayrıntılı anlatılıyor.
+
+## Kaynaklar
+
+- [UNC Chapel Hill Writing Center: Paragraphs](https://writingcenter.unc.edu/tips-and-tools/paragraphs/) (tek fikir, konu cümlesi, örnek ve açıklama)
+- [UNC Chapel Hill Writing Center: Argument](https://writingcenter.unc.edu/tips-and-tools/argument/) (iddia, kanıt, karşı görüş)
 
 <DerlemeNotu />

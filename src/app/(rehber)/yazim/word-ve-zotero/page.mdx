@@ -1,7 +1,7 @@
 export const metadata = {
   title: "Word + Zotero ile atıf",
   description:
-    "Word'de Zotero eklentisiyle atıf ve kaynakça: Zotero sekmesi, sayfa numarası ekleme, stil değiştirme, belgeyi paylaşma ve teslimden önce bağlantıları kaldırma.",
+    "Word'de Zotero eklentisiyle atıf ve kaynakça: Zotero sekmesi, sayfa numarası ekleme, stil değiştirme, belgeyi paylaşma ve teslimden önce bağlantıları kaldırma. Uzun belgelerde başlık stilleri, otomatik içindekiler ve şekil numaraları.",
 };
 
 # Word + Zotero ile atıf
@@ -88,6 +88,33 @@ Seçtiğin stilin çıktısını kılavuzdaki örneklerle karşılaştır, farkl
 
 </Callout>
 
+## Tez gibi uzun bir belgeyi Word'de kurmak
+
+Zotero atıfları düzenler; başlıkları, içindekileri ve şekil numaralarını ise Word'ün kendi özellikleri düzenler. Bunları **yazmaya başlarken** kurarsan, araya yeni bir bölüm ya da şekil girdiğinde hiçbir numarayı elle düzeltmezsin.
+
+<Steps>
+  <Step title="Başlıkları stille yaz">
+    Başlığı seç, **Giriş → Stiller**'den **Başlık 1** (bölüm), **Başlık 2** (alt bölüm) ya da **Başlık 3** ver. Yalnızca kalın ve büyük yazmak başlık yapmaz; Word onu düz metin sayar. Görünümü değiştirmek için bir başlığı istediğin gibi biçimlendir, sonra stilin üzerine sağ tıklayıp stili seçime uyacak şekilde güncelleştir. O stildeki bütün başlıklar birlikte değişir.
+  </Step>
+  <Step title="İçindekileri otomatik oluştur">
+    **Başvurular → İçindekiler Tablosu**'ndan otomatik bir stil seç. Tablo, başlık stillerinden oluşur. Metin değişince tabloya sağ tıklayıp **Alanı Güncelleştir**'i seç. Bir başlık tabloda görünmüyorsa büyük ihtimalle ona stil verilmemiştir.
+  </Step>
+  <Step title="Şekil ve tabloları Word'e numaralandır">
+    Şekli ya da tabloyu seç, **Başvurular → Resim Yazısı Ekle**'ye tıkla ve etiketini seç. Numarayı elle yazma.
+  </Step>
+  <Step title="Metinde çapraz başvuru kullan">
+    Metne elle "Şekil 3" yazmak yerine **Ekle → Çapraz Başvuru** ile ilgili şekli seç. Araya yeni bir şekil eklediğinde metindeki numara da güncellenebilir.
+  </Step>
+  <Step title="Gezinti bölmesiyle dolaş">
+    **Görünüm → Gezinti Bölmesi**'ni aç. Başlıkların listesi yanda görünür; tıklayınca o bölüme gidersin, bir başlığı sürükleyince bölümün tamamı taşınır.
+  </Step>
+  <Step title="Teslimden önce hepsini güncelle">
+    **Ctrl + A** ile her şeyi seç, **F9**'a bas. Şekil numaraları ve çapraz başvurular yenilenir. Ardından içindekileri ve numaraları gözünle kontrol et.
+  </Step>
+</Steps>
+
+Menü adları Windows'taki Türkçe Word'e göre; Mac ve web sürümünde bazı yerler farklı olabilir. Yazı tipi, boşluk ve başlık düzeni için enstitünün kılavuzuna uy; KOÜ FBE için: [Tez yazım kuralları](/kou-fbe/tez-yazim-kurallari/).
+
 ## İpuçları
 
 <Callout type="tip" title="Daha az uğraşmak için">
@@ -115,3 +142,4 @@ Sonraki adım: İngilizce yazıyorsan dil denetimi için [Grammarly](/yazim/gram
 - [Zotero: Word Processor Integration](https://www.zotero.org/support/word_processor_integration) (Word, LibreOffice, Google Docs)
 - [Zotero: Word eklentisinin kurulumu](https://www.zotero.org/support/word_processor_plugin_installation)
 - [Zotero: Citation styles](https://www.zotero.org/support/styles) (ek stil kurma)
+- Microsoft Word yardımı: [başlık stilleri](https://support.microsoft.com/tr-tr/word/add-a-heading-in-a-word-document), [içindekiler tablosu](https://support.microsoft.com/tr-tr/word/training/insert-a-table-of-contents), [resim yazıları](https://support.microsoft.com/tr-tr/word/add-format-or-delete-captions-in-word), [çapraz başvuru](https://support.microsoft.com/tr-tr/word/create-a-cross-reference), [Gezinti bölmesi](https://support.microsoft.com/tr-tr/word/use-the-navigation-pane-in-word)
