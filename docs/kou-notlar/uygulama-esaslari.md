@@ -1,5 +1,7 @@
 # KOÜ FBE Lisansüstü Uygulama Esasları: notlar
 
+> **Bu notlar eski sürüme ait (yürürlük 2021-2022 bahar).** Enstitü 2024-2025 güzden itibaren geçerli yeni Uygulama Esasları'nı yayımladı. Güncel notlar: `uygulama-esaslari-2026.md`. Site 28 Aralık 2026'dan beri yeni belgeye dayanıyor. Bu dosya yalnız karşılaştırma için duruyor.
+
 - **Kaynak dosya:** `docs/kaynaklar/kou/yl-uygulama-esaslari.pdf` (11 sayfa, metni seçilebilir)
 - **Belge:** Kocaeli Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliği Fen Bilimleri Enstitüsü Uygulama Esasları
 - **Yürürlük:** 2021-2022 eğitim-öğretim yılı bahar dönemi; tüm lisansüstü öğrencilerini kapsar (md. 33)

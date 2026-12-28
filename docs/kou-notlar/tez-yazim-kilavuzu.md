@@ -168,7 +168,7 @@ Tez üç kısımdan oluşur:
 ### 3.1 Sayfa düzeni (TYK s. 8–9)
 
 - Her sayfada **tüm kenarlardan 3 cm** boşluk bırakılır.
-- Şekil 3.1 (sayfa yapısı) görsel. **[OKUNAMADI: s. 8, Şekil 3.1 görüntü; içerik metin olarak çıkmadı]**
+- Şekil 3.1 (sayfa yapısı) görsel. Görüntüden okundu (28 Aralık 2026): Üst, Alt, Sol, Sağ 3 cm; Cilt payı 0 cm (yeri Sol); Dikey.
 - Dipnotlar da bu sınırlar içinde kalır.
 - **Satır sonunda kelime tireyle bölünmez.**
 
@@ -187,11 +187,11 @@ Tez üç kısımdan oluşur:
   - etik/fon/YZ beyanı, yayımlama hakları, önsöz, içindekiler, şekil/tablo/simge dizinleri, özetler, ekler, özgeçmiş, kaynaklar, kişisel yayınlar
   - metin içindeki şekil ve tablo açıklamaları, alıntılar, dipnotlar
   - Bu bölümlerde satırdan sonraki boşluk yere göre değişir; her ekteki "ÖNEMLİ" kutusuna bakılır.
-- Şekil 3.2 (başlangıç ve tamamlayıcı kısım paragraf ayarları) görsel. **[OKUNAMADI: s. 9, Şekil 3.2]**
+- Şekil 3.2 (başlangıç ve tamamlayıcı kısım paragraf ayarları) görsel. Görüntüden okundu: iki yana yasla, girinti 0, önce 0 nk, sonra 12 nk, satır aralığı Tek. Örnek sayfalardaki 0/0 nk notlarıyla çelişiyor.
 - **Diğer bölümler (metin):** **1,5 satır aralığı**, paragraftan sonra **12 nk** boşluk.
   - Kılavuz bu kural için "(Ek-2)"yi gösteriyor; Ek-2 ise etik beyan sayfası. **[İÇ TUTARSIZLIK]**
   - Ek-11a'ya göre: önce 0 nk, sonra 12 nk.
-- Şekil 3.3 (metin kısmı paragraf ayarları) görsel. **[OKUNAMADI: s. 10, Şekil 3.3]**
+- Şekil 3.3 (metin kısmı paragraf ayarları) görsel. Görüntüden okundu: iki yana yasla, girinti 0, önce 0 nk, sonra 12 nk, satır aralığı 1,5 satır.
 - **Paragraf hizası:**
   - Paragrafa **soldan girintisiz** başlanır; metin **iki yana yaslanır**.
   - Ek-11a: paragraflarda ve maddelemelerde girinti kullanılmaz.
@@ -406,7 +406,7 @@ Tez üç kısımdan oluşur:
   - TEZ BAŞLIĞI
   - TEZ YAZARI ADI SOYADI
   - KOCAELİ 2021
-- **Ölçüler:** Sayfada 3 cm, 3,5 cm, 11 cm, 7 cm ve 17 cm ölçüleri yazılı. **[OKUNAMADI: s. 21]**
+- **Ölçüler:** Sayfada 3 cm, 3,5 cm, 11 cm, 7 cm ve 17 cm ölçüleri yazılı. Görüntüden okundu: üst kenardan KOCAELİ ÜNİVERSİTESİ'ne 3 cm; o satırdan aşağı ABD adı 3,5 cm, tez türü 7 cm, başlık 11 cm, yazar 17 cm; KOCAELİ ve yıl satırından alt kenara 3 cm.
   - Ölçülerin hangi öğeye ya da kenara ait olduğu metin çıkarımından anlaşılamıyor.
   - **PDF'in 22. sayfasına gözle bakılmalı. Tahmin edilmedi.**
 

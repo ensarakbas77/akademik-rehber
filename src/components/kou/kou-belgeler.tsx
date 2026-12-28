@@ -10,7 +10,16 @@ export function KouBelgeler() {
       <ul className="mt-3 space-y-3 text-sm leading-6">
         {kouBelgeler.map((b) => (
           <li key={b.ad}>
-            <span className="font-medium">{b.ad}</span>{" "}
+            {b.url ? (
+              <a
+                href={b.url}
+                className="font-medium text-accent underline decoration-accent/40 underline-offset-4 hover:decoration-accent"
+              >
+                {b.ad}
+              </a>
+            ) : (
+              <span className="font-medium">{b.ad}</span>
+            )}{" "}
             <span className="text-muted">(sitede: {b.kisa})</span>
             <br />
             <span className="text-muted">{b.tarih}</span>

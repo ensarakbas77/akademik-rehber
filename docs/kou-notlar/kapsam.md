@@ -2,7 +2,8 @@
 
 Bu dosya üç not dosyasındaki her maddeyi bir site sayfasına bağlar. Sonunda belgeler arası çelişki ve göndermelerin listesi var.
 
-- **Notlar:** `yonetmelik.md` (Yön), `uygulama-esaslari.md` (UE), `tez-yazim-kilavuzu.md` (TYK)
+- **Notlar:** `yonetmelik.md` (Yön), `uygulama-esaslari-2026.md` (UE, güncel), `uygulama-esaslari.md` (UE, eski metin), `tez-yazim-kilavuzu.md` (TYK)
+- **Güncelleme (28 Aralık 2026):** Enstitünün sitesindeki 2026 tarihli Uygulama Esasları eski metnin yerini aldı. Bütün KOÜ sayfaları, §2 ve §6 yeni metne göre güncellendi. §4 ve §5 ilk yazımın kaydıdır; oradaki UE numaraları **eski metne** aittir.
 - **Sayfa listesi:** `src/content/navigation.ts`, "Kocaeli Üniversitesi FBE" grubu. Orada "taslak liste" olarak duruyor; bu harita kesinleştirmek için hazırlandı.
 - **Durum:** **Onaylandı (Ensar, 6 Kasım 2026).** §5'teki tüm öneriler kabul edildi. "Öneri" diye geçen sayfalar ve kapsam dışı maddeler artık kesin. Sayfalar yazılırken her madde bu dosyada işaretlenecek.
 - **Yazım durumu (6 Kasım 2026):** 14 sayfanın hepsi yazıldı. §1–3 tablolarındaki "Durum" sütunu her maddenin karşılığını gösterir. `/kaynaklar/` (KAY) sayfası da yazıldı; bekleyen madde yok. Karar 6'daki kutu AI ile yazım sayfasına, karar 7'deki not Word + Zotero sayfasına eklendi.
@@ -12,8 +13,8 @@ Bu dosya üç not dosyasındaki her maddeyi bir site sayfasına bağlar. Sonunda
 | Belge | Tarih | Not |
 |---|---|---|
 | KOÜ Lisansüstü Eğitim ve Öğretim Yönetmeliği | RG 18.09.2023, sayı 32313; yürürlük 2023-2024 güz | Tüm lisansüstü programlar |
-| KOÜ FBE Uygulama Esasları | Yürürlük 2021-2022 bahar; kabul tarihi belgede yok | Kaldırılmış 2018 yönetmeliğine dayanıyor |
-| KOÜ FBE Tez Yazım Kılavuzu | Kapakta 2020; içeriği sonradan güncellenmiş (YZ beyanı); güncelleme tarihi yok | Tez, doktora tezi ve tezsiz proje için ortak |
+| KOÜ FBE Uygulama Esasları | Yürürlük 2024-2025 güz; dosya 12 Ocak 2026 | 2023 Yönetmeliğine dayanıyor. `yl-uygulama-esaslari-2026.pdf` |
+| KOÜ FBE Tez Yazım Kılavuzu | Kapakta 2020; sitedeki güncel dosya 28 Nisan 2026 (YZ beyanı var) | Tez, doktora tezi ve tezsiz proje için ortak |
 
 ## Sayfa kodları
 
@@ -110,46 +111,50 @@ Bu dosya üç not dosyasındaki her maddeyi bir site sayfasına bağlar. Sonunda
 
 ## 2. Uygulama esasları → sayfa
 
+> 28 Aralık 2026'da 2026 metnine (`uygulama-esaslari-2026.md`) göre yeniden yazıldı. Eski madde numaraları `uygulama-esaslari.md`'de.
+
 | Madde | Konu | Sayfa | Durum |
 |---|---|---|---|
-| md. 1 | Amaç; eski yönetmeliğe dayanması | GB (uyarı kutusu); KAY | Yazıldı |
-| md. 2–4 | Kapsam, dayanak, tanımlar | GB; KAY | Yazıldı |
-| md. 5/1 | Uzaktan öğretim dersleri | DN (tek satır) | Yazıldı |
-| md. 5/2 | Yayınlarda KOÜ ve FBE adı zorunlu | **YAY**; SSS | Yazıldı |
-| md. 5/3 | Danışman başına öğrenci sınırı YÖK'e göre | DAN (tek satır) | Yazıldı |
-| md. 6/1–2 | Başvuru; tek ABD; eksik başvuru kabul edilmez | BK | Yazıldı |
-| md. 6/3–4 | Yabancı uyruklu ve çift uyruklu | KD | Kapsam dışı |
-| md. 7 | Değerlendirme jürisi | BK (tek satır) | Yazıldı |
-| md. 8/1–3 | Mülakat; not = asıl jüri ortalaması; danışman adayı soru soramaz | BK | Yazıldı |
-| md. 8/4 | Yabancı uyruklu mülakatı | KD | Kapsam dışı |
-| md. 9 | Yabancı uyruklu sağlık sigortası | KD | Kapsam dışı |
-| md. 10 | UZEM, yüz yüze, karma; ders seçimi danışman onayıyla kesinleşir | DN | Yazıldı |
-| md. 11/1–2 | ABD'nin ders açma yükümlülüğü | DN (tek satır) | Yazıldı |
-| md. 11/3 | BAT dersi zorunlu (ad farkı) | DN | Yazıldı |
-| md. 11/4 | Doktora pedagojik formasyon | KD | Kapsam dışı |
-| md. 11/5–6 | Mezuniyet için zorunlu ve seçmeli; İngilizce ders | DN | Yazıldı |
-| md. 12 | Yatay geçen zorunlu dersleri alır | BK | Yazıldı |
-| md. 13 | Muafiyet başvurusu (10. iş günü, belgeler) | BK; SS | Yazıldı |
-| md. 14 | Muafiyet değerlendirmesi (10 iş günü, CB, en çok 2 ders, 5 yıl, 5 iş günü itiraz, devam zorunlu) | BK; SS; DN | Yazıldı |
-| md. 15 | Seminer süreci ve PDF'in bir ay içinde gönderilmesi | DN (seminer bölümü); SS; TK | Yazıldı |
-| md. 16/1–4 | Danışman kimden olur, danışman ölçütleri, atama | DAN | Yazıldı |
-| md. 16/5–7 | İkinci danışman koşulları, son tarih, emekliler | DAN; SS | Yazıldı |
-| md. 16/8 | Danışman değişikliği, feragat formu | DAN; SSS | Yazıldı |
-| md. 17/1 | Tez Konu Bildirim Formu, 5. hafta | TK; SS | Yazıldı |
-| md. 17/2 | 3 yarıyılda bitirme | TK; SS; SSS (çelişki notuyla) | Yazıldı |
-| md. 17/3 | Form dili | TK | Yazıldı |
-| md. 18 | İngilizce tez şartları | YK; SSS | Yazıldı |
-| md. 19 | İlk teslim: her dönem ilan edilen tarih | İT; SS | Yazıldı |
-| md. 20/1 | Benzerlik %3 / %20 | İT; SS; KL | Yazıldı |
-| md. 20/2 | Bildiriyle yayın şartı (tam metin, ilk isim, katılım belgesi) | **YAY**; KL | Yazıldı |
-| md. 20/3–4 | Yüz yüze savunma; uzaktan istisnalar; kayıt | SAV | Yazıldı |
-| md. 20/5–6 | Jüri yapısı; çıkar çatışması | SAV | Yazıldı |
-| md. 20/7 | En az 45 dk, açık, yalnız jüri soru sorar | SAV; SS | Yazıldı |
-| md. 20/8 | Jüri ortak raporu | SAV | Yazıldı |
-| md. 21–25 | Tezsiz YL | KD (karşılaştırma için SS'de %30 dipnotu isteğe bağlı) | Kapsam dışı |
-| md. 26–32 | Doktora | KD | Kapsam dışı |
-| md. 33–34 | Yürürlük, yürütme | GB (künye) | Yazıldı |
-| md. 35 | Hüküm yoksa | GB | Yazıldı |
+| md. 1–4 | Amaç (2023 Yönetmeliği), kapsam, dayanak, tanımlar | GB; KAY | Yazıldı |
+| md. 5.1 | Formlar: bilgisayarda, eksik form iade, ek süre yok | GB | Yazıldı |
+| md. 5.2–5.3 | Kılavuz ve diğer dokümanlar | YK (kılavuza uygunluk) | Yazıldı |
+| md. 6.1 | Kontenjan ilanı | BK (tek satır, Yön 10 ile) | Yazıldı |
+| md. 6.2–6.6 | Başvuru, jüri, değerlendirme, itiraz, kayıt | BK; danışman önerisi DAN | Yazıldı |
+| md. 6.2/5, 6.4/10, 7 | Çifte ve yabancı uyruklu adaylar | KD | Kapsam dışı |
+| md. 8 | İşbirliği protokolüyle kabul | BK | Yazıldı |
+| md. 9 | Bilimsel hazırlık ve lisans dersi | BK; İZN | Yazıldı (2'den fazla ders belirsizliği işaretli) |
+| md. 10 | Yatay geçiş | BK | Yazıldı |
+| md. 11.1, 11.4/9 | ABD'nin ders açma yükümlülüğü | DN | Yazıldı |
+| md. 11.2/1–5 | Uzmanlık alan dersi | DN | Yazıldı |
+| md. 11.2/6–9, 11.3/1–4, 11.4/5, 7, 8 | Öğretim elemanının ders yükü, ücreti ve ders önerisi | – | Öğrenciyi ilgilendirmiyor, alınmadı |
+| md. 11.4/1–4, 6 | Ders dili, yüz yüze ve uzaktan ders | DN | Yazıldı |
+| md. 11.5 | Derse yazılma | DN; BK | Yazıldı (11.5/7 doktora: KD) |
+| md. 11.6–11.7 | Lisanstan ve enstitü dışından ders | DN; SS | Yazıldı |
+| md. 12 | Muafiyet ve intibak | BK; SS; SSS | Yazıldı (12.1/2 pedagojik formasyon doktora ile ilgili: KD) |
+| md. 13 | Süre (Yönetmeliğe gönderme) | TK; SSS | Yazıldı |
+| md. 14 | Seminer | DN; SS; seminer sayfası | Yazıldı |
+| md. 15.1–15.3 | Danışman, değişiklik, ikinci danışman | DAN; SS | Yazıldı |
+| md. 16.1–16.2 | Tez konusu, başlığı ve değişikliği | TK; SS | Yazıldı |
+| md. 16.3 | Tezin yazımı, en az 5 bölüm, İngilizce tez | YK; KL | Yazıldı |
+| md. 16.4 | İlk teslim, yayın koşulu, benzerlik | YAY; İT; KL; SS | Yazıldı |
+| md. 16.5 | Savunma jürisi | SAV | Yazıldı |
+| md. 16.6 | Savunma | SAV; SS | Yazıldı |
+| md. 16.7 | Son teslim ve benzerlik kontrolü | MEZ; İT | Yazıldı |
+| md. 17–19 | Tezsiz YL | KD | Kapsam dışı |
+| md. 20–26 | Doktora | KD | Kapsam dışı |
+| md. 27–29 | Yürürlük, yürütme, hüküm yoksa | GB; KAY; SSS | Yazıldı |
+
+### Enstitü süreç sayfası → sayfa
+
+| Konu | Sayfa |
+|---|---|
+| İlk teslim adımları, Teams | İT; KL |
+| Jüri önerisi, tezin jüriye gönderilmesi, rapor süresi | SAV; SSS |
+| Kontrol e-postası, dosya adları, iki kontrol | MEZ; KL |
+| Mezuniyet evrakı (basılı ve Teams) | MEZ; KL |
+| Yabancı uyruklular için Mezun Bilgi Formu, İngilizce savunma belgeleri | KD; SAV (dil belgesi) |
+
+---
 
 ## 3. Tez yazım kılavuzu → sayfa
 
@@ -181,9 +186,11 @@ Bu dosya üç not dosyasındaki her maddeyi bir site sayfasına bağlar. Sonunda
 | 4. USB ve teslim | Dijital kopya, imzasız sayfalar, YÖK Tez Veri Giriş Formu, dosya adları, RAR | MEZ; KL; **ayrıca** "Akademik kimlik > YÖK Ulusal Tez Merkezi" sayfasına çapraz bağlantı | Yazıldı; YÖK Tez Merkezi sayfasından KOÜ Mezuniyet ve kontrol listesine bağlantı verildi |
 | Ek-1a – Ek-15 | Örnek sayfalar ve "ÖNEMLİ" kutuları | YK (bölüm bölüm); KL | Yazıldı |
 | Ek numarası tutarsızlıkları | Tablo | YK (bilgi kutusu) | Yazıldı |
-| Okunamayan görseller | Şekil 3.1–3.3, Ek-1a ölçüleri | YK (yazmadan önce PDF'e bakılacak) | Yazıldı: sayfada kılavuza yönlendirme (karar 5) |
+| Okunamayan görseller | Şekil 3.1–3.3, Ek-1a ölçüleri | YK | Yazıldı: şekiller görüntü olarak okundu, ölçüler sayfada (28 Aralık 2026) |
 
-## 4. Sayfa → içerik özeti (yazarken bakılacak)
+## 4. Sayfa → içerik özeti (ilk yazım, Kasım 2026)
+
+> Buradaki UE numaraları ve kuralları eski metne aittir. Güncel hâli §2'de ve sayfalarda.
 
 - **GB – Genel bakış:**
   - üç belgenin künyesi ve tarih uyarıları
@@ -312,17 +319,19 @@ Yukarıdaki tablolarda TK ve İZN kodları yeni adlı sayfaları gösterir.
 
 ### 6.1 Çelişkiler (belgeler farklı şey söylüyor)
 
-| # | Konu | Yönetmelik | Uygulama Esasları / Kılavuz | Not |
+28 Aralık 2026 itibarıyla geçerli çelişkiler:
+
+| # | Konu | Yönetmelik | Diğer belge | Sayfa |
 |---|---|---|---|---|
-| Ç1 | **Asgari süre** | Yön 22/1: tezli YL **en az 4 yarıyıl**; 4. yarıyıl sonunda mezuniyet koşulları | UE 17/2: **3 yarıyılda bitirme** yolu (3. yarıyılın 2. haftasına kadar konu bildirimi, en az 1 yarıyıl tez) | UE 2021'den, Yön 2023'ten. UE'nin bu fıkrasının hâlâ uygulanıp uygulanmadığı belgede yok. **En kritik çelişki.** |
-| Ç2 | **Jüri sayısı ve yedek üye** | Yön 24/4: **en az 3 asıl** (biri dış, danışman dahil) + **2 yedek** (biri içeriden, biri başka üniversiteden). İkinci danışman jürideyse en az 5 asıl + 2 yedek | UE 20/5: **3 ya da 5** üye, en az biri dış. 3'lü jüride ikinci danışman olamaz. **Danışman jüri başkanı olamaz.** Yedek üyeden söz yok | "En az 3" ile "3 ya da 5" farklı (ör. 4 kişilik jüri). Danışmanın başkan olamayacağı yalnız UE'de var. |
-| Ç3 | **Yayın şartı: bildiri** | Yön 24/3: "sunulmuş bir bildiri"; öğrenci ilk yazar, **danışman yazarlar arasında** | UE 20/2: bildiri **tam metin** basılmış olmalı, öğrenci ilk isim, katılım belgesi gerekli; sunumu başka bir yazar da yapabilir. Danışmandan söz yok | UE ek koşul getiriyor, Yön ek koşul getiriyor. İkisinin birleşimi en güvenli okuma, ama belgede açıkça yazmıyor. |
-| Ç4 | **Ders adı** | Yön 16/3, 21/1: "Bilimsel Araştırma Teknikleri **ile Araştırma** ve Yayın Etiği" | UE 11/1, 11/3, 14/2: "Bilimsel Araştırma Teknikleri ve Yayın Etiği" | Aynı ders olduğu açık ama resmi ad farklı. Sitede ders kataloğundaki ad kullanılmalı; o katalog elimizde yok. |
-| Ç5 | **Danışman kimlerden olur** | Yön 23/2: KOÜ öğretim üyeleri; 2547 ek md. 46 kapsamındaki doktoralı araştırmacılar | UE 16/1: kadrolu öğretim üyeleri **ya da kadro ataması yapılmamış doçent unvanlı öğretim elemanları** | Kapsamlar örtüşmüyor. |
-| Ç6 | **İkinci danışman** | Yön 23/2: KOÜ kadrosundan ya da dışarıdan doktoralı biri; tez konusu EYK'ca onaylanmış olmalı | UE 16/5: öğrencinin **ABD'sinde ders veren ya da danışmanlık yapan biri olamaz**. UE 16/6: talep **teze yazılan ilk dönemin sonuna** kadar | UE daha kısıtlayıcı ve süre koyuyor. Çelişkiden çok ek koşul, ama Yön'deki "kadrodan olabilir" ile gerilim var. |
-| Ç7 | **Son teslim nüsha sayısı** | Yön 25/1: **en az bir** örnek + dijital kopya + danışman kabul yazısı | TYK s. 2: **2 adet** 350 g ciltli tez + 1 USB + mezuniyet evrakı | TYK daha fazlasını istiyor. "En az bir" ile çelişmiyor ama öğrenciye 2 adet söylenmeli. Danışman kabul yazısı TYK'de anılmıyor. |
-| Ç8 | **Dayanak** | Yön 54: 2018 yönetmeliği kaldırıldı | UE 1: hâlâ 2018 yönetmeliğine dayanıyor; UE 35 tarih vermeden "KOÜ yönetmeliği" diyor | UE'nin 2023 yönetmeliğine uyarlanıp uyarlanmadığı belgede yok. |
-| Ç9 | **Kılavuzun tarihi** | – | TYK kapak 2020; örnekler 2021; YZ beyanı içeriyor | Kılavuzun hangi sürüm olduğu belirsiz. |
+| Ç1 | Patent | 24/3: **tescil edilmiş** patent | UE 16.4/3-c: patent **başvurusu** ya da tescilli faydalı model | YAY, SSS, KL |
+| Ç2 | Danışmanın adı | 24/3: danışman yazarlar arasında | UE 16.4/6: danışman yazılı başvurup adının yer almamasını isteyebilir | YAY, SSS |
+| Ç3 | Jüri raporunun süresi | 24/7: 3 iş günü | Süreç sayfası: en geç 5 gün | SAV, SS, SSS |
+| Ç4 | Tezi jüriye kim gönderir | 24/2: enstitü | UE 16.5/7: öğrenci; süreç sayfası: öğrenci ve danışman | SAV, SSS |
+| Ç5 | Son teslim | 25/1: en az 1 örnek + dijital kopya + danışman kabul yazısı | TYK s. 2: 2 cilt + USB; süreç sayfası: 1 cilt + Teams | MEZ, SS, SSS, KL |
+| Ç6 | Ders adı | 16/3: "ile Araştırma" var | UE 11.5/6: yok | DN |
+| Ç7 | İkinci danışman | 23/2: kadrodan olabilir | UE 15.3/3: aynı ABD'de ders veren ya da danışmanlık yapan olamaz | DAN |
+
+**Yeni metinle ortadan kalkanlar:** 3 yarıyılda bitirme, jüri sayısı ("3 ya da 5") ve danışmanın başkanlığı, bildiride tam metin ve danışman koşulu, danışmanın kimlerden olacağı, 2018 yönetmeliğine dayanma.
 
 ### 6.2 Belge içi tutarsızlıklar (aynı belgede)
 
@@ -330,9 +339,9 @@ Yukarıdaki tablolarda TK ve İZN kodları yeni adlı sayfaları gösterir.
 |---|---|---|
 | İ1 | Yön 19/3 | "Başarısız dersin notu ortalamada dikkate alınmaz" ifadesi ile FF = 0 katsayısı (16/10) birlikte nasıl okunur, belirsiz. |
 | İ2 | Yön 29/1 ve 24/7 | Tezsiz YL için "3 gün", tezli YL için "3 iş günü". |
-| İ3 | UE 14/1 ve 14/7 | Aynı komisyon için iki ayrı ad: "Muafiyet ve İntibak" ile "Muafiyet ve Ders Saydırma". |
-| İ4 | UE 21/4 ve 23/3-b | Tezsiz YL'de ikinci danışman yok; ama İngilizce şartında "varsa ikinci danışmanı" deniyor. |
-| İ5 | UE 2, 4, 35 | Belge kendine "Bu Yönetmelik" diyor. |
+| İ3 | UE 12.2/8 ve 12.2/12 | Yatay geçişte derslerin tamamı mı, başka kurumdan en çok 2 ders mi sayılır? BK ve SSS'de işaretli. |
+| İ4 | UE 9/1 ve 9/2 | İkiden fazla lisans dersi hazırlık programı sayılır mı? BK'de işaretli. |
+| İ5 | TYK Şekil 3.2 ve Ek-2–Ek-9 | Başlangıç kısmında paragraf sonrası 12 nk mı, 0 nk mı? YK'de işaretli. |
 | İ6 | TYK 3.8 ve Ek-11d | Alıntı öncesi ve sonrası boşluk: "1'er satır" mı, "12 nk / 18 nk" mı? |
 | İ7 | TYK 3.11.1 ve Ek-11d | Yazar-tarih sistemi anlatılıyor; örnekte numaralı atıf ([5-8]) kullanılmış. |
 | İ8 | TYK 3.7 ve Ek-11e | Denklem düzenleyici "yazılabilir" mi, "yazılmalıdır" mı? |
@@ -341,6 +350,8 @@ Yukarıdaki tablolarda TK ve İZN kodları yeni adlı sayfaları gösterir.
 | İ11 | TYK s. 16–17 ve Ek-12 | Patent ve rapor örneklerinde noktalama farkı. |
 
 ### 6.3 Göndermeler (bir belge diğerine dayanıyor)
+
+> UE numaraları eski metne ait. Yenileri: 18 → 16.3/4–6 ve 16.5/4, 20/1 → 16.4/9, 19 → 16.4/1, 20/2 → 16.4/3-a, 20/7 → 16.6/6, 20/8 → 16.6/7, 17/1 → 16.1/1, 16/5–8 → 15.2–15.3, 14/8 → 11.7 ve 12.2/12, 35 → 29, 4-k → 4/1-k.
 
 | # | Gönderen | Gönderilen | Konu |
 |---|---|---|---|
@@ -372,12 +383,13 @@ Yukarıdaki tablolarda TK ve İZN kodları yeni adlı sayfaları gösterir.
 
 Bunlar "belgede belirtilmemiş" olarak işaretlenecek, uydurulmayacak:
 
-- benzerlik yazılımının adı
+- benzerlik yazılımının adı (süreç sayfasında Turnitin geçiyor)
 - ilk teslim için somut tarihler
-- seminer PDF'inin gönderileceği e-posta
+- muafiyet başvurusunun son günü
+- seminer sunum formunun içeriği
 - YL yabancı dil koşulunun puanı (Yön 5/4, Senato belirler)
 - danışman başına öğrenci sınırı
-- "mezuniyet evrakı" listesi
+- genişletilmiş Türkçe özetin uzunluğu (İngilizce tez)
 - erişim ertelemenin nasıl isteneceği
 - Zotero/Word stil adı
 - resmi Word şablonu olup olmadığı

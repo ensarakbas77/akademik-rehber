@@ -8,24 +8,34 @@ export const metadata = {
 
 Bu liste diğer KOÜ sayfalarındaki kuralları maddelere çeviriyor. Her maddenin yanında kaynağı var. İşaretlerin yalnızca **bu tarayıcıda** saklanır, başka bir yere gönderilmez.
 
-Liste belgelerden çıkarıldı; enstitünün her dönem ilan ettiği ek istekler burada olmayabilir. Teslimden önce [enstitünün sitesine](http://fbe.kocaeli.edu.tr) de bak.
+Liste belgelerden çıkarıldı; enstitünün her dönem ilan ettiği ek istekler burada olmayabilir. Teslimden önce [enstitünün sitesine](https://fbe.kocaeli.edu.tr) de bak.
 
 ## Kısaca
 
 - Önce yayın şartını ve süreni kontrol et. <Kaynak>Yönetmelik md. 22/1, 24/3</Kaynak>
-- İlk teslimde tez PDF'i, tez teslim formu ve benzerlik raporu birlikte gider. <Kaynak>Yönetmelik md. 24/1</Kaynak> <Kaynak>Tez Yazım Kılavuzu s. 2</Kaynak>
+- İlk teslimde Tez İlk Teslim Formu, tezin PDF'i, benzerlik raporu ve yayın belgeleri birlikte gider. <Kaynak>Uygulama Esasları md. 16.4/10</Kaynak>
 - Zorunlu bölümleri ve biçim kurallarını teslimden önce tek tek kontrol et. <Kaynak>Tez Yazım Kılavuzu s. 3, 8-17</Kaynak>
-- Savunmadan sonra 2 ay içinde ciltli tez ve USB teslim edilir. <Kaynak>Yönetmelik md. 25/1</Kaynak>
+- Savunmadan sonra 2 ay içinde ciltli tez, dijital kopya ve mezuniyet evrakı teslim edilir. <Kaynak>Yönetmelik md. 25/1</Kaynak>
 
-## Yayın ve süre
+## Dersler, yayın ve süre
 
 <Checklist
   id="kou-teslim-yayin"
   items={[
     {
+      id: "ders-tamam",
+      text: "Bütün derslerimi ve seminerimi başardım.",
+      kaynak: "Uygulama Esasları md. 16.6/1",
+    },
+    {
+      id: "seminer-dinleme",
+      text: "En az 4 seminer sunumuna dinleyici olarak katıldım.",
+      kaynak: "Yönetmelik md. 21/1",
+    },
+    {
       id: "yayin-var",
-      text: "Yüksek lisans süresince bir makale (yayımlanmış ya da DOI almış), sunulmuş bir bildiri ya da tescilli bir patentim var.",
-      kaynak: "Yönetmelik md. 24/3",
+      text: "Yüksek lisans süresince bir makale (yayımlanmış ya da DOI almış), sunulmuş bir bildiri ya da patentim var. Patent başvurusu ya da faydalı modele güveniyorsam yeterli olduğunu enstitüye sordum.",
+      kaynak: "Yönetmelik md. 24/3, Uygulama Esasları md. 16.4/3",
     },
     {
       id: "yayin-yazarlik",
@@ -34,13 +44,13 @@ Liste belgelerden çıkarıldı; enstitünün her dönem ilan ettiği ek istekle
     },
     {
       id: "yayin-bildiri",
-      text: "Bildiri yolunu seçtiysem: tam metin bildiri kitabında basıldı ve katılım belgem var.",
-      kaynak: "Uygulama Esasları md. 20/2",
+      text: "Bildiri yolunu seçtiysem: bildiri kitabında danışmanımın istediği biçimde (özet ya da tam metin) basıldı ve katılım belgem var.",
+      kaynak: "Uygulama Esasları md. 16.4/3-a",
     },
     {
       id: "yayin-kou-adi",
-      text: "Yayında Üniversitenin ve Enstitünün adı geçiyor.",
-      kaynak: "Uygulama Esasları md. 5/2",
+      text: "Yayındaki adresim Kocaeli Üniversitesi Fen Bilimleri Enstitüsü.",
+      kaynak: "Uygulama Esasları md. 16.4/2",
     },
     {
       id: "sure-azami",
@@ -62,12 +72,22 @@ Liste belgelerden çıkarıldı; enstitünün her dönem ilan ettiği ek istekle
   items={[
     {
       id: "ilk-tarih",
-      text: "Enstitünün bu dönem için sitesinde ilan ettiği ilk teslim tarihini öğrendim.",
-      kaynak: "Uygulama Esasları md. 19",
+      text: "Enstitünün bu dönem için sitesinde ilan ettiği teslim takvimini öğrendim.",
+      kaynak: "Uygulama Esasları md. 16.4/1",
+    },
+    {
+      id: "ilk-form",
+      text: "Tez İlk Teslim Formunu doldurdum: tez başlığı enstitünün onayladığı başlıkla aynı, yayınımın künyesi eksiksiz.",
+      kaynak: "Uygulama Esasları md. 16.4/7-8",
+    },
+    {
+      id: "ilk-form-imza",
+      text: "Formu ben ve danışmanım imzaladık.",
+      kaynak: "Uygulama Esasları md. 16.4/11",
     },
     {
       id: "ilk-teslim-belgesi",
-      text: "Danışmanımın tezin savunulabilir olduğunu beyan ettiği tez teslim belgesi / onaylı tez teslim formu hazır.",
+      text: "Teslim belgesinde danışmanımın tezin savunulabilir olduğuna ilişkin beyanı var.",
       kaynak: "Yönetmelik md. 24/1-a",
     },
     {
@@ -78,17 +98,22 @@ Liste belgelerden çıkarıldı; enstitünün her dönem ilan ettiği ek istekle
     {
       id: "ilk-benzerlik-tek",
       text: "Tek bir kaynaktan benzerlik %3'ü aşmıyor.",
-      kaynak: "Uygulama Esasları md. 20/1",
+      kaynak: "Uygulama Esasları md. 16.4/9",
     },
     {
       id: "ilk-benzerlik-toplam",
-      text: "Toplam benzerlik %20'yi aşmıyor (Kaynaklar bölümü ve tezden üretilen kendi yayınlarım hariç).",
-      kaynak: "Uygulama Esasları md. 20/1",
+      text: "Toplam benzerlik %20'yi aşmıyor (yalnız Metin kısmı incelenir, tezden üretilen yayınlarım hariç).",
+      kaynak: "Uygulama Esasları md. 16.4/9",
+    },
+    {
+      id: "ilk-yayin-belgeleri",
+      text: "Yayın belgelerim hazır: makalede PDF ya da DOI'li kabul yazısı ve indeks belgesi; bildiride PDF ve katılım belgesi; patentte başvuru belgesi; faydalı modelde tescil numarası.",
+      kaynak: "Uygulama Esasları md. 16.4/10",
     },
     {
       id: "ilk-pdf",
-      text: "Tezi jüri oluşturulmadan önce PDF olarak göndereceğim.",
-      kaynak: "Tez Yazım Kılavuzu s. 2",
+      text: "Formu Word, tezi ve ekleri PDF olarak, jüri oluşturulmadan önce enstitünün istediği yoldan (Teams) göndereceğim.",
+      kaynak: "Tez Yazım Kılavuzu s. 2, Enstitü süreç sayfası",
     },
     {
       id: "ilk-diger",
@@ -146,12 +171,17 @@ Liste belgelerden çıkarıldı; enstitünün her dönem ilan ettiği ek istekle
     {
       id: "bolum-etik-no",
       text: "Etik kurul izni gerekiyorsa onay yazısının numarası iki özette de yazıyor.",
-      kaynak: "Tez Yazım Kılavuzu Ek-9, Ek-10",
+      kaynak: "Tez Yazım Kılavuzu s. 5, Ek-9, Ek-10",
+    },
+    {
+      id: "bolum-bes",
+      text: "Metin kısmı en az beş bölümden oluşuyor.",
+      kaynak: "Uygulama Esasları md. 16.3/2",
     },
     {
       id: "bolum-giris",
       text: "Metin Giriş ile başlıyor ve Giriş'in son bölümünde çalışmanın amacı yazıyor.",
-      kaynak: "Tez Yazım Kılavuzu s. 5",
+      kaynak: "Tez Yazım Kılavuzu s. 5-6",
     },
     {
       id: "bolum-sonuc",
@@ -245,6 +275,16 @@ Liste belgelerden çıkarıldı; enstitünün her dönem ilan ettiği ek istekle
       kaynak: "Tez Yazım Kılavuzu s. 2",
     },
     {
+      id: "son-kontrol",
+      text: "Tezin PDF ve Word dosyalarını kontrol için fbetezkontrol@kocaeli.edu.tr adresine gönderdim.",
+      kaynak: "Enstitü süreç sayfası",
+    },
+    {
+      id: "son-rapor",
+      text: "Danışmanım tezin son hâli için yeni bir benzerlik raporu aldı, oran sınırların içinde.",
+      kaynak: "Uygulama Esasları md. 16.7/2, Enstitü süreç sayfası",
+    },
+    {
       id: "son-onay-imza",
       text: "Basılı tezdeki onay sayfasında jüri üyelerinin ıslak imzası var.",
       kaynak: "Tez Yazım Kılavuzu s. 2",
@@ -252,32 +292,32 @@ Liste belgelerden çıkarıldı; enstitünün her dönem ilan ettiği ek istekle
     {
       id: "son-beyan-imza",
       text: "Basılı tezdeki etik beyan ve yayımlama hakları sayfalarını imzaladım.",
-      kaynak: "Tez Yazım Kılavuzu s. 4, 18-19",
+      kaynak: "Tez Yazım Kılavuzu s. 4, 18",
     },
     {
       id: "son-cilt",
-      text: "2 adet karton ciltli tez hazır (kapak 350 g/m², parlak selefon).",
+      text: "Kaç ciltli nüsha gerektiğini (Kılavuz 2, süreç sayfası 1) enstitüden öğrendim; karton cilt hazır (350 g/m², parlak selefon).",
       kaynak: "Tez Yazım Kılavuzu s. 2",
     },
     {
       id: "son-yok-form",
-      text: "YÖK Tez Veri Giriş Formunu doldurdum ve referans numaramı aldım.",
-      kaynak: "Tez Yazım Kılavuzu s. 19",
+      text: "YÖK Tez Veri Giriş Formunu doldurdum, referans numaramı aldım ve çıktısını imzaladım.",
+      kaynak: "Tez Yazım Kılavuzu s. 18-19",
     },
     {
       id: "son-usb-pdf",
-      text: "USB'deki PDF basılı tezle birebir aynı ve ReferansNo_tez.pdf adında.",
+      text: "Dijital kopya (USB ya da Teams) basılı tezle birebir aynı ve ReferansNo_tez.pdf adında.",
       kaynak: "Tez Yazım Kılavuzu s. 18-19",
     },
     {
       id: "son-usb-imzasiz",
-      text: "USB'deki dosyada onay, etik beyan ve yayımlama hakları sayfaları imzasız.",
-      kaynak: "Tez Yazım Kılavuzu s. 18-19",
+      text: "Dijital dosyada onay, etik beyan ve yayımlama hakları sayfaları imzasız.",
+      kaynak: "Tez Yazım Kılavuzu s. 18",
     },
     {
       id: "son-usb-ekler",
       text: "Ek dosyalar varsa tek bir ReferansNo_ekler.rar arşivinde.",
-      kaynak: "Tez Yazım Kılavuzu s. 19",
+      kaynak: "Tez Yazım Kılavuzu s. 18-19",
     },
     {
       id: "son-yok-alanlar",
@@ -291,8 +331,13 @@ Liste belgelerden çıkarıldı; enstitünün her dönem ilan ettiği ek istekle
     },
     {
       id: "son-evrak",
-      text: "Diğer mezuniyet evrakının listesini enstitüden öğrendim ve hazırladım.",
-      kaynak: "Tez Yazım Kılavuzu s. 2, 19",
+      text: "Ciltli Tez teslim formu, imzalı sayfaların ıslak imzalı ek örneği, intihal raporunun ilk sayfası ve kimlik fotokopisi hazır.",
+      kaynak: "Enstitü süreç sayfası",
+    },
+    {
+      id: "son-teams",
+      text: "Aynı evrakın dijital hâlini Teams üzerinden gönderdim.",
+      kaynak: "Enstitü süreç sayfası",
     },
     {
       id: "son-sure",
@@ -303,8 +348,8 @@ Liste belgelerden çıkarıldı; enstitünün her dönem ilan ettiği ek istekle
 />
 
 <Callout type="warning" title="Bu listede belgelerin net olmadığı yerler var">
-- "Mezuniyet evrakı"nın ne olduğu belgelerde yazmıyor. <Kaynak>Tez Yazım Kılavuzu s. 2</Kaynak>
-- Bildiri yolunda iki belgenin koşulları birleştirilerek yazıldı. Ayrıntı: [Yayın şartı](/kou-fbe/yayin-sarti/).
+- Ciltli nüsha sayısı ve dijital teslimin yolu üç kaynakta farklı. Ayrıntı: [Mezuniyet](/kou-fbe/mezuniyet/#kac-nusha-usb-mi-teams-mi).
+- Patentte başvurunun yetip yetmediği iki belgede farklı. Ayrıntı: [Yayın şartı](/kou-fbe/yayin-sarti/#patent-ya-da-faydali-model-yolu).
 - Kılavuzda alıntı boşlukları ve özet sayfasının başlığı gibi birkaç yer iki türlü yazılmış. Ayrıntı: [Tez yazım kuralları](/kou-fbe/tez-yazim-kurallari/).
 </Callout>
 

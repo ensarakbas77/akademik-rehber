@@ -191,8 +191,10 @@ Skill'deki temel bileşenlere ek olarak:
 | Dosya | İçerik |
 |---|---|
 | `yl-yonetmelik.pdf` | KOÜ Lisansüstü Eğitim ve Öğretim Yönetmeliği (RG 18.09.2023). Tüm lisansüstü programları kapsar; sitede yalnız tezli YL hükümleri anlatılır |
-| `yl-uygulama-esaslari.pdf` | FBE Uygulama Esasları (yürürlük 2021-2022 bahar). YL ve doktorayı kapsar |
-| `tez-yazim-kilavuzu.pdf` | Tez yazım kılavuzu |
+| `yl-uygulama-esaslari-2026.pdf` | **Güncel** FBE Uygulama Esasları (yürürlük 2024-2025 güz, dosya 12 Ocak 2026). Sitedeki bütün "Uygulama Esasları md." atıfları buna göre |
+| `yl-uygulama-esaslari.pdf` | Eski FBE Uygulama Esasları (yürürlük 2021-2022 bahar). Yalnız karşılaştırma için, atıf verilmez |
+| `tez-yazim-kilavuzu.pdf` | Tez yazım kılavuzu (dosya 28 Nisan 2026) |
+| Enstitünün "Tez Teslim ve Kontrol Süreçleri" web sayfası | Teams, kontrol e-postası, mezuniyet evrakı. Rozet: `Enstitü süreç sayfası`. Adresi `src/content/kou.ts`'te |
 
 **Bu bölümün özel kuralları:**
 1. **Eksiksizlik:** Belgelerdeki her madde, her süre, her sayı (kredi, AKTS, not, oran, gün/ay/yarıyıl, sayfa ölçüsü, yazı boyutu…) sitede bir yerde yer almalı. Hiçbir hüküm "önemsiz" diye atlanmaz.
@@ -217,8 +219,8 @@ Skill'deki temel bileşenlere ek olarak:
 | Kayıt, muafiyet ve yatay geçiş | `/kou-fbe/kayit-ve-muafiyet/` | Kabul özeti, bilimsel hazırlık, özel öğrenci, yatay geçiş, muafiyet ve ders saydırma, kayıt yenileme |
 | Dersler, kredi ve not sistemi | `/kou-fbe/dersler-ve-notlar/` | Ders yükü, BAT dersi, uzmanlık alan dersi, seminer, devam, notlar, ortalama, itiraz |
 | Danışman | `/kou-fbe/danisman/` | Atanma, ölçütler, görevler, değişiklik, ikinci danışman |
-| Tez konusu ve tez dönemi | `/kou-fbe/tez-konusu/` | Teze kayıt, Tez Konu Bildirim Formu, 3 ve 4 yarıyıl yolu |
-| Yayın şartı | `/kou-fbe/yayin-sarti/` | Makale, bildiri ya da patent; yazarlık koşulları; KOÜ/FBE adı |
+| Tez konusu ve tez dönemi | `/kou-fbe/tez-konusu/` | Teze kayıt, Tez Konu Bildirim Formu, başlık kuralları, program süresi |
+| Yayın şartı | `/kou-fbe/yayin-sarti/` | Makale, bildiri, patent ya da faydalı model; yazarlık koşulları; KOÜ FBE adresi; istenen belgeler |
 | Tez yazım kuralları | `/kou-fbe/tez-yazim-kurallari/` | Kılavuzun tamamı. Uzunsa alt sayfalara bölünür |
 | İntihal raporu ve tez teslimi | `/kou-fbe/intihal-ve-teslim/` | Benzerlik sınırları, ilk teslim belgeleri ve tarihi |
 | Tez savunma sınavı | `/kou-fbe/savunma/` | Jüri, tarih aralığı, yüz yüze ve uzaktan, süre, kararlar ve sonrası |
@@ -450,7 +452,12 @@ akademik-rehber/
 - **Seminer sayfası genişletildi (23 Aralık 2026):** Ensar'ın isteğiyle seminerde genel olarak nelere dikkat edilir ve nasıl sunulur anlatıldı (kendi seminer notlarındaki örnekler kullanılmadı). Eklenenler: önce seminer izlemek, konuyu üç soruyla sınamak, ana mesajı yazmak, 15 dakikalık örnek akış (12 dakika içerik, 3 dakika pay; öneri olarak yazıldı), slaytta kaynak göstermek, "6. Sunumu anlat" ve soru türleri. "Soruları yanıtla" 7. bölüm oldu; `#4-sunumu-hazirla` ve `#5-prova-yap` çapaları aynı (savunma sayfası bağlanıyor). "5 dakikada 400 kelime" ölçüsü kaynaklar arasında tutmadığı için yerine slayt başına yaklaşık bir dakika yazıldı. Kaynaklar: Bourne 2007, Naegle 2021, Reading, Newcastle, ANU, PolyU, Sheridan.
 - **LinkedIn "10 temel beceri" yazısı (25 Aralık 2026):** Yeni sayfa ve kontrol listesi açılmadı; on maddeden beşi (araştırma mantığı, okuma, kaynak tarama, kaynakça yönetimi, eleştirel düşünme) zaten vardı. Eksikler mevcut sayfalara eklendi: "Yazma alışkanlığı"na "Bir paragraf nasıl kurulur?" ve "Argüman kurmak" (UNC Writing Center), "Takvimi önceden planla"ya "Haftanı dengeli kur" (Washington ve Kansas üniversiteleri), "Kendini kıyaslama"ya "Başkalarının deneyiminden öğren" adımı, "Word + Zotero"ya "Tez gibi uzun bir belgeyi Word'de kurmak" (stiller, içindekiler, resim yazısı, çapraz başvuru; Türkçe menü adları Microsoft yardımından doğrulandı). MaxQDA ve Jamovi, Ensar'ın kararı gereği alınmadı.
 - **LinkedIn "özetlemek ile sentezlemek" yazısı (28 Aralık 2026):** Ana fikir "Özet ve karşılaştırmalı inceleme"de zaten vardı. Aynı sayfaya üç küçük ekleme yapıldı: "sentez" terimi, aynı üç kurgusal çalışmanın liste ve sentez olarak yazıldığı örnek (literatür matrisindeki çalışmalar) ve "Yazdıktan sonra dört soru". UNC ve Stanford kaynakları eklendi.
-- **Bekleyen (Ensar'ın onayıyla):** Menü sırası (bilgi veren bölümler üstte, araçlar ortada, KOÜ en altta) ve KOÜ bölümünün üç belgeyle madde madde kontrolü.
+- **KOÜ bölümü yeni Uygulama Esaslarına göre düzeltildi (28 Aralık 2026):** Enstitünün sitesinde 2023 Yönetmeliğine göre yazılmış yeni bir Uygulama Esasları (dosya 12 Ocak 2026) bulundu; sitedeki metin 2021-2022 sürümüne dayanıyordu. 14 KOÜ sayfası, Kaynaklar, seminer ve savunma hazırlığı sayfaları yeni maddelere göre güncellendi.
+  - Kalkan kurallar: 3 yarıyılda bitirme, seminer metninin 1 ayda gönderilmesi ve zorunlu başlıkları, muafiyette 10 iş günü ve 5 akademik yıl sınırı, "3 ya da 5" kişilik jüri. Yeni başlıklar: seminerde form ve 3 iş günü, tez başlığı kuralları, tezin derleme olamayacağı, en az beş bölüm, faydalı model, son teslimde ikinci benzerlik kontrolü.
+  - Enstitünün süreç sayfası dördüncü kaynak olarak eklendi (Teams, `fbetezkontrol` e-postası, mezuniyet evrakı).
+  - Kılavuz tarafında: kapak ölçüleri ve Şekil 3.1–3.3 görüntüden okundu, sayfa numarası atıfları düzeltildi.
+  - Geçerli çelişkiler `kapsam.md` §6.1'de (patent, danışman adı, rapor süresi, tezi jüriye kim gönderir, nüsha sayısı ve dijital teslim). Ocak 2026'dan yeni bir Uygulama Esasları olup olmadığı doğrulanamadı; enstitünün Formlar sayfası açılmadı.
+- **Bekleyen (Ensar'ın onayıyla):** Menü sırası (bilgi veren bölümler üstte, araçlar ortada, KOÜ en altta).
 
 ## 9. Çalışma kuralları (Claude için)
 
