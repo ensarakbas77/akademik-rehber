@@ -1,7 +1,7 @@
 export const metadata = {
   title: "Özet ve karşılaştırmalı inceleme",
   description:
-    "Özet makale makale ilerler, karşılaştırmalı inceleme boyut boyut. Karşılaştırma boyutlarını seç, tabloyu kur, çelişen bulguları incele, eleştirel değerlendirmeyi yaz.",
+    "Özet makale makale ilerler, karşılaştırmalı inceleme boyut boyut. Karşılaştırma boyutlarını seç, tabloyu kur, çelişen bulguları incele, çalışmaları sentezleyerek yaz.",
 };
 
 # Özet ve karşılaştırmalı inceleme
@@ -12,6 +12,8 @@ export const metadata = {
 
 Literatür taramasında en sık yapılan hata, makaleleri sırayla özetleyip bırakmaktır. Okuyucu her makalenin ne yaptığını öğrenir, ama alanın genel durumunu, yaklaşımların birbirine göre artısını eksisini ve neyin hâlâ çözülmediğini göremez. Hocalar ve hakemler çoğu zaman tam olarak bunu arar.
 
+Bu işin akademideki adı **sentez**dir: farklı çalışmaların bulgularını aralarında ilişki kurarak yeniden düzenlemek. Danışmanın ya da bir hakem "sentez eksik" diyorsa kastettiği, bu sayfada anlatılan karşılaştırmadır. Özet tamamen gereksiz değildir; okuyucunun bir çalışmayı tanıması için bir iki cümle özet gerekir. Sorun, metnin orada bitmesidir.
+
 ## Farkı
 
 | Özet | Karşılaştırmalı ve eleştirel inceleme |
@@ -19,6 +21,20 @@ Literatür taramasında en sık yapılan hata, makaleleri sırayla özetleyip b�
 | "A makalesi şunu yaptı. B makalesi şunu yaptı." | "Merkezi yaklaşımlar (A, C) şu avantajı sağlarken dağıtık yaklaşımlar (B, D, E) şu sorunu çözüyor." |
 | Makale makale ilerler. | Boyut boyut ilerler: yaklaşım türü, yöntem, ölçeklenebilirlik, sınırlılık. |
 | Ne yapıldığını anlatır. | Ne yapıldığını, **neyin hâlâ çözülmediğini** ve **hangisinin hangi durumda neden daha iyi olduğunu** anlatır. |
+
+### Örnek: aynı üç çalışma, iki farklı metin
+
+Çalışmalar kurgusal; [literatür matrisindeki örnekle](/yapilmasi-gerekenler/duzenli-tut/#literatur-matrisi) aynı.
+
+**Liste gibi:**
+
+> A (2022), akciğer röntgenlerini sıfırdan eğittiği bir CNN ile sınıflandırmış ve yüksek doğruluk elde etmiştir. B (2023), transfer öğrenme kullanmış ve A'ya yakın bir doğruluk bildirmiştir. C (2024), transfer öğrenmeye veri artırma eklemiş ve B'den biraz daha iyi sonuç almıştır.
+
+**Sentezlenmiş:**
+
+> Etiketli veri az olduğunda transfer öğrenmenin işe yaradığı konusunda çalışmalar birleşmektedir (B, 2023; C, 2024). B, az sayıda görüntüyle, A'nın (2022) çok sayıda görüntüyle ulaştığı doğruluğa yaklaşmıştır. C daha yüksek bir sonuç bildirse de B herkese açık bir veri seti, C ise tek bir hastanenin verisini kullanmıştır; bu nedenle fark yalnızca yöntemden kaynaklanmıyor olabilir. Çalışmaların hiçbiri, modeli eğitildiği verinin dışında bir hastanede denememiştir. Bu tezde aynı modeller iki farklı hastanenin verisinde karşılaştırılmaktadır.
+
+İki metin de aynı çalışmaları anlatıyor. İkincisi sırasıyla **ortak bulguyu**, **farkı ve olası nedenini**, **eksik kalan noktayı** ve **tezin bu eksikle ilişkisini** söylüyor.
 
 ## Ne yapmalısın?
 
@@ -71,8 +87,28 @@ Literatür taramasında en sık yapılan hata, makaleleri sırayla özetleyip b�
 Karşılaştırma tablosundaki boşluklar, literatürün eksik bıraktığı yerleri gösterir. Bunları literatür matrisindeki "Eksik / fırsat" notlarıyla birlikte sakla. Ayrıntı: [Konu seçimi](/yapilmasi-gerekenler/konu-secimi/).
 </Callout>
 
+## Yazdıktan sonra dört soru
+
+Bölümü bitirince metnini şu sorularla yeniden oku. Birinin cevabını metinde gösteremiyorsan orası henüz özet aşamasındadır:
+
+1. Çalışmaların **ortak bulguları** neler?
+2. **Birbiriyle çelişen** bulgular hangileri ve bunun nedeni ne olabilir?
+3. Bu çalışmaların henüz **cevaplamadığı** soru ne?
+4. Benim çalışmam bu soruya **nasıl** cevap arıyor?
+
+Dördüncü soru tez ve makaleler için geçerli. Bir ders ödevinde kendi çalışman yoksa ilk üçü yeter.
+
+<Callout type="tip" title="Hızlı bir işaret">
+Paragraflarındaki cümlelerin nasıl başladığına bak. Neredeyse hepsi bir yazar adıyla başlıyorsa ("A yaptı", "B buldu", "C önerdi") büyük ihtimalle liste yazıyorsun. Cümleye bulguyla ya da farkla başla, yazarı parantez içinde göster.
+</Callout>
+
 ## Hangi araçlarla?
 
 <ToolLinks slugs={["notion", "zotero", "word-zotero"]} />
+
+## Kaynaklar
+
+- [UNC Chapel Hill Writing Center: Literature Reviews](https://writingcenter.unc.edu/tips-and-tools/literature-reviews/) (özet ve sentez farkı)
+- [Stanford Teaching Writing: Synthesis Matrix](https://teachingwriting.stanford.edu/synthesis-matrix) (ortaklaşan ve ayrışan noktalar)
 
 <DerlemeNotu />
