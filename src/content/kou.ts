@@ -17,13 +17,14 @@ export const kouBelgeler: KouBelge[] = [
     kisa: "Yönetmelik",
     tarih:
       "Resmî Gazete, 18 Eylül 2023, sayı 32313. 2023-2024 eğitim-öğretim yılı başında yürürlüğe girdi.",
+    url: "https://fbe.kocaeli.edu.tr/sayfalar/mevzuat-015",
   },
   {
     ad: "KOÜ Fen Bilimleri Enstitüsü Uygulama Esasları",
     kisa: "Uygulama Esasları",
     tarih:
-      "2024-2025 güz döneminde yürürlüğe girdi, bütün lisansüstü öğrencilere uygulanır. Sitedeki anlatım, enstitünün 12 Ocak 2026 tarihli dosyasına dayanıyor.",
-    url: "https://api.kocaeli.edu.tr/api/FileOperation/OpenFile?filePath=1022%2FDocument%2FFiles%2F2026%2F01%2F20260112_daf6d_yeni-uygulama-esaslari-2026-3f0.pdf",
+      "2024-2025 güz döneminde yürürlüğe girdi, bütün lisansüstü öğrencilere uygulanır. Sitedeki anlatım, 16 Kasım 2026 tarihli Senato değişikliklerini içeren 9 Aralık 2026 tarihli dosyaya dayanıyor.",
+    url: "https://fbe.kocaeli.edu.tr/sayfalar/mevzuat-015",
   },
   {
     ad: "KOÜ Fen Bilimleri Enstitüsü Tez Yazım Kılavuzu",

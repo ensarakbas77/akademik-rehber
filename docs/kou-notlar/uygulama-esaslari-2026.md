@@ -1,12 +1,12 @@
 # KOÜ FBE Uygulama Esasları (2026 dosyası): notlar
 
-- **Kaynak dosya:** `docs/kaynaklar/kou/yl-uygulama-esaslari-2026.pdf` (28 sayfa, metni seçilebilir)
-- **Nereden:** Enstitünün sitesi, dosya tarihi 12 Ocak 2026, adı "yeni uygulama esasları 2026". 28 Aralık 2026'da indirildi.
+- **Kaynak dosya:** `docs/kaynaklar/kou/yl-uygulama-esaslari-2026.pdf` (30 sayfa, metni seçilebilir)
+- **Nereden:** Enstitünün Mevzuat sayfası (https://fbe.kocaeli.edu.tr/sayfalar/mevzuat-015), dosya tarihi 9 Aralık 2026. Önceki 12 Ocak 2026 dosyası git geçmişinde.
 - **Yürürlük:** 2024-2025 eğitim-öğretim yılı güz dönemi; **tüm lisansüstü öğrencilere** uygulanır (md. 27)
 - **Dayanak:** RG 18.09.2023, 32313 sayılı KOÜ Yönetmeliği (md. 1)
-- **Güncelleme:** md. 12.2/4 Senato'nun 06.01.2026 tarihli, 2026/1 no.lu toplantısının 6 sıra sayılı kararıyla güncellendi. Belgenin kabul tarihi yazmıyor.
+- **Güncelleme:** 06.01.2026 (2026/1, karar 6): md. 12.2/4. **16.11.2026 (2026/12, karar 7):** 5.1/1 ve 5.1/3, 14/4 ve 14/5, 16.1/5 değişti; 5.3 (elektronik işlemler) ve 5.4 (imzalı nüshalar) eklendi; 14/6 iptal edildi. Tezsiz YL ve doktorada: 19.1/5, 21/2, 21/5, 21/7, 22.3/7, 26.1/4. İki sürüm satır satır karşılaştırıldı, başka fark yok.
 - **Yerine geçtiği belge:** `yl-uygulama-esaslari.pdf` (yürürlük 2021-2022 bahar). Eski notlar `uygulama-esaslari.md`'de, yalnız karşılaştırma için.
-- **Doğrulanamayan:** Enstitünün sitesinde Ocak 2026'dan sonra yayımlanmış daha yeni bir sürüm olup olmadığı görülemedi.
+- **Güncellik kontrolü:** Yeni sürüm için önce Mevzuat sayfasına bak; dosya adı tarihle başlıyor.
 - **Atıf biçimi:** Bazı maddeler alt başlıklı. Sitede `Uygulama Esasları md. 16.4/3-a` gibi yazılır.
 
 Doktora (md. 20-26), tezsiz YL (md. 17-19) ve yabancı uyruklu öğrenci (md. 7) kapsam dışı.
@@ -14,9 +14,11 @@ Doktora (md. 20-26), tezsiz YL (md. 17-19) ve yabancı uyruklu öğrenci (md. 7)
 ## Genel (md. 1-5)
 
 - **1-4:** Amaç, kapsam, dayanak (2547 md. 14), tanımlar. Hakemli dergi: ÜAK doçentlik koşullarındaki indekslerde taranan dergi (4/1-k).
-- **5.1:** Enstitünün formları kullanılır, web sayfasında yayımlanır, **bilgisayarda doldurulur, el yazısı kullanılmaz**. Hatalı ya da eksik form iade edilir, **ek süre verilmez**. Form değişiklikleri EYK onayıyla.
+- **5.1:** Enstitünün elektronik ortamdaki güncel form şablonları (/1), formlara ilgili iş akışından erişilir (/3), **bilgisayarda doldurulur, el yazısı kullanılmaz** (/4). Hatalı ya da eksik form iade edilir, **ek süre verilmez** (/5).
 - **5.2:** Tezler Tez Yazım Kılavuzuna göre yazılır. Kılavuzu EYK onaylar, web sayfasında yayımlanır.
-- **5.3:** Diğer dokümanlar da EYK onayıyla.
+- **5.3 (yeni):** Başvuru, belge, değerlendirme, onay işlemleri **BYS** üzerinden, KOÜ e-postası ve şifresiyle (/1-2). Islak imza ve kurul kararı koşullarını kaldırmaz (/3), süreleri değiştirmez (/4).
+- **5.4 (yeni):** Elektronik ya da ıslak imzalı nüshası ayrıca teslim edilenler: Danışman Değişikliği Talep Formu, Tez Konusu Feragat Formu, Tez Jüri Kişisel Değerlendirme Formu, Jüri Ortak Raporu, tez tesliminde istenen ıslak imzalı belgeler.
+- **5.3 (belgede numara yineleniyor):** Diğer dokümanlar da EYK onayıyla.
 
 ## Kabul (md. 6, 8, 9, 10)
 
@@ -49,11 +51,11 @@ Doktora (md. 20-26), tezsiz YL (md. 17-19) ve yabancı uyruklu öğrenci (md. 7)
 ## Tezli yüksek lisans (md. 13-16)
 
 - **13:** Asgari ve azami süre Yönetmelikte. (Eski 3 yarıyıl yolu kalktı.)
-- **14 Seminer:** Danışmanın açtığı ders zorunlu (/1); enstitünün her yarıyıl başı takvimi (/2); dinleyiciye açık (/3); program ve bağlantı sitede (/4); öğrenci ve danışman fiziken üniversitede, uzaktan katılımları yazılı onayla, dinleyici uzaktan olabilir (/5); **seminer sunum formu (Word) + tutanak (Excel), danışman onayıyla 3 iş günü** (/6); danışman değişse de seminer geçerli (/7).
+- **14 Seminer:** Danışmanın açtığı ders zorunlu (/1); enstitünün her yarıyıl başı takvimi (/2); dinleyiciye açık (/3); tarih, sunum ve yoklama işlemlerini danışman **SYS** üzerinden yapar (/4); öğrenci, danışman **ve dinleyiciler** yüz yüze, uzaktan katılım dilekçe + EYK onayıyla (/5); /6 **iptal** (form ve tutanak gönderme kuralı); danışman değişse de seminer geçerli (/7).
 - **15.1:** Nitelik Yönetmelikte (/1); sayı YÖK sınırında (/2); ölçüt: alan uygunluğu + son 2 yılda SCI-Expanded/AHCI/SSCI makale (DOI) ya da proje ya da son 1 yılda enstitüde ders (uzmanlık, seminer, BAT hariç) (/3); tercih ve dağıtım (/4); EYK, uygun değilse geçici danışman (/7).
 - **15.2 Değişiklik:** Gerekçeli başvuru, ABD görüşü, EYK (/1); öğrenci formu danışmana gönderir (/2); danışman isterse ABD kuruluna dilekçe, arada ABD başkanı (/3); **tez aşamasında ve aynı konuyla devam ediliyorsa** feragat formu (/4); ders ekle-bırak sonuna kadar aynı yarıyıl, sonrası izleyen yarıyıl (/6).
 - **15.3 İkinci danışman:** ABD kurulu + EYK (/1); emekli ve doktoralı kişiler (/2); aynı ABD'de ders veren ya da danışman olan atanamaz, sonradan görev alırsa ikinci danışmanlık düşer (/3); teze yazılan ilk dönemin sonuna kadar (/4); form (/5).
-- **16.1:** Konu ve başlık ilk tez yarıyılının 5. haftası sonuna kadar (/1); form tezin dilinde, dil değişirse yenilenir (/2); **tez derleme olamaz** (/3); başlık kuralları (/4); imzalı form ABD'ye (/5); ABD kurulu, EYK (/6).
+- **16.1:** Konu ve başlık ilk tez yarıyılının 5. haftası sonuna kadar (/1); form tezin dilinde, dil değişirse yenilenir (/2); **tez derleme olamaz** (/3); başlık kuralları (/4); formu öğrenci BYS üzerinden başlatır, danışman onayından sonra ABD'ye gider (/5); ABD kurulu, EYK (/6).
 - **16.2:** Konu ve başlık danışman tarafından her aşamada, jüri tarafından savunmada değişebilir; ABD kurulu + EYK.
 - **16.3:** Metin kısmı **en az 5 bölüm**, ilki Giriş, sonu Sonuçlar ve Öneriler (/2). İngilizce tez koşulları ve belgelerin konu formuna eklenmesi (/4-5). İngilizce tezde genişletilmiş Türkçe özet (/6).
 - **16.4 İlk teslim ve yayın:** Tez İlk Teslim Formu, dönem başı takvimi (/1). Yayın **KOÜ FBE adresli** (/2). Bildiri: **özet ya da tam metin**, ilk isim, danışman yazar, katılım belgesi; 2023-2024 güz öncesi kayıtlıları kapsamaz (/3-a). Makale: ilk isim, danışman yazar, yayımlanmış ya da DOI almış (/3-b). **Patent başvurusu ya da tescilli faydalı model** (/3-c). Eski danışmanla yayın geçerli (/4). Aynı ABD'deki eski öğrencilikten yayın kullanılabilir (/5). Danışman adının yer almamasını yazılı isteyebilir (/6). Künye (/8). Benzerlik %3/%20, **yalnız Metin kısmı**, kendi yayınları hariç, ortak kaynakta alt kaynağa bakılır (/9). Ekler (/10). İmzalı form elektronik ortamda (/11). Enstitü kontrolü (/12-14).

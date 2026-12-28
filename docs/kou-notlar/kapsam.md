@@ -13,7 +13,7 @@ Bu dosya üç not dosyasındaki her maddeyi bir site sayfasına bağlar. Sonunda
 | Belge | Tarih | Not |
 |---|---|---|
 | KOÜ Lisansüstü Eğitim ve Öğretim Yönetmeliği | RG 18.09.2023, sayı 32313; yürürlük 2023-2024 güz | Tüm lisansüstü programlar |
-| KOÜ FBE Uygulama Esasları | Yürürlük 2024-2025 güz; dosya 12 Ocak 2026 | 2023 Yönetmeliğine dayanıyor. `yl-uygulama-esaslari-2026.pdf` |
+| KOÜ FBE Uygulama Esasları | Yürürlük 2024-2025 güz; son değişiklik Senato 16.11.2026; dosya 9 Aralık 2026 | 2023 Yönetmeliğine dayanıyor. `yl-uygulama-esaslari-2026.pdf` |
 | KOÜ FBE Tez Yazım Kılavuzu | Kapakta 2020; sitedeki güncel dosya 28 Nisan 2026 (YZ beyanı var) | Tez, doktora tezi ve tezsiz proje için ortak |
 
 ## Sayfa kodları
@@ -117,6 +117,7 @@ Bu dosya üç not dosyasındaki her maddeyi bir site sayfasına bağlar. Sonunda
 |---|---|---|---|
 | md. 1–4 | Amaç (2023 Yönetmeliği), kapsam, dayanak, tanımlar | GB; KAY | Yazıldı |
 | md. 5.1 | Formlar: bilgisayarda, eksik form iade, ek süre yok | GB | Yazıldı |
+| md. 5.3–5.4 (16.11.2026) | BYS ve imzalı nüshalar | GB; TK; DAN; SAV; İT | Yazıldı |
 | md. 5.2–5.3 | Kılavuz ve diğer dokümanlar | YK (kılavuza uygunluk) | Yazıldı |
 | md. 6.1 | Kontenjan ilanı | BK (tek satır, Yön 10 ile) | Yazıldı |
 | md. 6.2–6.6 | Başvuru, jüri, değerlendirme, itiraz, kayıt | BK; danışman önerisi DAN | Yazıldı |
@@ -329,6 +330,7 @@ Yukarıdaki tablolarda TK ve İZN kodları yeni adlı sayfaları gösterir.
 | Ç4 | Tezi jüriye kim gönderir | 24/2: enstitü | UE 16.5/7: öğrenci; süreç sayfası: öğrenci ve danışman | SAV, SSS |
 | Ç5 | Son teslim | 25/1: en az 1 örnek + dijital kopya + danışman kabul yazısı | TYK s. 2: 2 cilt + USB; süreç sayfası: 1 cilt + Teams | MEZ, SS, SSS, KL |
 | Ç6 | Ders adı | 16/3: "ile Araştırma" var | UE 11.5/6: yok | DN |
+| Ç8 | Belgelerin gönderim yolu | – | UE 5.3/1: BYS; süreç sayfası: Teams | GB, İT, MEZ, SSS, KL |
 | Ç7 | İkinci danışman | 23/2: kadrodan olabilir | UE 15.3/3: aynı ABD'de ders veren ya da danışmanlık yapan olamaz | DAN |
 
 **Yeni metinle ortadan kalkanlar:** 3 yarıyılda bitirme, jüri sayısı ("3 ya da 5") ve danışmanın başkanlığı, bildiride tam metin ve danışman koşulu, danışmanın kimlerden olacağı, 2018 yönetmeliğine dayanma.
@@ -386,7 +388,7 @@ Bunlar "belgede belirtilmemiş" olarak işaretlenecek, uydurulmayacak:
 - benzerlik yazılımının adı (süreç sayfasında Turnitin geçiyor)
 - ilk teslim için somut tarihler
 - muafiyet başvurusunun son günü
-- seminer sunum formunun içeriği
+
 - YL yabancı dil koşulunun puanı (Yön 5/4, Senato belirler)
 - danışman başına öğrenci sınırı
 - genişletilmiş Türkçe özetin uzunluğu (İngilizce tez)

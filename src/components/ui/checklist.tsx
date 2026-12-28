@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useSyncExternalStore } from "react";
+import { Fragment, useMemo, useSyncExternalStore } from "react";
 import { Kaynak } from "./kaynak";
 
 export type ChecklistItem = { id: string; text: string; kaynak?: string };
@@ -93,12 +93,13 @@ export function Checklist({
                   }
                 >
                   {item.text}
-                  {item.kaynak && (
-                    <>
+                  {/* Her belge ayrı rozet olur; tek uzun rozet dar ekranda taşıyordu. */}
+                  {item.kaynak?.split(/, (?=[A-ZÇĞİÖŞÜ])/).map((k) => (
+                    <Fragment key={k}>
                       {" "}
-                      <Kaynak>{item.kaynak}</Kaynak>
-                    </>
-                  )}
+                      <Kaynak>{k}</Kaynak>
+                    </Fragment>
+                  ))}
                 </span>
               </label>
             </li>
