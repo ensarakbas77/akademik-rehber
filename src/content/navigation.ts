@@ -32,6 +32,8 @@ const p = (title: string, href: string, ready = false): NavPage => ({
   ready,
 });
 
+// Sıra (Ensar onayladı, 28 Aralık 2026): bilgi veren bölümler üstte, araçlar
+// ortada, KOÜ en altta.
 export const navigation: NavGroup[] = [
   {
     title: "Başlangıç",
@@ -92,26 +94,32 @@ export const navigation: NavGroup[] = [
     ],
   },
   {
-    title: "Akademik kimlik",
-    key: "kimlik",
-    icon: IdCard,
+    title: "Akademik yazım",
+    key: "akyazim",
+    icon: FileText,
     pages: [
-      p("ORCID", "/akademik-kimlik/orcid/", true),
       p(
-        "Google Scholar profili",
-        "/akademik-kimlik/google-scholar-profili/",
+        "Literatür taraması adım adım",
+        "/akademik-yazim/literatur-taramasi/",
         true,
       ),
-      p("DergiPark", "/akademik-kimlik/dergipark/", true),
       p(
-        "Semantic Scholar yazar sayfası",
-        "/akademik-kimlik/semantic-scholar/",
+        "Özet ve karşılaştırmalı inceleme",
+        "/akademik-yazim/ozet-ve-inceleme/",
         true,
       ),
-      p("IEEE hesabı", "/akademik-kimlik/ieee/", true),
-      p("ResearchGate", "/akademik-kimlik/researchgate/", true),
-      p("TÜBİTAK ARBİS", "/akademik-kimlik/tubitak-arbis/", true),
-      p("YÖK Ulusal Tez Merkezi", "/akademik-kimlik/yok-tez-merkezi/", true),
+      p("Seminer dersi: hazırlık ve sunum", "/akademik-yazim/seminer/", true),
+      p("Makalenin yapısı", "/akademik-yazim/makalenin-yapisi/", true),
+      p(
+        "Başlık, özet ve anahtar kelimeler",
+        "/akademik-yazim/baslik-ve-ozet/",
+        true,
+      ),
+      p("Dergi veya konferans seçimi", "/akademik-yazim/dergi-secimi/", true),
+      p("Gönderim ve hakem süreci", "/akademik-yazim/hakem-sureci/", true),
+      p("Hakem yorumlarına yanıt", "/akademik-yazim/hakeme-yanit/", true),
+      p("Tez savunmasına hazırlık", "/akademik-yazim/tez-savunmasi/", true),
+      p("Atıf ve akademik etik", "/akademik-yazim/akademik-etik/", true),
     ],
   },
   {
@@ -184,32 +192,36 @@ export const navigation: NavGroup[] = [
     ],
   },
   {
-    title: "Akademik yazım",
-    key: "akyazim",
-    icon: FileText,
+    title: "Akademik kimlik",
+    key: "kimlik",
+    icon: IdCard,
     pages: [
+      p("ORCID", "/akademik-kimlik/orcid/", true),
       p(
-        "Literatür taraması adım adım",
-        "/akademik-yazim/literatur-taramasi/",
+        "Google Scholar profili",
+        "/akademik-kimlik/google-scholar-profili/",
         true,
       ),
+      p("DergiPark", "/akademik-kimlik/dergipark/", true),
       p(
-        "Özet ve karşılaştırmalı inceleme",
-        "/akademik-yazim/ozet-ve-inceleme/",
+        "Semantic Scholar yazar sayfası",
+        "/akademik-kimlik/semantic-scholar/",
         true,
       ),
-      p("Seminer dersi: hazırlık ve sunum", "/akademik-yazim/seminer/", true),
-      p("Makalenin yapısı", "/akademik-yazim/makalenin-yapisi/", true),
-      p(
-        "Başlık, özet ve anahtar kelimeler",
-        "/akademik-yazim/baslik-ve-ozet/",
-        true,
-      ),
-      p("Dergi veya konferans seçimi", "/akademik-yazim/dergi-secimi/", true),
-      p("Gönderim ve hakem süreci", "/akademik-yazim/hakem-sureci/", true),
-      p("Hakem yorumlarına yanıt", "/akademik-yazim/hakeme-yanit/", true),
-      p("Tez savunmasına hazırlık", "/akademik-yazim/tez-savunmasi/", true),
-      p("Atıf ve akademik etik", "/akademik-yazim/akademik-etik/", true),
+      p("IEEE hesabı", "/akademik-kimlik/ieee/", true),
+      p("ResearchGate", "/akademik-kimlik/researchgate/", true),
+      p("TÜBİTAK ARBİS", "/akademik-kimlik/tubitak-arbis/", true),
+      p("YÖK Ulusal Tez Merkezi", "/akademik-kimlik/yok-tez-merkezi/", true),
+    ],
+  },
+  {
+    title: "Ek",
+    key: "ek",
+    icon: BookMarked,
+    pages: [
+      p("Tüm araçlar", "/araclar/", true),
+      p("Kaynaklar", "/kaynaklar/", true),
+      p("Hakkında", "/hakkinda/", true),
     ],
   },
   {
@@ -240,16 +252,6 @@ export const navigation: NavGroup[] = [
         true,
       ),
       p("Sık sorulan sorular", "/kou-fbe/sss/", true),
-    ],
-  },
-  {
-    title: "Ek",
-    key: "ek",
-    icon: BookMarked,
-    pages: [
-      p("Tüm araçlar", "/araclar/", true),
-      p("Kaynaklar", "/kaynaklar/", true),
-      p("Hakkında", "/hakkinda/", true),
     ],
   },
 ];

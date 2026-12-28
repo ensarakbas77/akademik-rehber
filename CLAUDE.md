@@ -172,15 +172,15 @@ Skill'deki temel bileşenlere ek olarak:
 |---|---|
 | **Başlangıç** | Giriş (rehber nedir, kimin için, nasıl okunur, bölümler) · Kurulum yol haritası (hangi araç hangi sırayla) |
 | **Yüksek lisansta yapılması gerekenler** | Okumaya erken başla · Makale nasıl okunur? · Kaynaklarını ve notlarını düzenli tut · Danışmanınla çalışmak · Konu seçimi ve araştırma planı · Kaliteli kaynak ve eleştirel okuma · Makale ve tez farkı · Yazma alışkanlığı · Takvimi önceden planla (sınavlar, başvurular) · Kendini kıyaslama |
-| **Akademik kimlik** | ORCID · Google Scholar profili · DergiPark · Semantic Scholar · IEEE hesabı · ResearchGate · TÜBİTAK ARBİS · YÖK Ulusal Tez Merkezi |
+| **Akademik yazım** | Literatür taraması adım adım (10 adım) · Özet ile karşılaştırmalı inceleme farkı · Seminer dersi: hazırlık ve sunum · Makalenin yapısı · Başlık, özet ve anahtar kelimeler · Dergi veya konferans seçimi · Gönderim ve hakem süreci · Hakem yorumlarına yanıt · Atıf ve akademik etik |
 | **Kaynak bulma** | Arama sorgusu yazmak: AND, OR ve tırnak · Google Scholar ile arama · Semantic Scholar · IEEE Xplore · ResearchRabbit · Connected Papers · Unpaywall · Scopus ve Web of Science · Dergi indeksi, etki faktörü ve Q değeri |
 | **Kaynak yönetimi** | **Zotero** (kurulum, Connector, koleksiyonlar, DOI ile ekleme, künye kontrolü, cümle düzeni, Word eklentisi ve APA, Better BibTeX ile Overleaf) · Zotero mu Mendeley mi? |
 | **Not alma ve takip** | Notion'da literatür takip veritabanı (sütunlar, makale notu şablonu, görünümler) · Obsidian ile bağlantılı notlar |
 | **Yazım** | Word + Zotero ile atıf · Overleaf ve LaTeX'e giriş (temel komutlar, AI ile LaTeX'e doğru yaklaşım) · Grammarly · QuillBot (doğru ve yanlış kullanım) |
 | **Yapay zekâ araçları** | Elicit · Consensus · Perplexity · NotebookLM · AI ile tez/makale yazmak (YÖK etik rehberi, beyan, trafik ışığı modeli, iyi ve kötü prompt örnekleri) |
-| **Akademik yazım** | Literatür taraması adım adım (10 adım) · Özet ile karşılaştırmalı inceleme farkı · Seminer dersi: hazırlık ve sunum · Makalenin yapısı · Başlık, özet ve anahtar kelimeler · Dergi veya konferans seçimi · Gönderim ve hakem süreci · Hakem yorumlarına yanıt · Atıf ve akademik etik |
-| **Kocaeli Üniversitesi FBE** | Ayrıntısı Bölüm 4.1'de. Kayıttan mezuniyete süreç, süreler, kayıt ve muafiyet, dersler ve not sistemi, danışman, tez konusu, yayın şartı, tez yazım kuralları, intihal ve teslim, savunma, mezuniyet, izin ve ilişik kesme, teslim öncesi kontrol listesi, SSS |
+| **Akademik kimlik** | ORCID · Google Scholar profili · DergiPark · Semantic Scholar · IEEE hesabı · ResearchGate · TÜBİTAK ARBİS · YÖK Ulusal Tez Merkezi |
 | **Ek** | Tüm araçlar (filtrelenebilir tablo) · Kaynaklar · Hakkında |
+| **Kocaeli Üniversitesi FBE** | Ayrıntısı Bölüm 4.1'de. Kayıttan mezuniyete süreç, süreler, kayıt ve muafiyet, dersler ve not sistemi, danışman, tez konusu, yayın şartı, tez yazım kuralları, intihal ve teslim, savunma, mezuniyet, izin ve ilişik kesme, teslim öncesi kontrol listesi, SSS |
 
 **Pilot sayfalar:** Önce **Zotero** (araç sayfası kalıbı) ve **Okumaya erken başla** (tavsiye sayfası kalıbı) uçtan uca bitirilir. Diğer sayfalar bu iki kalıbı izler. KOÜ bölümü kendi kural sayfası kalıbını kullanır (Bölüm 4.1).
 
@@ -457,7 +457,8 @@ akademik-rehber/
   - Enstitünün süreç sayfası dördüncü kaynak olarak eklendi (Teams, `fbetezkontrol` e-postası, mezuniyet evrakı).
   - Kılavuz tarafında: kapak ölçüleri ve Şekil 3.1–3.3 görüntüden okundu, sayfa numarası atıfları düzeltildi.
   - Geçerli çelişkiler `kapsam.md` §6.1'de (patent, danışman adı, rapor süresi, tezi jüriye kim gönderir, nüsha sayısı ve dijital teslim).  - **Aralık 2026 sürümü:** Mevzuat sayfasındaki 9 Aralık 2026 tarihli dosya, Ocak sürümüyle satır satır karşılaştırıldı ve 16 Kasım 2026 Senato değişiklikleri işlendi: işlemler BYS üzerinden, seminer yoklaması SYS'de, dinleyiciler de yüz yüze, seminer sonrası form kuralı iptal, tez konusu formu BYS'den, bazı belgelerin imzalı nüshası ayrıca teslim. Yönetmelik ve kılavuz dosyaları enstitününkiyle birebir aynı (SHA-256). Süreç sayfası hâlâ Teams'i anlatıyor (çelişki olarak işaretli). Enstitünün Formlar sayfası hata veriyor.
-- **Bekleyen (Ensar'ın onayıyla):** Menü sırası (bilgi veren bölümler üstte, araçlar ortada, KOÜ en altta).
+- **Menü sırası (28 Aralık 2026, Ensar onayladı):** Bilgi veren bölümler üstte, araçlar ortada, Ek ve en altta KOÜ. Sıra `navigation.ts`'te; Giriş sayfasındaki tablo ve Bölüm 4 tablosu aynı sırada. Sayfa adresleri değişmedi.
+- **Bekleyen:** Yok.
 
 ## 9. Çalışma kuralları (Claude için)
 
