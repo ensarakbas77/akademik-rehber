@@ -42,6 +42,7 @@ next-env.d.ts
 
 # kişisel, depoya girmez (yalnızca yerelde)
 /docs/kaynak-README.md
+/docs/kisisel/
 /prompt.txt
 # Claude Code'un kişisel ayarları (skill'ler depoda kalır)
 /.claude/settings.local.json

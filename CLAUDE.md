@@ -458,6 +458,7 @@ akademik-rehber/
   - Kılavuz tarafında: kapak ölçüleri ve Şekil 3.1–3.3 görüntüden okundu, sayfa numarası atıfları düzeltildi.
   - Geçerli çelişkiler `kapsam.md` §6.1'de (patent, danışman adı, rapor süresi, tezi jüriye kim gönderir, nüsha sayısı ve dijital teslim).  - **Aralık 2026 sürümü:** Mevzuat sayfasındaki 9 Aralık 2026 tarihli dosya, Ocak sürümüyle satır satır karşılaştırıldı ve 16 Kasım 2026 Senato değişiklikleri işlendi: işlemler BYS üzerinden, seminer yoklaması SYS'de, dinleyiciler de yüz yüze, seminer sonrası form kuralı iptal, tez konusu formu BYS'den, bazı belgelerin imzalı nüshası ayrıca teslim. Yönetmelik ve kılavuz dosyaları enstitününkiyle birebir aynı (SHA-256). Süreç sayfası hâlâ Teams'i anlatıyor (çelişki olarak işaretli). Enstitünün Formlar sayfası hata veriyor.
 - **Menü sırası (28 Aralık 2026, Ensar onayladı):** Bilgi veren bölümler üstte, araçlar ortada, Ek ve en altta KOÜ. Sıra `navigation.ts`'te; Giriş sayfasındaki tablo ve Bölüm 4 tablosu aynı sırada. Sayfa adresleri değişmedi.
+- **Word tez iskeleti (31 Aralık 2026):** KOÜ FBE Tez Yazım Kılavuzu'na göre boş bir Word tezi hazırlandı. Ensar'ın kararı: kendisinde kalacak, siteye ve depoya eklenmeyecek. Dosya ve üreten betik `docs/kisisel/` içinde (gitignore'da).
 - **Bekleyen:** Yok.
 
 ## 9. Çalışma kuralları (Claude için)
